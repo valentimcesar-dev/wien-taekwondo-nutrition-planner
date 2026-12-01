@@ -31,7 +31,10 @@ jobs:
       - name: Write upload keystore
         run: |
           mkdir -p "$RUNNER_TEMP/keys"
-          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 --decode > "$RUNNER_TEMP/keys/upload.jks"
+          printf '%s' "$KS_B64" | tr -d '[:space:]' | base64 --decode > "$RUNNER_TEMP/keys/upload.jks"
+          test -s "$RUNNER_TEMP/keys/upload.jks" || { echo "Keystore secret is empty or not valid base64"; exit 1; }
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
       - name: Build signed bundle
         working-directory: mobile/android
         run: |
