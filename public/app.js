@@ -3,7 +3,7 @@
 (function () {
   // ---- Languages: the 24 official EU languages. Texts live in i18n/<code>.json (loaded on demand) ----
   var LANGS = [
-    ['bg', 'bg', 'Български'], ['cs', 'cz', 'Čeština'], ['da', 'dk', 'Dansk'], ['de', 'de', 'Deutsch'],
+    ['bg', 'bg', 'Български'], ['cs', 'cz', 'Čeština'], ['da', 'dk', 'Dansk'], ['de', 'at', 'Deutsch'],
     ['el', 'gr', 'Ελληνικά'], ['en', 'gb', 'English'], ['es', 'es', 'Español'], ['et', 'ee', 'Eesti'],
     ['fi', 'fi', 'Suomi'], ['fr', 'fr', 'Français'], ['ga', 'ie', 'Gaeilge'], ['hr', 'hr', 'Hrvatski'],
     ['hu', 'hu', 'Magyar'], ['it', 'it', 'Italiano'], ['lt', 'lt', 'Lietuvių'], ['lv', 'lv', 'Latviešu'],
