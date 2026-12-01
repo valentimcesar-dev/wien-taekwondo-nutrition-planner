@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "code": "sl",
+  "name": "Slovenščina",
+  "flag": "si",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Ned",
+  "Pon",
+  "Tor",
+  "Sre",
+  "Čet",
+  "Pet",
+  "Sob"
+ ],
+ "ui": {
+  "title": "Načrtovalnik prehrane za tekmovanje",
+  "intro": "Vnesi svojo težo, datum tekmovanja in ciljno težo. Dobiš splošno, uravnoteženo predlogo prehrane kot PDF – brez posta, brez omejevanja tekočine in brez ekstremnih diet.",
+  "privacy": "Tvoji podatki se ne shranjujejo.",
+  "hBasics": "Tvoji podatki",
+  "age": "Starostna skupina",
+  "ageEmpty": "Izberi",
+  "teen": "Mladoletnik (do 18 let)",
+  "adult": "Odrasel (18 let in več)",
+  "sex": "Spol",
+  "sexNone": "Raje ne povem",
+  "male": "Moški",
+  "female": "Ženska",
+  "hCycle": "Ciklus (neobvezno)",
+  "hintCycle": "Neobvezno. Vnesi prvi dan zadnje menstruacije in dolžino ciklusa. Načrt nato označi pričakovane dneve menstruacije in dneve z možnim zadrževanjem vode ter na dneve menstruacije uporabi jedi, bogate z železom. Tvoje varno hujšanje se zaradi tega ne spremeni. Pri hormonski kontracepciji ali zelo nerednem ciklusu polji pusti prazni. Nič se ne shrani.",
+  "lastPeriod": "Prvi dan zadnje menstruacije",
+  "cycleLen": "Dolžina ciklusa (dni)",
+  "tagPeriod": "Menstr. prič.",
+  "tagWater": "Voda mogoča",
+  "ironTag": "bogato z železom",
+  "errCycle": "Preveri ciklus: začetek menstruacije danes ali največ pred 120 dnevi, dolžina ciklusa 21–40 dni.",
+  "date": "Datum tekmovanja",
+  "current": "Teža danes (kg)",
+  "target": "Ciljna teža / težnostna kategorija (kg)",
+  "hTraining": "Tvoj trening",
+  "hintTraining": "Koliko ur na teden treniraš in kako naporno je to v povprečju? Več treninga porabi več energije – načrt se temu prilagodi.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Vzdržljivost / kardio",
+   "strength": "Trening moči",
+   "other": "Drugo (npr. kolesarjenje, raztezanje)"
+  },
+  "classes": {
+   "high": "Visoka intenzivnost",
+   "mid": "Srednja intenzivnost",
+   "low": "Nizka intenzivnost"
+  },
+  "hours": "Ur / teden",
+  "effort": "Napor",
+  "hUnit": " h",
+  "efforts": [
+   "–",
+   "zelo lahek",
+   "zelo lahek",
+   "lahek",
+   "lahek",
+   "zmeren",
+   "zmeren",
+   "težak",
+   "težak",
+   "zelo težak",
+   "maksimalen"
+  ],
+  "tiers": {
+   "none": "trening ni vnesen",
+   "light": "nizka",
+   "moderate": "srednja",
+   "high": "visoka",
+   "veryHigh": "zelo visoka"
+  },
+  "tierLabel": "Obremenitev s treningom",
+  "rateLabel": "Največje hujšanje na teden",
+  "errTraining": "Preveri ure treninga (skupaj največ 40 ur na teden).",
+  "weighIn": "Tehtanje",
+  "wiBefore": "Dan pred tekmovanjem",
+  "wiSame": "Na dan tekmovanja",
+  "trainingDays": "Dni treninga / teden",
+  "hProgress": "Preverjanje napredka",
+  "hintProgress": "Po približno enem tednu: vnesi začetno težo in datum začetka, zgoraj pa izpolni današnjo težo, ciljno težo, datum tekmovanja in trening. Nič se ne shrani.",
+  "startKg": "Začetna teža (kg)",
+  "startDate": "Datum začetka načrta",
+  "progressBtn": "Preveri napredek",
+  "progLost": "Doslej izgubljeno",
+  "progRate": "Tempo na teden",
+  "progMax": "Varni maksimum na teden",
+  "progPlanned": "Doslej načrtovano",
+  "errProgress": "Vnesi začetno težo in datum začetka (danes ali prej).",
+  "hFood": "Prehrana",
+  "diet": "Prehranjevanje",
+  "diets": {
+   "omnivore": "Vse",
+   "pescatarian": "Pescovegetarijansko (ribe, brez mesa)",
+   "vegetarian": "Vegetarijansko",
+   "vegan": "Vegansko",
+   "halal": "Brez svinjine (po halal)"
+  },
+  "allergens": "Alergije (alergeni EU)",
+  "hintAllergens": "Arašidi in oreščki sta ločeni skupini. Obkljukaj obe, če se moraš izogibati obema.",
+  "lactose": "Intoleranca na laktozo",
+  "other": "Druge alergije / intolerance (loči z vejicami)",
+  "dislikes": "Hrana, ki je ne maram (loči z vejicami)",
+  "submit": "Ustvari načrt",
+  "working": "Prosim počakaj …",
+  "daysLeft": "Dni do tekmovanja",
+  "toGo": "Razlika do cilja",
+  "kgUnit": "kg",
+  "previewTitle": "Predogled: primer dneva",
+  "weekMenuTitle": "Tedenski jedilniki do tekmovanja",
+  "weekMenuHint": "Za vsak teden do tekmovanja je poseben jedilnik. Izberi teden. Celoten jedilnik za vse tedne je v PDF-ju.",
+  "restSnack": "Dan počitka – brez dodatne malice",
+  "trainDay": "Trening",
+  "restDay": "Dan počitka",
+  "pdf": "Prenesi PDF",
+  "contains": "Vsebuje:",
+  "noOption": "Za ta obrok z izbranimi nastavitvami ni primerne predloge. Poišči individualno svetovanje.",
+  "errAge": "Izberi starostno skupino.",
+  "errNum": "Vnesi veljavni teži (30–200 kg).",
+  "errDate": "Izberi veljaven datum.",
+  "errNet": "Povezava ni uspela. Poskusi znova.",
+  "privacyApp": "Tvoji podatki se ne shranjujejo na našem strežniku. Shranjeni načrti so na tvoji napravi, ne pri nas.",
+  "save": "Shrani načrt na tej napravi",
+  "saved": "Shranjeno na tej napravi.",
+  "hHistory": "Shranjeni načrti",
+  "hintHistory": "Shranjeno na tvoji napravi, ne na našem strežniku. Glede na nastavitve naprave lahko varnostne kopije naprave (npr. iCloud) vsebujejo te podatke. Shranjen načrt vsebuje tvoje vnose (npr. težo, alergije, ciklus, če je bil vnesen). Ob odprtju se načrt znova izračuna (potrebna je internetna povezava). Če ne shraniš, na napravi ne ostane nič.",
+  "noPlans": "Še ni shranjenih načrtov.",
+  "open": "Odpri",
+  "del": "Izbriši",
+  "clearAll": "Izbriši vse shranjene načrte",
+  "confirmDel": "Izbrišem ta shranjeni načrt?",
+  "confirmClear": "Izbrišem vse shranjene načrte na tej napravi?",
+  "savedOn": "Shranjeno",
+  "toTarget": "Cilj",
+  "foot": "Splošna predloga, ne medicinski ali individualni prehranski nasvet. Če imaš zdravstveno težavo, hude alergije ali vprašanja glede teže, se obrni na zdravnika ali diplomiranega dietetika. Podatki o alergenih so splošni za posamezno sestavino; pri pakiranih izdelkih vedno preberi seznam sestavin.",
+  "trainingTotal": "Trening skupaj: {h} ur na teden",
+  "rate": "do pribl. {max} kg",
+  "rateExtra": "do pribl. {max} kg (brez tvojega treninga: {base} kg)",
+  "weekLabel": "Teden {k} od {n} ({from} – {to})",
+  "dUnit": {
+   "one": " dan",
+   "two": " dni",
+   "few": " dnevi",
+   "other": " dni"
+  }
+ },
+ "msg": {
+  "invalid": "Preveri svoje vnose.",
+  "pastDate": "Datum tekmovanja je v preteklosti.",
+  "tooFar": "Datum tekmovanja je predaleč (največ 400 dni).",
+  "blockedTotal": "Za to ciljno težo se načrt ne ustvari: potrebno hujšanje je preveliko, da bi ga lahko dosegel varno. Pogovori se s trenerjem, ali ti morda bolj ustreza druga težnostna kategorija.",
+  "blockedTime": "Za to ciljno težo se načrt ne ustvari: potrebnega hujšanja v preostalem času ni mogoče doseči varno. Pogovori se s trenerjem o drugi težnostni kategoriji ali poznejšem tekmovanju.",
+  "maintain": "Tvoja ciljna teža je enaka ali višja od trenutne. Ni ti treba hujšati – načrt te podpira z uravnoteženo športno prehrano.",
+  "ok": "Tvoj cilj je v previdnem območju. Načrt je splošna predloga brez posta in brez omejevanja tekočine.",
+  "warn": {
+   "highLossHighLoad": "Pozor: veliko treninga skupaj s hujšanjem blizu meje povečuje tveganje, da ješ premalo glede na potrebe po energiji. Jej dovolj okoli treninga in se s trenerjem pogovori, ali je cilj realen.",
+   "cycleWeighIn": "Ciklus: tvoje tehtanje ali tekmovanje verjetno pade v fazo, ko je lahko tvoja teža zaradi zadrževanja vode nekoliko višja. To je običajno in ni razlog, da bi jedla ali pila manj. Pravočasno se pogovori s trenerjem (npr. o težnostni kategoriji in časovnici). Napoved je le ocena.",
+   "cycleFar": "Ciklus: tehtanje in tekmovanje sta predaleč, da bi lahko ciklus smiselno napovedali. Ustvari načrt znova, ko bo datum bliže in boš vnesla novejšo menstruacijo.",
+   "taper": "Teden tekmovanja: predvidevamo, da trening zmanjšuješ, zato se vnesene ure treninga štejejo le delno."
+  },
+  "progress": {
+   "tooEarly": "Za preverjanje napredka je prezgodaj. Stehtaj se znova vsaj nekaj dni po datumu začetka.",
+   "reached": "Dosegel si ciljno težo. Ohrani jo z uravnoteženo prehrano – ne hujšaj več.",
+   "tooFast": "Hujšaš hitreje, kot je varno. Jej več, predvsem okoli treninga, in ne hujšaj naprej, dokler se ne pogovoriš s trenerjem.",
+   "notReachable": "Ciljne teže v preostalem času ni več mogoče doseči varno. Pogovori se s trenerjem o drugi težnostni kategoriji ali poznejšem tekmovanju.",
+   "cycleHigh": "Ciklus: današnja teža je verjetno nekoliko višja zaradi zadrževanja vode. Preden karkoli spremeniš, jo primerjaj z vrednostjo iz podobne faze ciklusa – in zaradi tega ne jej manj.",
+   "cycleLow": "Ciklus: tvoja začetna teža je bila verjetno izmerjena v fazi z več vode v telesu. Del izgube je lahko voda, zato je dejanski napredek verjetno manjši.",
+   "behind": "Malo zaostajaš za načrtom. To je v redu: ne krajšaj obrokov, drži se jedilnika in se naslednji teden preveri znova.",
+   "onTrack": "Si na pravi poti in v varnem območju. Kar tako naprej."
+  },
+  "noOption": "Za ta obrok z izbranimi nastavitvami ni primerne predloge. Poišči individualno svetovanje pri strokovnjaku za prehrano."
+ },
+ "pdf": {
+  "title": "Prehranski načrt za tekmovanje",
+  "subtitle": "Splošna predloga za športno prehrano",
+  "summary": "Tvoji podatki",
+  "competition": "Tekmovanje",
+  "weightToday": "Teža danes",
+  "targetWeight": "Ciljna teža",
+  "diet": "Prehranjevanje",
+  "dietNames": {
+   "omnivore": "Vse",
+   "pescatarian": "Pescovegetarijansko",
+   "vegetarian": "Vegetarijansko",
+   "vegan": "Vegansko",
+   "halal": "Brez svinjine (po halal)"
+  },
+  "allergies": "Alergije / intolerance",
+  "lactose": "Intoleranca na laktozo",
+  "dislikes": "Ne maram",
+  "none": "ni navedeno",
+  "howTitle": "Kako deluje načrt",
+  "how": [
+   "Metoda krožnika: približno polovica zelenjava ali sadje, četrtina ogljikovi hidrati (npr. polnozrnati izdelki, krompir, riž, proso), četrtina beljakovine.",
+   "3 glavni obroki in 2 malici. Obrokov ne izpuščaj.",
+   "Čez dan pij vodo ali nesladkan čaj. Tekočine ne omejuj.",
+   "Okoli treninga: lahka malica, bogata z ogljikovimi hidrati (npr. banana, riževi vaflji), približno 1–2 uri pred njim, po njem pa beljakovine in ogljikovi hidrati.",
+   "V tednu tekmovanja ne preizkušaj novih živil.",
+   "Količine so gospodinjske mere in približni vodniki, ne individualni cilji."
+  ],
+  "dayPlan": "Dnevni načrt – primer dneva",
+  "contains": "Vsebuje:",
+  "weekPlan": "Tedenski načrt",
+  "pageWord": "Stran",
+  "slotsShort": {
+   "breakfast": "Zajtrk",
+   "snack1": "Dopoldanska malica",
+   "lunch": "Kosilo",
+   "snack2": "Popoldanska malica",
+   "training": "Okoli treninga",
+   "dinner": "Večerja"
+  },
+  "trainingDaysRow": "Dni treninga na teden",
+  "weighInRow": "Tehtanje",
+  "weighIn": {
+   "dayBefore": "dan pred tekmovanjem",
+   "sameDay": "na dan tekmovanja"
+  },
+  "warnTitle": "Opomba",
+  "trainShort": "Trening",
+  "restShort": "Počitek",
+  "restCell": "Dan počitka – brez dodatne malice",
+  "checkTitle": "Tedenske kontrolne točke",
+  "checkIntro": "Tehtaj se enkrat na teden ob istem času (npr. zjutraj po vstajanju). Če si pod mejo »Ne pod«, hujšaš prehitro: jej več in se pogovori s trenerjem. Na spletu lahko z začetno težo in datumom začetka opraviš preverjanje napredka.",
+  "checkCols": [
+   "Datum",
+   "Načrt. teža",
+   "Ne pod"
+  ],
+  "countTitle": "Zadnji dnevi pred tehtanjem in tekmovanjem",
+  "countIntro": "Brez novih živil, brez posta, brez omejevanja tekočine. Jej in pij tako, kot si vajen od treninga.",
+  "countTexts": {
+   "normal": "Jej kot običajno: 3 obroki in malici, voda ali nesladkan čaj po žeji. Samo znana živila, ničesar novega ne preizkušaj.",
+   "dayBefore": "Znani, dobro prenašani obroki, bogati z ogljikovimi hidrati (npr. riž, testenine, krompir, kruh), zmerno beljakovin, ne preveč mastno. Pij normalno. Zvečer ne jej prepozno ali preobilno.",
+   "weighInDay": "Pred tehtanjem: tvoj običajni zajtrk, pij normalno. Po tehtanju takoj jej in pij (ogljikovi hidrati, nekaj beljakovin, voda) in čez dan nadaljuj redno.",
+   "competition": "Tvoj običajni zajtrk približno 3–4 ure pred prvim dvobojem. Med dvoboji majhne, lahko prebavljive malice z ogljikovimi hidrati (npr. banana, riževi vaflji) in voda. Potem beljakovine in ogljikovi hidrati.",
+   "weighInAndCompetition": "Tvoj običajni zajtrk pravočasno, pij normalno – ničesar ti ni treba izpustiti. Po tehtanju jej in pij (banana, riževi vaflji, voda). Med dvoboji majhne malice z ogljikovimi hidrati in voda, potem beljakovine in ogljikovi hidrati."
+  },
+  "countNames": {
+   "normal": "Navaden dan",
+   "dayBefore": "Dan pred tehtanjem",
+   "weighInDay": "Dan tehtanja",
+   "competition": "Dan tekmovanja",
+   "weighInAndCompetition": "Dan tehtanja in tekmovanja"
+  },
+  "fightWeekTitle": "Teden tekmovanja",
+  "trainingRow": "Trening na teden",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Moč",
+   "other": "Drugo"
+  },
+  "effortShort": "napor",
+  "hoursShort": "h",
+  "loadRow": "Obremenitev s treningom",
+  "tiers": {
+   "none": "trening ni vnesen",
+   "light": "nizka",
+   "moderate": "srednja",
+   "high": "visoka",
+   "veryHigh": "zelo visoka"
+  },
+  "rateRow": "Največje hujšanje na teden",
+  "trainingTitle": "Trening in prehrana",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tvoj trening je dokaj lahek. Načrt ostane pri osnovni predlogi."
+   ],
+   "moderate": [
+    "Dodatna malica na dneve treninga: lahka in bogata z ogljikovimi hidrati, približno 1–2 uri pred treningom ali po njem. Na dneve počitka jo lahko izpustiš."
+   ],
+   "high": [
+    "Dodatna malica na dneve treninga: bogata z ogljikovimi hidrati, pred treningom ali po njem. Na dneve počitka jo lahko izpustiš.",
+    "Tvoj trening porabi veliko energije. Na dneve treninga dodaj pri kosilu in večerji še eno porcijo ogljikovih hidratov (npr. riž, krompir, polnozrnat kruh) in ne izpusti nobenega obroka."
+   ],
+   "veryHigh": [
+    "Dodatna malica na dneve treninga: bogata z ogljikovimi hidrati, pred treningom ali po njem. Na dneve počitka jo lahko izpustiš.",
+    "Tvoj trening porabi zelo veliko energije. Na dneve treninga dodaj pri kosilu in večerji še eno porcijo ogljikovih hidratov in ne izpusti nobenega obroka. Pri takem obsegu je hujšanje smiselno le s podporo trenerja in diplomiranega dietetika."
+   ]
+  },
+  "trainingPace": "Del tvojega hujšanja izvira iz treninga, zato je nekoliko višji tedenski tempo mogoč. To ne pomeni, da moraš jesti manj. Ne krajšaj obrokov okoli treninga.",
+  "trainingWarn": "Opozorilni znaki premalo energije: stalna utrujenost, upad zmogljivosti, pogoste okužbe ali poškodbe, omotica, občutek mraza, težave s koncentracijo, izostanek menstruacije. Če jih opaziš, se pogovori s trenerjem in zdravnikom ter nehaj hujšati.",
+  "limited": "Z izbranimi nastavitvami je na voljo manj različic, zato se jedi ponavljajo.",
+  "notRecommendedTitle": "Ni priporočljivo",
+  "notRecommended": "Post, omejevanje tekočine, savna ali obleke za potenje, odvajala ali diuretiki, tablete za hujšanje in ekstremne diete. So nevarni in lahko škodijo tvoji zmogljivosti in zdravju.",
+  "teenTitle": "Za mladoletnike",
+  "teen": "Še rasteš in potrebuješ dovolj energije. O prehrani in težnostni kategoriji se pogovori s starši ali skrbniki in s trenerjem.",
+  "seasonTitle": "Sezonski nasveti",
+  "season": {
+   "winter": "Pozimi je pogosto na voljo zelje, korenje, rdeča pesa, gomoljna zelena, buče in shranjena jabolka.",
+   "spring": "Spomladi je pogosto na voljo špinača, redkvice in prve regionalne solate.",
+   "summer": "Poleti so pogosto na voljo paradižnik, paprika, bučke, kumare in jagodičevje.",
+   "autumn": "Jeseni so pogosto na voljo buče, jabolka, hruške, zelje, rdeča pesa in gobe."
+  },
+  "seasonNote": "Kaj je na voljo, se lahko razlikuje po trgovini ali tržnici.",
+  "importantTitle": "Pomembne opombe",
+  "important": [
+   "Ta načrt je splošna predloga in ne medicinski ali individualni prehranski nasvet.",
+   "Če imaš zdravstveno težavo, hude alergijske reakcije, motnjo hranjenja, jemlješ zdravila ali imaš vprašanja glede teže, se obrni na zdravnika ali diplomiranega dietetika.",
+   "Podatki o alergenih so splošni za posamezno sestavino. Pakirani izdelki se lahko razlikujejo: vedno preberi seznam sestavin. Navzkrižna kontaminacija ni upoštevana.",
+   "Arašidi in oreščki sta ločeni skupini alergenov. Izključeni sta bili le skupini, ki si ju obkljukal.",
+   "Alergije in hrana, ki je ne maraš, vnesene kot prosto besedilo, so bile primerjane le z imeni sestavin.",
+   "Aplikacija ne shranjuje tvojih vnosov."
+  ],
+  "cycleRow": "Ciklus (ocena)",
+  "cycleTitle": "Ciklus in teža",
+  "cycleGeneral": [
+   "Tvoja teža se lahko med ciklusom spreminja, predvsem zaradi zadrževanja vode v dneh pred menstruacijo in ob njenem začetku. To je običajno in nima zveze z maščobo v telesu.",
+   "Za primerjavo se po možnosti tehtaj v podobni fazi ciklusa. Če teža za kratek čas naraste, zaradi tega ne jej in ne pij manj.",
+   "Tvoje varno hujšanje na teden se zaradi ciklusa ne spremeni."
+  ],
+  "cycleActive": [
+   "Tedenski načrt označuje pričakovane dneve menstruacije (»Menstr. prič.«) in dneve z možnim zadrževanjem vode (»Voda mogoča«). To so ocene: stres, trening ali bolezen lahko premaknejo ciklus. Pri hormonski kontracepciji ali zelo nerednem ciklusu je bolje, da podatkov o ciklusu ne vneseš.",
+   "Na pričakovane dneve menstruacije kosilo in večerja vsebujeta jedi, bogate z železom, če to dovoljujejo tvoje nastavitve (v tedenskem načrtu označeno »(Fe)«), npr. z lečo, čičeriko, fižolom, tofujem, špinačo ali pustim govedom. Združi jih z virom vitamina C, kot so paprika, paradižnik ali pomaranče: to telesu pomaga pri absorpciji železa iz rastlinske hrane.",
+   "Če je menstruacija obilna ali zelo neredna ali si stalno utrujena oziroma sumiš na pomanjkanje železa, se obrni na zdravnika. Dodatkov železa ne začni jemati sama."
+  ],
+  "cyclePeriodShort": "Menstr. prič.",
+  "cycleWaterShort": "Voda mogoča",
+  "missing": "Za ta obrok z izbranimi nastavitvami ni primerne predloge. Poišči individualno svetovanje.",
+  "adult": "Odrasel",
+  "teenLabel": "Mladoletnik",
+  "inDays0": "danes",
+  "inDays": {
+   "one": "čez {n} dan",
+   "two": "čez {n} dni",
+   "few": "čez {n} dni",
+   "other": "čez {n} dni"
+  },
+  "day": "Dan {n}",
+  "weekTitle": "Tedenski načrt – teden {k} od {n} ({from} – {to})",
+  "rate": "do pribl. {max} kg",
+  "rateExtra": "do pribl. {max} kg (brez treninga: {base} kg)",
+  "cycleRowText": {
+   "one": "Zadnja menstruacija od {date}, dolžina ciklusa {len} dan",
+   "two": "Zadnja menstruacija od {date}, dolžina ciklusa {len} dni",
+   "few": "Zadnja menstruacija od {date}, dolžina ciklusa {len} dni",
+   "other": "Zadnja menstruacija od {date}, dolžina ciklusa {len} dni"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Ovseni kosmiči",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Polnozrnat kruh",
+    "amt": "2 rezini"
+   },
+   "noodles": {
+    "name": "Polnozrnate testenine",
+    "amt": "80 g (suha teža)"
+   },
+   "rice": {
+    "name": "Riž",
+    "amt": "70 g (suha teža)"
+   },
+   "millet": {
+    "name": "Proso",
+    "amt": "60 g (suha teža)"
+   },
+   "buckwheat": {
+    "name": "Ajda",
+    "amt": "60 g (suha teža)"
+   },
+   "potato": {
+    "name": "Krompir",
+    "amt": "3 srednji"
+   },
+   "polenta": {
+    "name": "Polenta (koruzni zdrob)",
+    "amt": "60 g (suha teža)"
+   },
+   "riceCakes": {
+    "name": "Riževi vaflji",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kvinoja",
+    "amt": "60 g (suha teža)"
+   },
+   "couscous": {
+    "name": "Polnozrnati kuskus",
+    "amt": "70 g (suha teža)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (suha teža)"
+   },
+   "sweetPotato": {
+    "name": "Sladki krompir",
+    "amt": "1 srednji"
+   },
+   "wrap": {
+    "name": "Polnozrnata tortilja",
+    "amt": "1 velika"
+   },
+   "milk": {
+    "name": "Mleko",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Navadni jogurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Posni skutin namaz (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Trdi sir (npr. Bergkäse)",
+    "amt": "2 rezini (pribl. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Ovsena pijača",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojin jogurt (nesladkan)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mocarela",
+    "amt": "½ kroglice (pribl. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Jajca",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Piščančje prsi",
+    "amt": "1 porcija (velikost dlani, pribl. 120 g)"
+   },
+   "turkey": {
+    "name": "Puranje prsi",
+    "amt": "1 porcija (velikost dlani, pribl. 120 g)"
+   },
+   "beef": {
+    "name": "Pusto goveje meso",
+    "amt": "1 porcija (velikost dlani, pribl. 120 g)"
+   },
+   "ham": {
+    "name": "Šunka",
+    "amt": "3 rezine"
+   },
+   "salmon": {
+    "name": "Losos",
+    "amt": "1 file (pribl. 120 g)"
+   },
+   "trout": {
+    "name": "Postrv",
+    "amt": "1 file (pribl. 120 g)"
+   },
+   "cod": {
+    "name": "Polenovka",
+    "amt": "1 file (pribl. 120 g)"
+   },
+   "tuna": {
+    "name": "Tuna (konzerva, v lastnem soku)",
+    "amt": "1 majhna konzerva (pribl. 80 g)"
+   },
+   "lentils": {
+    "name": "Leča",
+    "amt": "70 g (suha teža)"
+   },
+   "chickpeas": {
+    "name": "Čičerika",
+    "amt": "100 g (kuhana)"
+   },
+   "kidney": {
+    "name": "Rdeči fižol",
+    "amt": "80 g (kuhan)"
+   },
+   "blackBeans": {
+    "name": "Črni fižol",
+    "amt": "80 g (kuhan)"
+   },
+   "peas": {
+    "name": "Zeleni grah",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Humus",
+    "amt": "3 žlice"
+   },
+   "peanutButter": {
+    "name": "Arašidovo maslo",
+    "amt": "1 žlica"
+   },
+   "walnuts": {
+    "name": "Orehi",
+    "amt": "1 majhna pest"
+   },
+   "almonds": {
+    "name": "Mandlji",
+    "amt": "1 majhna pest"
+   },
+   "cashews": {
+    "name": "Indijski oreščki",
+    "amt": "1 majhna pest"
+   },
+   "pumpkinSeeds": {
+    "name": "Bučna semena",
+    "amt": "1 žlica"
+   },
+   "apple": {
+    "name": "Jabolko",
+    "amt": "1 celo"
+   },
+   "pear": {
+    "name": "Hruška",
+    "amt": "1 cela"
+   },
+   "banana": {
+    "name": "Banana",
+    "amt": "1 cela"
+   },
+   "orange": {
+    "name": "Pomaranča",
+    "amt": "1 cela"
+   },
+   "kiwi": {
+    "name": "Kivi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datlji",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Jagodičevje (sveže ali zamrznjeno)",
+    "amt": "1 velika pest"
+   },
+   "carrot": {
+    "name": "Korenje",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Buča hokaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Zelje",
+    "amt": "2 pesti"
+   },
+   "spinach": {
+    "name": "Špinača",
+    "amt": "1 velika pest"
+   },
+   "broccoli": {
+    "name": "Brokoli",
+    "amt": "2 pesti"
+   },
+   "tomato": {
+    "name": "Paradižnik",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Jajčevec",
+    "amt": "1 majhen"
+   },
+   "olives": {
+    "name": "Olive",
+    "amt": "1 majhna pest"
+   },
+   "cucumber": {
+    "name": "Kumara",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 cela"
+   },
+   "zucchini": {
+    "name": "Bučka",
+    "amt": "1 majhna"
+   },
+   "mushrooms": {
+    "name": "Gobe",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Rdeča pesa",
+    "amt": "2 majhni"
+   },
+   "salad": {
+    "name": "Listnata solata",
+    "amt": "1 velika porcija"
+   },
+   "celeriac": {
+    "name": "Gomoljna zelena",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Repično olje",
+    "amt": "1 žlica"
+   },
+   "oliveOil": {
+    "name": "Olivno olje",
+    "amt": "1 žlica"
+   },
+   "pumpkinOil": {
+    "name": "Štajersko bučno olje",
+    "amt": "1 čajna žlička"
+   },
+   "honey": {
+    "name": "Med",
+    "amt": "1 čajna žlička"
+   }
+  },
+  "dishes": {
+   "b1": "Ovsena kaša z mlekom, jabolkom in orehi",
+   "b2": "Ovsena kaša z ovseno pijačo, banano in bučnimi semeni",
+   "b3": "Skyr s jagodičevjem, bučnimi semeni in medom",
+   "b4": "Polnozrnat kruh z jajcem, paradižnikom in kumaro",
+   "b5": "Polnozrnat kruh s skutinim namazom, papriko in kumaro",
+   "b6": "Prosena kaša s hruško in bučnimi semeni",
+   "b7": "Sojin jogurt z banano, jagodičevjem in bučnimi semeni",
+   "b8": "Umešana jajca s papriko in ocvrtim krompirjem",
+   "b9": "Prosena kaša z mandlji in jabolkom",
+   "b10": "Skyr z mangom, kivijem in ovsenimi kosmiči",
+   "b11": "Polnozrnat kruh z avokadom in jajcem",
+   "b12": "Ovsena kaša z mangom in indijskimi oreščki",
+   "b13": "Kvinojina kaša z ovseno pijačo, kivijem in mandlji",
+   "s1": "Jabolko z orehi",
+   "s2": "Polnozrnat kruh z arašidovim maslom in banano",
+   "s3": "Navadni jogurt z jagodičevjem",
+   "s4": "Palčke korenja in kumare s humusom",
+   "s5": "Hruška z bučnimi semeni",
+   "s6": "Posni skutin namaz z jagodičevjem in medom",
+   "s7": "Riževi vaflji z banano",
+   "s8": "Trdo kuhana jajca s paradižnikom",
+   "s9": "Pomaranča z mandlji",
+   "s10": "Sojin jogurt z banano",
+   "s11": "Jabolko z bučnimi semeni",
+   "s12": "Skyr z mangom",
+   "s13": "Datlji z mandlji",
+   "s14": "Mocarela s paradižnikom",
+   "s15": "Polnozrnat kruh z avokadom",
+   "s16": "Mango z indijskimi oreščki",
+   "s17": "Kivi z navadnim jogurtom",
+   "t1": "Riževi vaflji z medom in banano",
+   "t2": "Skyr z ovsenimi kosmiči in jagodičevjem",
+   "t3": "Polnozrnat kruh s skutinim namazom in banano",
+   "t4": "Riževi vaflji z arašidovim maslom in banano",
+   "t5": "Sojin jogurt z ovsenimi kosmiči in banano",
+   "t6": "Prosena kaša z banano",
+   "t7": "Skodelica riža s sadjem, jagodičevjem in banano",
+   "t8": "Navadni jogurt z ovsenimi kosmiči in jabolkom",
+   "t9": "Datlji z banano in mandlji",
+   "t10": "Polnozrnata tortilja z arašidovim maslom in banano",
+   "l1": "Piščančje prsi z rižem in brokolijem",
+   "l2": "Lečina enolončnica z korenjem, krompirjem in gomoljno zeleno",
+   "l3": "Losos s krompirjem s peteršiljem in špinačo",
+   "l4": "Polnozrnate testenine s paradižnikovo omako in trakovi puranjih prsi",
+   "l5": "Čičerikina zelenjavna ponev s prosom",
+   "l6": "Tofu in zelenjava z woka z rižem",
+   "l7": "Postrv s krompirjem in zeljno solato",
+   "l8": "Pusto goveje meso z ajdo in zelenjavo",
+   "l9": "Zelenjavni omlet s solato in polnozrnatim kruhom",
+   "l10": "Solata s tuno in fižolom s polnozrnatim kruhom",
+   "l11": "Skledica kvinoje z avokadom, čičeriko in paradižnikom",
+   "l12": "Piščančje prsi s kuskusom in jajčevcem s papriko",
+   "l13": "Polenovka s sladkim krompirjem in brokolijem",
+   "l14": "Polnozrnata tortilja s puranjimi prsmi, solato in avokadom",
+   "l15": "Grška solata s feto, olivami in polnozrnatim kruhom",
+   "l16": "Riž s črnim fižolom, papriko in avokadom",
+   "d1": "Juha iz buče hokaido z bučnim oljem in polnozrnatim kruhom",
+   "d2": "Zelenjavna ponev z jajcem in krompirjem",
+   "d3": "Piščančje prsi s pečeno zelenjavo in krompirjem",
+   "d4": "Polnozrnate testenine s špinačo in skutinim namazom",
+   "d5": "Ponev z lososom, zelenjavo in rižem",
+   "d6": "Tofu in bučni kari z rižem",
+   "d7": "Krompirjeva solata z jajcem, kumaro in listnato solato",
+   "d8": "Polnozrnat kruh s šunko, sirom in solato",
+   "d9": "Enolončnica iz čičerike in špinače z rižem",
+   "d10": "Puranje prsi s polento in zelenjavo",
+   "d11": "Kari iz sladkega krompirja in leče s špinačo",
+   "d12": "Polnozrnate testenine z jajčevcem, paradižnikom in mocarelo",
+   "d13": "Losos s kvinojo in zelenim grahom",
+   "d14": "Bulgur in zelenjavna ponev z jajcem",
+   "d15": "Skledica tofuja in riža z avokadom in korenjem"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 rezina",
+   "o3": "½",
+   "o4": "50 g (suha teža)",
+   "o5": "1 majhen",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (žita)",
+   "crustaceans": "Raki",
+   "eggs": "Jajca",
+   "fish": "Ribe",
+   "peanuts": "Arašidi",
+   "soy": "Soja",
+   "milk": "Mleko",
+   "nuts": "Oreščki",
+   "celery": "Zelena",
+   "mustard": "Gorčica",
+   "sesame": "Sezam",
+   "sulphites": "Sulfiti",
+   "lupin": "Volčji bob",
+   "molluscs": "Mehkužci"
+  },
+  "slots": {
+   "breakfast": "Zajtrk",
+   "snack1": "Dopoldanska malica",
+   "lunch": "Kosilo",
+   "snack2": "Popoldanska malica (okoli treninga)",
+   "dinner": "Večerja",
+   "training": "Okoli treninga (na dneve treninga)"
+  }
+ }
+}

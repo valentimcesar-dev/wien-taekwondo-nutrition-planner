@@ -1,6 +1,6 @@
 {
   "appId": "com.wientaekwondo.planner",
-  "appName": "Wien Taekwondo Planner",
+  "appName": "Wien Taekwondo Nutrition Planner",
   "webDir": "../public",
   "server": {
     "androidScheme": "https"

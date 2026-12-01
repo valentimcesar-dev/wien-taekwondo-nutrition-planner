@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "nl",
+  "name": "Nederlands",
+  "flag": "nl",
+  "decimal": ",",
+  "date": "DD-MM-YYYY",
+  "short": "DD-MM"
+ },
+ "weekdays": [
+  "Zo",
+  "Ma",
+  "Di",
+  "Wo",
+  "Do",
+  "Vr",
+  "Za"
+ ],
+ "ui": {
+  "title": "Wedstrijd-voedingsplanner",
+  "intro": "Vul je gewicht, de wedstrijddatum en je streefgewicht in. Je krijgt een algemeen, evenwichtig voedingsschema als pdf – zonder vasten, zonder vochtbeperking en zonder extreme diëten.",
+  "privacy": "Je invoer wordt niet opgeslagen.",
+  "hBasics": "Jouw gegevens",
+  "age": "Leeftijdsgroep",
+  "ageEmpty": "Maak een keuze",
+  "teen": "Tiener (onder de 18)",
+  "adult": "Volwassene (18 jaar en ouder)",
+  "sex": "Geslacht",
+  "sexNone": "Zeg ik liever niet",
+  "male": "Man",
+  "female": "Vrouw",
+  "hCycle": "Cyclus (optioneel)",
+  "hintCycle": "Optioneel. Vul de eerste dag van je laatste menstruatie en je cyclusduur in. Het plan markeert dan de verwachte menstruatiedagen en dagen met mogelijk vochtvasthouding, en gebruikt ijzerrijke gerechten op menstruatiedagen. Je veilige gewichtsverlies verandert hierdoor niet. Laat de velden leeg bij hormonale anticonceptie of een zeer onregelmatige cyclus. Er wordt niets opgeslagen.",
+  "lastPeriod": "Eerste dag van je laatste menstruatie",
+  "cycleLen": "Cyclusduur (dagen)",
+  "tagPeriod": "Menstr. verw.",
+  "tagWater": "Vocht mogelijk",
+  "ironTag": "ijzerrijk",
+  "errCycle": "Controleer de cyclus: menstruatie begonnen vandaag of maximaal 120 dagen geleden, cyclusduur 21–40 dagen.",
+  "date": "Wedstrijddatum",
+  "current": "Gewicht vandaag (kg)",
+  "target": "Streefgewicht / gewichtsklasse (kg)",
+  "hTraining": "Jouw training",
+  "hintTraining": "Hoeveel uur per week train je en hoe zwaar is dat gemiddeld? Meer training kost meer energie – je plan wordt daarop afgestemd.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Duurtraining / cardio",
+   "strength": "Krachttraining",
+   "other": "Overig (bijv. fietsen, stretchen)"
+  },
+  "classes": {
+   "high": "Hoge intensiteit",
+   "mid": "Gemiddelde intensiteit",
+   "low": "Lage intensiteit"
+  },
+  "hours": "Uren / week",
+  "effort": "Inspanning",
+  "hUnit": " u",
+  "efforts": [
+   "–",
+   "zeer licht",
+   "zeer licht",
+   "licht",
+   "licht",
+   "matig",
+   "matig",
+   "zwaar",
+   "zwaar",
+   "zeer zwaar",
+   "maximaal"
+  ],
+  "tiers": {
+   "none": "geen training ingevoerd",
+   "light": "licht",
+   "moderate": "matig",
+   "high": "hoog",
+   "veryHigh": "zeer hoog"
+  },
+  "tierLabel": "Trainingsbelasting",
+  "rateLabel": "Maximaal gewichtsverlies per week",
+  "errTraining": "Controleer je trainingsuren (maximaal 40 uur per week in totaal).",
+  "weighIn": "Weging",
+  "wiBefore": "Dag vóór de wedstrijd",
+  "wiSame": "Op wedstrijddag",
+  "trainingDays": "Trainingsdagen / week",
+  "hProgress": "Voortgangscontrole",
+  "hintProgress": "Na ongeveer een week: vul je startgewicht en de startdatum in, en vul hierboven je gewicht van vandaag, streefgewicht, wedstrijddatum en training in. Er wordt niets opgeslagen.",
+  "startKg": "Startgewicht (kg)",
+  "startDate": "Startdatum van het plan",
+  "progressBtn": "Voortgang controleren",
+  "progLost": "Tot nu toe afgevallen",
+  "progRate": "Tempo per week",
+  "progMax": "Veilig maximum per week",
+  "progPlanned": "Tot nu toe gepland",
+  "errProgress": "Vul een startgewicht en een startdatum in (vandaag of eerder).",
+  "hFood": "Voeding",
+  "diet": "Dieet",
+  "diets": {
+   "omnivore": "Alles",
+   "pescatarian": "Pescotarisch (vis, geen vlees)",
+   "vegetarian": "Vegetarisch",
+   "vegan": "Veganistisch",
+   "halal": "Geen varkensvlees (halalgericht)"
+  },
+  "allergens": "Allergieën (EU-allergenen)",
+  "hintAllergens": "Pinda's en noten zijn aparte groepen. Vink beide aan als je beide moet vermijden.",
+  "lactose": "Lactose-intolerantie",
+  "other": "Andere allergieën / intoleranties (scheid met komma's)",
+  "dislikes": "Voedingsmiddelen die ik niet lekker vind (scheid met komma's)",
+  "submit": "Plan maken",
+  "working": "Even geduld …",
+  "daysLeft": "Dagen tot de wedstrijd",
+  "toGo": "Verschil met streefgewicht",
+  "kgUnit": "kg",
+  "previewTitle": "Voorbeeld: een dag",
+  "weekMenuTitle": "Weekmenu's tot de wedstrijd",
+  "weekMenuHint": "Voor elke week tot de wedstrijd is er een apart menu. Kies de week. Het volledige menu voor alle weken staat in de pdf.",
+  "restSnack": "Rustdag – geen extra tussendoortje",
+  "trainDay": "Training",
+  "restDay": "Rustdag",
+  "pdf": "Pdf downloaden",
+  "contains": "Bevat:",
+  "noOption": "Voor deze maaltijd is er met jouw keuzes geen geschikt schema. Vraag om persoonlijk advies.",
+  "errAge": "Kies een leeftijdsgroep.",
+  "errNum": "Vul geldige gewichten in (30–200 kg).",
+  "errDate": "Kies een geldige datum.",
+  "errNet": "Verbinding mislukt. Probeer het opnieuw.",
+  "privacyApp": "Je invoer wordt niet op onze server opgeslagen. Bewaarde plannen blijven op je eigen apparaat, niet bij ons.",
+  "save": "Plan op dit apparaat bewaren",
+  "saved": "Op dit apparaat bewaard.",
+  "hHistory": "Bewaarde plannen",
+  "hintHistory": "Opgeslagen op je apparaat, niet op onze server. Afhankelijk van de instellingen van je apparaat kunnen back-ups (bijv. iCloud) deze gegevens bevatten. Een bewaard plan bevat je invoer (bijv. gewicht, allergieën, cyclus indien ingevuld). Bij het openen wordt het plan opnieuw berekend (internet nodig). Als je niets bewaart, blijft er niets op het apparaat staan.",
+  "noPlans": "Nog geen bewaarde plannen.",
+  "open": "Openen",
+  "del": "Verwijderen",
+  "clearAll": "Alle bewaarde plannen verwijderen",
+  "confirmDel": "Dit bewaarde plan verwijderen?",
+  "confirmClear": "Alle bewaarde plannen op dit apparaat verwijderen?",
+  "savedOn": "Bewaard op",
+  "toTarget": "Streefgewicht",
+  "foot": "Algemeen schema, geen medisch of persoonlijk voedingsadvies. Bij een medische aandoening, ernstige allergieën of vragen over je gewicht: vraag een arts of een geregistreerd diëtist. De allergeneninformatie is algemeen voor het ingrediënt; lees bij verpakte producten altijd de ingrediëntenlijst.",
+  "trainingTotal": "Totale training: {h} uur per week",
+  "rate": "tot ca. {max} kg",
+  "rateExtra": "tot ca. {max} kg (zonder jouw training: {base} kg)",
+  "weekLabel": "Week {k} van {n} ({from} – {to})",
+  "dUnit": {
+   "one": " dag",
+   "other": " dagen"
+  }
+ },
+ "msg": {
+  "invalid": "Controleer je invoer.",
+  "pastDate": "De wedstrijddatum ligt in het verleden.",
+  "tooFar": "De wedstrijddatum ligt te ver in de toekomst (maximaal 400 dagen).",
+  "blockedTotal": "Voor dit streefgewicht wordt geen plan gemaakt: het benodigde gewichtsverlies is te groot om veilig te bereiken. Bespreek met je trainer of een andere gewichtsklasse beter bij je past.",
+  "blockedTime": "Voor dit streefgewicht wordt geen plan gemaakt: het benodigde gewichtsverlies is in de resterende tijd niet veilig haalbaar. Bespreek met je trainer een andere gewichtsklasse of een latere wedstrijd.",
+  "maintain": "Je streefgewicht is gelijk aan of hoger dan je huidige gewicht. Je hoeft niet af te vallen – het plan ondersteunt je met evenwichtige sportvoeding.",
+  "ok": "Je doel ligt binnen een voorzichtig bereik. Het plan is een algemeen schema zonder vasten of vochtbeperking.",
+  "warn": {
+   "highLossHighLoad": "Let op: veel training in combinatie met een gewichtsverlies dicht bij de grens vergroot het risico dat je te weinig eet voor je energiebehoefte. Eet genoeg rond de training en bespreek met je trainer of het doel realistisch is.",
+   "cycleWeighIn": "Cyclus: je weging of wedstrijd valt waarschijnlijk in een fase waarin je gewicht door vochtvasthouding iets hoger kan zijn. Dat is normaal en geen reden om minder te eten of te drinken. Bespreek het op tijd met je trainer (bijv. over gewichtsklasse en timing). De voorspelling is slechts een schatting.",
+   "cycleFar": "Cyclus: de weging en de wedstrijd liggen te ver weg om je cyclus zinvol te voorspellen. Maak het plan opnieuw als de datum dichterbij is en je een recentere menstruatie hebt ingevoerd.",
+   "taper": "Wedstrijdweek: we gaan ervan uit dat je minder gaat trainen, daarom tellen je opgegeven trainingsuren maar gedeeltelijk mee."
+  },
+  "progress": {
+   "tooEarly": "Te vroeg voor een voortgangscontrole. Weeg jezelf opnieuw minstens een paar dagen na de startdatum.",
+   "reached": "Je hebt je streefgewicht bereikt. Houd het vast met evenwichtig eten – val niet verder af.",
+   "tooFast": "Je valt sneller af dan veilig is. Eet meer, vooral rond de training, en val niet verder af voordat je met je trainer hebt gesproken.",
+   "notReachable": "Het streefgewicht is in de resterende tijd niet meer veilig haalbaar. Bespreek met je trainer een andere gewichtsklasse of een latere wedstrijd.",
+   "cycleHigh": "Cyclus: je gewicht van vandaag is waarschijnlijk iets hoger door vochtvasthouding. Vergelijk met een waarde uit een vergelijkbare cyclusfase voordat je iets verandert – en eet daarom niet minder.",
+   "cycleLow": "Cyclus: je startgewicht is waarschijnlijk gemeten in een fase met meer vocht in het lichaam. Een deel van het verlies kan vocht zijn, dus de echte voortgang is waarschijnlijk kleiner.",
+   "behind": "Je loopt een beetje achter op het plan. Dat is prima: snijd niet in je eten, houd je aan de maaltijden en controleer volgende week opnieuw.",
+   "onTrack": "Je ligt op schema en binnen het veilige bereik. Ga zo door."
+  },
+  "noOption": "Voor deze maaltijd is er met jouw keuzes geen geschikt schema. Vraag om persoonlijk advies van een voedingsprofessional."
+ },
+ "pdf": {
+  "title": "Wedstrijd-voedingsplan",
+  "subtitle": "Algemeen schema voor sportvoeding",
+  "summary": "Jouw gegevens",
+  "competition": "Wedstrijd",
+  "weightToday": "Gewicht vandaag",
+  "targetWeight": "Streefgewicht",
+  "diet": "Dieet",
+  "dietNames": {
+   "omnivore": "Alles",
+   "pescatarian": "Pescotarisch",
+   "vegetarian": "Vegetarisch",
+   "vegan": "Veganistisch",
+   "halal": "Geen varkensvlees (halalgericht)"
+  },
+  "allergies": "Allergieën / intoleranties",
+  "lactose": "Lactose-intolerantie",
+  "dislikes": "Niet lekker",
+  "none": "niet opgegeven",
+  "howTitle": "Zo werkt het plan",
+  "how": [
+   "Bordmethode: ongeveer de helft groente of fruit, een kwart koolhydraten (bijv. volkoren, aardappelen, rijst, gierst), een kwart eiwit.",
+   "3 hoofdmaaltijden en 2 tussendoortjes. Sla geen maaltijden over.",
+   "Drink de hele dag water of ongezoete thee. Beperk je vochtinname niet.",
+   "Rond de training: een lichte, koolhydraatrijke snack (bijv. banaan, rijstwafels) ongeveer 1–2 uur ervoor, daarna eiwitten en koolhydraten.",
+   "Probeer in de wedstrijdweek geen nieuwe voedingsmiddelen uit.",
+   "Hoeveelheden zijn huishoudelijke maten en richtlijnen, geen persoonlijke streefwaarden."
+  ],
+  "dayPlan": "Dagplan – voorbeelddag",
+  "contains": "Bevat:",
+  "weekPlan": "Weekplan",
+  "pageWord": "Pagina",
+  "slotsShort": {
+   "breakfast": "Ontbijt",
+   "snack1": "Tussendoortje ochtend",
+   "lunch": "Lunch",
+   "snack2": "Tussendoortje middag",
+   "training": "Rond de training",
+   "dinner": "Avondeten"
+  },
+  "trainingDaysRow": "Trainingsdagen per week",
+  "weighInRow": "Weging",
+  "weighIn": {
+   "dayBefore": "dag vóór de wedstrijd",
+   "sameDay": "op wedstrijddag"
+  },
+  "warnTitle": "Let op",
+  "trainShort": "Training",
+  "restShort": "Rustdag",
+  "restCell": "Rustdag – geen extra snack",
+  "checkTitle": "Wekelijkse controlepunten",
+  "checkIntro": "Weeg jezelf één keer per week op hetzelfde tijdstip (bijv. 's ochtends na het opstaan). Als je onder de grens \"niet lager dan\" zit, val je te snel af: eet meer en bespreek het met je trainer. Online kun je met je startgewicht en startdatum een voortgangscontrole doen.",
+  "checkCols": [
+   "Datum",
+   "Plangewicht",
+   "Niet lager dan"
+  ],
+  "countTitle": "De laatste dagen voor de weging en de wedstrijd",
+  "countIntro": "Geen nieuwe voedingsmiddelen, niet vasten, geen vochtbeperking. Eet en drink zoals je van de training gewend bent.",
+  "countTexts": {
+   "normal": "Eet zoals gewoonlijk: 3 maaltijden en tussendoortjes, water of ongezoete thee naar dorst. Alleen vertrouwde voedingsmiddelen, probeer niets nieuws.",
+   "dayBefore": "Vertrouwde, goed verdraagbare maaltijden rijk aan koolhydraten (bijv. rijst, pasta, aardappelen, brood), matig eiwit, niet te vet. Drink normaal. Eet 's avonds niet te laat of te zwaar.",
+   "weighInDay": "Vóór de weging: je gebruikelijke ontbijt, drink normaal. Na de weging: eet en drink meteen (koolhydraten, wat eiwit, water) en blijf de rest van de dag regelmatig eten.",
+   "competition": "Je gebruikelijke ontbijt ongeveer 3–4 uur vóór het eerste gevecht. Tussen de gevechten kleine, licht verteerbare koolhydraatsnacks (bijv. banaan, rijstwafels) en water. Daarna eiwitten en koolhydraten.",
+   "weighInAndCompetition": "Je gebruikelijke ontbijt ruim op tijd, drink normaal – je hoeft niets weg te laten. Eet en drink na de weging (banaan, rijstwafels, water). Tussen de gevechten kleine koolhydraatsnacks en water, daarna eiwitten en koolhydraten."
+  },
+  "countNames": {
+   "normal": "Gewone dag",
+   "dayBefore": "Dag vóór de weging",
+   "weighInDay": "Wegingsdag",
+   "competition": "Wedstrijddag",
+   "weighInAndCompetition": "Weging en wedstrijddag"
+  },
+  "fightWeekTitle": "Wedstrijdweek",
+  "trainingRow": "Training per week",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Cardio",
+   "strength": "Kracht",
+   "other": "Overig"
+  },
+  "effortShort": "inspanning",
+  "hoursShort": "u",
+  "loadRow": "Trainingsbelasting",
+  "tiers": {
+   "none": "geen training ingevoerd",
+   "light": "licht",
+   "moderate": "matig",
+   "high": "hoog",
+   "veryHigh": "zeer hoog"
+  },
+  "rateRow": "Max. gewichtsverlies per week",
+  "trainingTitle": "Training en voeding",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Je training is vrij licht. Het plan blijft bij het basisschema."
+   ],
+   "moderate": [
+    "Extra tussendoortje op trainingsdagen: licht en koolhydraatrijk, ongeveer 1–2 uur vóór de training of erna. Op rustdagen kun je het overslaan."
+   ],
+   "high": [
+    "Extra tussendoortje op trainingsdagen: koolhydraatrijk, voor of na de training. Op rustdagen kun je het overslaan.",
+    "Je training kost veel energie. Voeg op trainingsdagen bij de lunch en het avondeten één extra portie koolhydraten toe (bijv. rijst, aardappelen, volkorenbrood) en sla geen maaltijd over."
+   ],
+   "veryHigh": [
+    "Extra tussendoortje op trainingsdagen: koolhydraatrijk, voor of na de training. Op rustdagen kun je het overslaan.",
+    "Je training kost heel veel energie. Voeg op trainingsdagen bij de lunch en het avondeten één extra portie koolhydraten toe en sla geen maaltijd over. Bij dit volume is afvallen alleen verstandig met begeleiding van je trainer en een geregistreerd diëtist."
+   ]
+  },
+  "trainingPace": "Een deel van je gewichtsverlies komt door de training, daarom is een iets hoger weektempo mogelijk. Het betekent niet dat je minder moet eten. Bezuinig niet op maaltijden rond de training.",
+  "trainingWarn": "Waarschuwingssignalen van te weinig energie: voortdurende vermoeidheid, achteruitgang in prestaties, vaak ziek of geblesseerd, duizeligheid, het koud hebben, concentratieproblemen, uitblijvende menstruatie. Merk je dit, praat dan met je trainer en een arts en stop met afvallen.",
+  "limited": "Met jouw keuzes zijn er minder varianten beschikbaar, daarom komen gerechten terug.",
+  "notRecommendedTitle": "Niet aan te raden",
+  "notRecommended": "Vasten, vochtbeperking, sauna of zweetpakken, laxeermiddelen of plaspillen, afslankpillen en extreme diëten. Ze zijn gevaarlijk en kunnen je prestaties en gezondheid schaden.",
+  "teenTitle": "Voor tieners",
+  "teen": "Je bent nog in de groei en hebt voldoende energie nodig. Bespreek voeding en gewichtsklasse met je ouders of voogden en met je trainer.",
+  "seasonTitle": "Seizoenstips",
+  "season": {
+   "winter": "In de winter zijn er vaak kool, wortels, rode bieten, knolselderij, pompoen en bewaarappels.",
+   "spring": "In de lente zijn er vaak spinazie, radijsjes en de eerste regionale sla.",
+   "summer": "In de zomer zijn er vaak tomaten, paprika's, courgettes, komkommers en bessen.",
+   "autumn": "In de herfst zijn er vaak pompoen, appels, peren, kool, rode bieten en paddenstoelen."
+  },
+  "seasonNote": "Wat verkrijgbaar is kan per winkel of markt verschillen.",
+  "importantTitle": "Belangrijke opmerkingen",
+  "important": [
+   "Dit plan is een algemeen schema en geen medisch of persoonlijk voedingsadvies.",
+   "Bij een medische aandoening, ernstige allergische reacties, een eetstoornis, medicijngebruik of vragen over je gewicht: vraag een arts of een geregistreerd diëtist.",
+   "De allergeneninformatie is algemeen voor het ingrediënt. Verpakte producten kunnen afwijken: lees altijd de ingrediëntenlijst. Kruisbesmetting is niet meegenomen.",
+   "Pinda's en noten zijn aparte allergeengroepen. Alleen de groepen die je hebt aangevinkt zijn uitgesloten.",
+   "Allergieën en afkeuren die als vrije tekst zijn ingevoerd, zijn alleen vergeleken met ingrediëntnamen.",
+   "De app slaat je invoer niet op."
+  ],
+  "cycleRow": "Cyclus (schatting)",
+  "cycleTitle": "Cyclus en gewicht",
+  "cycleGeneral": [
+   "Je gewicht kan tijdens je cyclus schommelen, vooral door vochtvasthouding in de dagen vóór en aan het begin van je menstruatie. Dat is normaal en heeft niets met lichaamsvet te maken.",
+   "Weeg jezelf voor vergelijkingen zo mogelijk in een vergelijkbare cyclusfase. Als je gewicht kort stijgt, eet of drink dan niet minder.",
+   "Je veilige gewichtsverlies per week verandert niet door je cyclus."
+  ],
+  "cycleActive": [
+   "Het weekplan markeert verwachte menstruatiedagen (\"Menstr. verw.\") en dagen met mogelijk vochtvasthouding (\"Vocht mogelijk\"). Dit zijn schattingen: stress, training of ziekte kunnen je cyclus verschuiven. Bij hormonale anticonceptie of een zeer onregelmatige cyclus laat je de cyclusinvoer beter weg.",
+   "Op verwachte menstruatiedagen bevatten lunch en avondeten ijzerrijke gerechten voor zover je keuzes dat toelaten (gemarkeerd met \"(Fe)\" in het weekplan), bijv. met linzen, kikkererwten, bonen, tofu, spinazie of mager rundvlees. Combineer ze met een bron van vitamine C, zoals paprika, tomaten of sinaasappels: dat helpt je lichaam ijzer uit plantaardig voedsel op te nemen.",
+   "Als je menstruatie hevig of zeer onregelmatig is, of als je voortdurend moe bent of een ijzertekort vermoedt, vraag dan een arts. Begin niet op eigen houtje met ijzersupplementen."
+  ],
+  "cyclePeriodShort": "Menstr. verw.",
+  "cycleWaterShort": "Vocht mogelijk",
+  "missing": "Voor deze maaltijd is er met jouw keuzes geen geschikt schema. Vraag om persoonlijk advies.",
+  "adult": "Volwassene",
+  "teenLabel": "Tiener",
+  "inDays0": "vandaag",
+  "inDays": {
+   "one": "over {n} dag",
+   "other": "over {n} dagen"
+  },
+  "day": "Dag {n}",
+  "weekTitle": "Weekplan – week {k} van {n} ({from} – {to})",
+  "rate": "tot ca. {max} kg",
+  "rateExtra": "tot ca. {max} kg (zonder training: {base} kg)",
+  "cycleRowText": {
+   "one": "Laatste menstruatie vanaf {date}, cyclusduur {len} dag",
+   "other": "Laatste menstruatie vanaf {date}, cyclusduur {len} dagen"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Havermout",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Volkorenbrood",
+    "amt": "2 sneetjes"
+   },
+   "noodles": {
+    "name": "Volkorenpasta",
+    "amt": "80 g (droog gewicht)"
+   },
+   "rice": {
+    "name": "Rijst",
+    "amt": "70 g (droog gewicht)"
+   },
+   "millet": {
+    "name": "Gierst",
+    "amt": "60 g (droog gewicht)"
+   },
+   "buckwheat": {
+    "name": "Boekweit",
+    "amt": "60 g (droog gewicht)"
+   },
+   "potato": {
+    "name": "Aardappelen",
+    "amt": "3 middelgrote"
+   },
+   "polenta": {
+    "name": "Polenta (maïsgriesmeel)",
+    "amt": "60 g (droog gewicht)"
+   },
+   "riceCakes": {
+    "name": "Rijstwafels",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (droog gewicht)"
+   },
+   "couscous": {
+    "name": "Volkoren couscous",
+    "amt": "70 g (droog gewicht)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (droog gewicht)"
+   },
+   "sweetPotato": {
+    "name": "Zoete aardappel",
+    "amt": "1 middelgrote"
+   },
+   "wrap": {
+    "name": "Volkoren wrap (tortilla)",
+    "amt": "1 grote"
+   },
+   "milk": {
+    "name": "Melk",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Naturel yoghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Magere kwark (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Harde kaas (bijv. Bergkäse)",
+    "amt": "2 plakken (ca. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Haverdrink",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojayoghurt (ongezoet)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ bol (ca. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Eieren",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kipfilet",
+    "amt": "1 portie (handpalmgroot, ca. 120 g)"
+   },
+   "turkey": {
+    "name": "Kalkoenfilet",
+    "amt": "1 portie (handpalmgroot, ca. 120 g)"
+   },
+   "beef": {
+    "name": "Mager rundvlees",
+    "amt": "1 portie (handpalmgroot, ca. 120 g)"
+   },
+   "ham": {
+    "name": "Ham",
+    "amt": "3 plakjes"
+   },
+   "salmon": {
+    "name": "Zalm",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "trout": {
+    "name": "Forel",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "cod": {
+    "name": "Kabeljauw",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "tuna": {
+    "name": "Tonijn (blik, op water)",
+    "amt": "1 klein blik (ca. 80 g)"
+   },
+   "lentils": {
+    "name": "Linzen",
+    "amt": "70 g (droog gewicht)"
+   },
+   "chickpeas": {
+    "name": "Kikkererwten",
+    "amt": "100 g (gekookt)"
+   },
+   "kidney": {
+    "name": "Kidneybonen",
+    "amt": "80 g (gekookt)"
+   },
+   "blackBeans": {
+    "name": "Zwarte bonen",
+    "amt": "80 g (gekookt)"
+   },
+   "peas": {
+    "name": "Groene erwten",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 eetlepels"
+   },
+   "peanutButter": {
+    "name": "Pindakaas",
+    "amt": "1 eetlepel"
+   },
+   "walnuts": {
+    "name": "Walnoten",
+    "amt": "1 klein handje"
+   },
+   "almonds": {
+    "name": "Amandelen",
+    "amt": "1 klein handje"
+   },
+   "cashews": {
+    "name": "Cashewnoten",
+    "amt": "1 klein handje"
+   },
+   "pumpkinSeeds": {
+    "name": "Pompoenpitten",
+    "amt": "1 eetlepel"
+   },
+   "apple": {
+    "name": "Appel",
+    "amt": "1 hele"
+   },
+   "pear": {
+    "name": "Peer",
+    "amt": "1 hele"
+   },
+   "banana": {
+    "name": "Banaan",
+    "amt": "1 hele"
+   },
+   "orange": {
+    "name": "Sinaasappel",
+    "amt": "1 hele"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dadels",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Bessen (vers of diepvries)",
+    "amt": "1 grote handvol"
+   },
+   "carrot": {
+    "name": "Wortelen",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido-pompoen",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kool",
+    "amt": "2 vuisten"
+   },
+   "spinach": {
+    "name": "Spinazie",
+    "amt": "1 grote handvol"
+   },
+   "broccoli": {
+    "name": "Broccoli",
+    "amt": "2 vuisten"
+   },
+   "tomato": {
+    "name": "Tomaten",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avocado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Aubergine",
+    "amt": "1 kleine"
+   },
+   "olives": {
+    "name": "Olijven",
+    "amt": "1 klein handje"
+   },
+   "cucumber": {
+    "name": "Komkommer",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 hele"
+   },
+   "zucchini": {
+    "name": "Courgette",
+    "amt": "1 kleine"
+   },
+   "mushrooms": {
+    "name": "Champignons",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Rode biet",
+    "amt": "2 kleine"
+   },
+   "salad": {
+    "name": "Bladsla",
+    "amt": "1 grote portie"
+   },
+   "celeriac": {
+    "name": "Knolselderij",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Koolzaadolie",
+    "amt": "1 eetlepel"
+   },
+   "oliveOil": {
+    "name": "Olijfolie",
+    "amt": "1 eetlepel"
+   },
+   "pumpkinOil": {
+    "name": "Stiersche pompoenpitolie",
+    "amt": "1 theelepel"
+   },
+   "honey": {
+    "name": "Honing",
+    "amt": "1 theelepel"
+   }
+  },
+  "dishes": {
+   "b1": "Havermoutpap met melk, appel en walnoten",
+   "b2": "Havermoutpap met haverdrink, banaan en pompoenpitten",
+   "b3": "Skyrbowl met bessen, pompoenpitten en honing",
+   "b4": "Volkorenbrood met ei, tomaat en komkommer",
+   "b5": "Volkorenbrood met kwark, paprika en komkommer",
+   "b6": "Gierstpap met peer en pompoenpitten",
+   "b7": "Sojayoghurt met banaan, bessen en pompoenpitten",
+   "b8": "Roerei met paprika en gebakken aardappelen",
+   "b9": "Gierstpap met amandelen en appel",
+   "b10": "Skyr met mango, kiwi en havermout",
+   "b11": "Volkorenbrood met avocado en ei",
+   "b12": "Havermoutpap met mango en cashewnoten",
+   "b13": "Quinoapap met haverdrink, kiwi en amandelen",
+   "s1": "Appel met walnoten",
+   "s2": "Volkorenbrood met pindakaas en banaan",
+   "s3": "Naturel yoghurt met bessen",
+   "s4": "Wortel- en komkommerstaafjes met hummus",
+   "s5": "Peer met pompoenpitten",
+   "s6": "Magere kwark met bessen en honing",
+   "s7": "Rijstwafels met banaan",
+   "s8": "Hardgekookte eieren met tomaten",
+   "s9": "Sinaasappel met amandelen",
+   "s10": "Sojayoghurt met banaan",
+   "s11": "Appel met pompoenpitten",
+   "s12": "Skyr met mango",
+   "s13": "Dadels met amandelen",
+   "s14": "Mozzarella met tomaten",
+   "s15": "Volkorenbrood met avocado",
+   "s16": "Mango met cashewnoten",
+   "s17": "Kiwi met naturel yoghurt",
+   "t1": "Rijstwafels met honing en banaan",
+   "t2": "Skyr met havermout en bessen",
+   "t3": "Volkorenbrood met kwark en banaan",
+   "t4": "Rijstwafels met pindakaas en banaan",
+   "t5": "Sojayoghurt met havermout en banaan",
+   "t6": "Gierstpap met banaan",
+   "t7": "Rijst-fruitbowl met bessen en banaan",
+   "t8": "Naturel yoghurt met havermout en appel",
+   "t9": "Dadels met banaan en amandelen",
+   "t10": "Volkoren wrap met pindakaas en banaan",
+   "l1": "Kipfilet met rijst en broccoli",
+   "l2": "Linzenstoof met wortelen, aardappelen en knolselderij",
+   "l3": "Zalm met peterselieaardappelen en spinazie",
+   "l4": "Volkorenpasta met tomatensaus en kalkoenreepjes",
+   "l5": "Kikkererwten-groentepan met gierst",
+   "l6": "Tofu-groentewok met rijst",
+   "l7": "Forel met aardappelen en koolsalade",
+   "l8": "Mager rundvlees met boekweit en groenten",
+   "l9": "Groente-omelet met sla en volkorenbrood",
+   "l10": "Tonijn-bonensalade met volkorenbrood",
+   "l11": "Quinoabowl met avocado, kikkererwten en tomaten",
+   "l12": "Kipfilet met couscous en aubergine-paprikagroenten",
+   "l13": "Kabeljauw met zoete aardappel en broccoli",
+   "l14": "Volkoren wrap met kalkoenfilet, sla en avocado",
+   "l15": "Griekse salade met feta, olijven en volkorenbrood",
+   "l16": "Rijst met zwarte bonen, paprika en avocado",
+   "d1": "Hokkaido-pompoensoep met pompoenpitolie en volkorenbrood",
+   "d2": "Groentepan met ei en aardappelen",
+   "d3": "Kipfilet met ovengroenten en aardappelen",
+   "d4": "Volkorenpasta met spinazie en kwark",
+   "d5": "Zalm-, groente- en rijstpan",
+   "d6": "Tofu-pompoencurry met rijst",
+   "d7": "Aardappelsalade met ei, komkommer en bladsla",
+   "d8": "Volkorenbrood met ham, kaas en sla",
+   "d9": "Kikkererwten-spinaziestoof met rijst",
+   "d10": "Kalkoenfilet met polenta en groenten",
+   "d11": "Zoete aardappel-linzencurry met spinazie",
+   "d12": "Volkorenpasta met aubergine, tomaten en mozzarella",
+   "d13": "Zalm met quinoa en groene erwten",
+   "d14": "Bulgur-groentepan met ei",
+   "d15": "Tofu-rijstbowl met avocado en wortelen"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 sneetje",
+   "o3": "½",
+   "o4": "50 g (droog gewicht)",
+   "o5": "1 kleine",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (granen)",
+   "crustaceans": "Schaaldieren",
+   "eggs": "Eieren",
+   "fish": "Vis",
+   "peanuts": "Pinda's",
+   "soy": "Soja",
+   "milk": "Melk",
+   "nuts": "Noten",
+   "celery": "Selderij",
+   "mustard": "Mosterd",
+   "sesame": "Sesamzaad",
+   "sulphites": "Sulfiet",
+   "lupin": "Lupine",
+   "molluscs": "Weekdieren"
+  },
+  "slots": {
+   "breakfast": "Ontbijt",
+   "snack1": "Tussendoortje ochtend",
+   "lunch": "Lunch",
+   "snack2": "Tussendoortje middag (rond de training)",
+   "dinner": "Avondeten",
+   "training": "Rond de training (op trainingsdagen)"
+  }
+ }
+}

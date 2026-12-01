@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "en",
+  "name": "English",
+  "flag": "gb",
+  "decimal": ".",
+  "date": "YYYY-MM-DD",
+  "short": "MM-DD"
+ },
+ "weekdays": [
+  "Sun",
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri",
+  "Sat"
+ ],
+ "ui": {
+  "title": "Competition Nutrition Planner",
+  "intro": "Enter your weight, the competition date and your target weight. You get a general, balanced nutrition template as a PDF – no fasting, no fluid restriction and no extreme diets.",
+  "privacy": "Your input is not stored.",
+  "hBasics": "Your details",
+  "age": "Age group",
+  "ageEmpty": "Please choose",
+  "teen": "Teenager (under 18)",
+  "adult": "Adult (18 and over)",
+  "sex": "Sex",
+  "sexNone": "Prefer not to say",
+  "male": "Male",
+  "female": "Female",
+  "hCycle": "Cycle (optional)",
+  "hintCycle": "Optional. Enter the first day of your last period and your cycle length. The plan then marks expected period days and days with possible water retention, and uses iron-rich dishes on period days. Your safe weight loss does not change because of this. With hormonal contraception or a very irregular cycle, leave the fields empty. Nothing is stored.",
+  "lastPeriod": "First day of last period",
+  "cycleLen": "Cycle length (days)",
+  "tagPeriod": "Period exp.",
+  "tagWater": "Water poss.",
+  "ironTag": "iron-rich",
+  "errCycle": "Please check the cycle: period start today or up to 120 days ago, cycle length 21–40 days.",
+  "date": "Competition date",
+  "current": "Weight today (kg)",
+  "target": "Target weight / weight category (kg)",
+  "hTraining": "Your training",
+  "hintTraining": "How many hours per week do you train, and how hard is it on average? More training uses more energy – your plan is adjusted to it.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Endurance / cardio",
+   "strength": "Strength training",
+   "other": "Other (e.g. cycling, stretching)"
+  },
+  "classes": {
+   "high": "High intensity",
+   "mid": "Medium intensity",
+   "low": "Low intensity"
+  },
+  "hours": "Hours / week",
+  "effort": "Effort",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "very easy",
+   "very easy",
+   "easy",
+   "easy",
+   "moderate",
+   "moderate",
+   "hard",
+   "hard",
+   "very hard",
+   "maximal"
+  ],
+  "tiers": {
+   "none": "no training entered",
+   "light": "light",
+   "moderate": "moderate",
+   "high": "high",
+   "veryHigh": "very high"
+  },
+  "tierLabel": "Training load",
+  "rateLabel": "Maximum weight loss per week",
+  "errTraining": "Please check your training hours (maximum 40 hours per week in total).",
+  "weighIn": "Weigh-in",
+  "wiBefore": "Day before the competition",
+  "wiSame": "On competition day",
+  "trainingDays": "Training days / week",
+  "hProgress": "Progress check",
+  "hintProgress": "After about a week: enter your starting weight and the start date, and fill in today's weight, target weight, competition date and training above. Nothing is stored.",
+  "startKg": "Starting weight (kg)",
+  "startDate": "Start date of the plan",
+  "progressBtn": "Check progress",
+  "progLost": "Lost so far",
+  "progRate": "Pace per week",
+  "progMax": "Safe maximum per week",
+  "progPlanned": "Planned so far",
+  "errProgress": "Please enter a starting weight and a start date (today or earlier).",
+  "hFood": "Nutrition",
+  "diet": "Diet",
+  "diets": {
+   "omnivore": "Everything",
+   "pescatarian": "Pescatarian (fish, no meat)",
+   "vegetarian": "Vegetarian",
+   "vegan": "Vegan",
+   "halal": "No pork (halal-oriented)"
+  },
+  "allergens": "Allergies (EU allergens)",
+  "hintAllergens": "Peanuts and tree nuts are separate groups. Tick both if you need to avoid both.",
+  "lactose": "Lactose intolerance",
+  "other": "Other allergies / intolerances (separate with commas)",
+  "dislikes": "Foods I dislike (separate with commas)",
+  "submit": "Create plan",
+  "working": "Please wait …",
+  "daysLeft": "Days to competition",
+  "toGo": "Difference to target",
+  "kgUnit": "kg",
+  "previewTitle": "Preview: example day",
+  "weekMenuTitle": "Weekly menus until the competition",
+  "weekMenuHint": "There is a separate menu for every week until the competition. Choose the week. The full menu for all weeks is in the PDF.",
+  "restSnack": "Rest day – no extra snack",
+  "trainDay": "Training",
+  "restDay": "Rest day",
+  "pdf": "Download PDF",
+  "contains": "Contains:",
+  "noOption": "There is no suitable template for this meal with your selections. Please get individual advice.",
+  "errAge": "Please choose an age group.",
+  "errNum": "Please enter valid weights (30–200 kg).",
+  "errDate": "Please choose a valid date.",
+  "errNet": "Connection failed. Please try again.",
+  "privacyApp": "Your input is not stored on our server. Saved plans are kept on your device, not with us.",
+  "save": "Save plan on this device",
+  "saved": "Saved on this device.",
+  "hHistory": "Saved plans",
+  "hintHistory": "Stored on your device, not on our server. Depending on your device settings, device backups (e.g. iCloud) may include this data. A saved plan contains your input (e.g. weight, allergies, cycle if entered). Opening a plan recalculates it (internet needed). If you do not save, nothing stays on the device.",
+  "noPlans": "No saved plans yet.",
+  "open": "Open",
+  "del": "Delete",
+  "clearAll": "Delete all saved plans",
+  "confirmDel": "Delete this saved plan?",
+  "confirmClear": "Delete all saved plans on this device?",
+  "savedOn": "Saved on",
+  "toTarget": "Target",
+  "foot": "General template, not medical or individual nutrition advice. If you have a medical condition, severe allergies or questions about your weight, please ask a doctor or a registered dietitian. Allergen information is generic for the ingredient; always read the ingredient list on packaged products.",
+  "trainingTotal": "Total training: {h} hours per week",
+  "rate": "up to approx. {max} kg",
+  "rateExtra": "up to approx. {max} kg (without your training: {base} kg)",
+  "weekLabel": "Week {k} of {n} ({from} – {to})",
+  "dUnit": {
+   "one": " day",
+   "other": " days"
+  }
+ },
+ "msg": {
+  "invalid": "Please check your input.",
+  "pastDate": "The competition date is in the past.",
+  "tooFar": "The competition date is too far ahead (maximum 400 days).",
+  "blockedTotal": "No plan is created for this target weight: the weight loss needed is too large to reach safely. Please talk to your coach about whether another weight category suits you better.",
+  "blockedTime": "No plan is created for this target weight: the weight loss needed cannot be reached safely in the time left. Please talk to your coach about another weight category or a later competition.",
+  "maintain": "Your target weight is at or above your current weight. You do not need to lose weight – the plan supports you with balanced sports nutrition.",
+  "ok": "Your goal is within a cautious range. The plan is a general template with no fasting or fluid restriction.",
+  "warn": {
+   "highLossHighLoad": "Caution: a lot of training together with a weight loss close to the limit raises the risk of eating too little for your energy needs. Eat enough around training and talk to your coach about whether the goal is realistic.",
+   "cycleWeighIn": "Cycle: your weigh-in or competition probably falls in a phase when your weight can be a little higher because of water retention. This is normal and no reason to eat or drink less. Talk to your coach early (e.g. about weight category and timing). The prediction is only an estimate.",
+   "cycleFar": "Cycle: the weigh-in and competition are too far away to predict your cycle sensibly. Create the plan again when the date is closer and you have entered a newer period.",
+   "taper": "Competition week: we assume you taper your training, so your reported training hours only count partly."
+  },
+  "progress": {
+   "tooEarly": "Too early for a progress check. Weigh yourself again at least a few days after the start date.",
+   "reached": "You have reached your target weight. Keep it with balanced eating – do not lose more.",
+   "tooFast": "You are losing weight faster than is safe. Eat more, especially around training, and do not lose more until you have talked to your coach.",
+   "notReachable": "The target weight can no longer be reached safely in the time left. Please talk to your coach about another weight category or a later competition.",
+   "cycleHigh": "Cycle: today's weight is probably a little higher because of water retention. Compare with a value from a similar cycle phase before changing anything – and do not eat less because of it.",
+   "cycleLow": "Cycle: your starting weight was probably taken in a phase with more water in the body. Part of the loss may be water, so the real progress is probably smaller.",
+   "behind": "You are a bit behind the plan. That is fine: do not cut your food, keep to the meals and check again next week.",
+   "onTrack": "You are on track and within the safe range. Keep going."
+  },
+  "noOption": "There is no suitable template for this meal with your selections. Please get individual advice from a nutrition professional."
+ },
+ "pdf": {
+  "title": "Competition Nutrition Plan",
+  "subtitle": "General template for sports nutrition",
+  "summary": "Your details",
+  "competition": "Competition",
+  "weightToday": "Weight today",
+  "targetWeight": "Target weight",
+  "diet": "Diet",
+  "dietNames": {
+   "omnivore": "Everything",
+   "pescatarian": "Pescatarian",
+   "vegetarian": "Vegetarian",
+   "vegan": "Vegan",
+   "halal": "No pork (halal-oriented)"
+  },
+  "allergies": "Allergies / intolerances",
+  "lactose": "Lactose intolerance",
+  "dislikes": "Dislikes",
+  "none": "none given",
+  "howTitle": "How the plan works",
+  "how": [
+   "Plate method: about half vegetables or fruit, a quarter carbohydrates (e.g. wholegrain, potatoes, rice, millet), a quarter protein.",
+   "3 main meals and 2 snacks. Do not skip meals.",
+   "Drink water or unsweetened tea throughout the day. Do not restrict fluids.",
+   "Around training: a light, carbohydrate-rich snack (e.g. banana, rice cakes) about 1–2 hours before, then protein and carbohydrates afterwards.",
+   "Do not try new foods in competition week.",
+   "Amounts are household measures and rough guides, not individual targets."
+  ],
+  "dayPlan": "Daily plan – example day",
+  "contains": "Contains:",
+  "weekPlan": "Weekly plan",
+  "pageWord": "Page",
+  "slotsShort": {
+   "breakfast": "Breakfast",
+   "snack1": "Mid-morning snack",
+   "lunch": "Lunch",
+   "snack2": "Afternoon snack",
+   "training": "Around training",
+   "dinner": "Dinner"
+  },
+  "trainingDaysRow": "Training days per week",
+  "weighInRow": "Weigh-in",
+  "weighIn": {
+   "dayBefore": "day before the competition",
+   "sameDay": "on competition day"
+  },
+  "warnTitle": "Note",
+  "trainShort": "Training",
+  "restShort": "Rest day",
+  "restCell": "Rest day – no extra snack",
+  "checkTitle": "Weekly checkpoints",
+  "checkIntro": "Weigh yourself once a week at the same time (e.g. in the morning after getting up). If you are below the \"not below\" limit you are losing weight too fast: eat more and talk to your coach. Online you can do a progress check with your starting weight and start date.",
+  "checkCols": [
+   "Date",
+   "Plan weight",
+   "Not below"
+  ],
+  "countTitle": "The last days before weigh-in and competition",
+  "countIntro": "No new foods, no fasting, no fluid restriction. Eat and drink the way you know from training.",
+  "countTexts": {
+   "normal": "Eat as usual: 3 meals and snacks, water or unsweetened tea as thirst asks. Only familiar foods, do not try anything new.",
+   "dayBefore": "Familiar, well-tolerated meals rich in carbohydrates (e.g. rice, pasta, potatoes, bread), moderate protein, not too fatty. Drink normally. Do not eat too late or too heavy in the evening.",
+   "weighInDay": "Before the weigh-in: your usual breakfast, drink normally. After the weigh-in: eat and drink straight away (carbohydrates, some protein, water) and keep going regularly through the day.",
+   "competition": "Your usual breakfast about 3–4 hours before the first fight. Between fights small, easily digestible carbohydrate snacks (e.g. banana, rice cakes) and water. Afterwards protein and carbohydrates.",
+   "weighInAndCompetition": "Your usual breakfast in good time, drink normally – you do not need to leave anything out. After the weigh-in eat and drink (banana, rice cakes, water). Between fights small carbohydrate snacks and water, afterwards protein and carbohydrates."
+  },
+  "countNames": {
+   "normal": "Normal day",
+   "dayBefore": "Day before weigh-in",
+   "weighInDay": "Weigh-in day",
+   "competition": "Competition day",
+   "weighInAndCompetition": "Weigh-in and competition day"
+  },
+  "fightWeekTitle": "Competition week",
+  "trainingRow": "Training per week",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Cardio",
+   "strength": "Strength",
+   "other": "Other"
+  },
+  "effortShort": "effort",
+  "hoursShort": "h",
+  "loadRow": "Training load",
+  "tiers": {
+   "none": "no training entered",
+   "light": "light",
+   "moderate": "moderate",
+   "high": "high",
+   "veryHigh": "very high"
+  },
+  "rateRow": "Max. weight loss per week",
+  "trainingTitle": "Training and nutrition",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Your training is fairly light. The plan stays with the basic template."
+   ],
+   "moderate": [
+    "Extra snack on training days: light and carbohydrate-rich, about 1–2 hours before training or afterwards. You can skip it on rest days."
+   ],
+   "high": [
+    "Extra snack on training days: carbohydrate-rich, before or after training. You can skip it on rest days.",
+    "Your training uses a lot of energy. On training days, add one extra portion of carbohydrates (e.g. rice, potatoes, wholegrain bread) at lunch and dinner, and do not skip any meal."
+   ],
+   "veryHigh": [
+    "Extra snack on training days: carbohydrate-rich, before or after training. You can skip it on rest days.",
+    "Your training uses a very large amount of energy. On training days, add one extra portion of carbohydrates at lunch and dinner, and do not skip any meal. At this volume, losing weight only makes sense with support from your coach and a registered dietitian."
+   ]
+  },
+  "trainingPace": "Part of your weight loss comes from training, which is why a slightly higher weekly rate is possible. It does not mean you should eat less. Do not cut back on meals around training.",
+  "trainingWarn": "Warning signs of too little energy: constant tiredness, drop in performance, frequent infections or injuries, dizziness, feeling cold, trouble concentrating, missed periods. If you notice these, talk to your coach and a doctor and stop losing weight.",
+  "limited": "With your selections fewer variants are available, so dishes repeat.",
+  "notRecommendedTitle": "Not recommended",
+  "notRecommended": "Fasting, fluid restriction, sauna or sweat suits, laxatives or diuretics, diet pills and extreme diets. They are dangerous and can harm your performance and health.",
+  "teenTitle": "For teenagers",
+  "teen": "You are still growing and need enough energy. Please discuss nutrition and weight category with your parents or guardians and with your coach.",
+  "seasonTitle": "Seasonal tips",
+  "season": {
+   "winter": "In winter there is often cabbage, carrots, beetroot, celeriac, pumpkin and stored apples.",
+   "spring": "In spring there is often spinach, radishes and the first regional salads.",
+   "summer": "In summer there are often tomatoes, bell peppers, zucchini, cucumbers and berries.",
+   "autumn": "In autumn there is often pumpkin, apples, pears, cabbage, beetroot and mushrooms."
+  },
+  "seasonNote": "What is available can vary by shop or market.",
+  "importantTitle": "Important notes",
+  "important": [
+   "This plan is a general template and not medical or individual nutrition advice.",
+   "If you have a medical condition, severe allergic reactions, an eating disorder, take medication, or have questions about your weight, please ask a doctor or a registered dietitian.",
+   "Allergen information is generic for the ingredient. Packaged products can differ: always read the ingredient list. Cross-contamination is not considered.",
+   "Peanuts and tree nuts are separate allergen groups. Only the groups you ticked were excluded.",
+   "Allergies and dislikes entered as free text were only matched against ingredient names.",
+   "The app does not store your input."
+  ],
+  "cycleRow": "Cycle (estimate)",
+  "cycleTitle": "Cycle and weight",
+  "cycleGeneral": [
+   "Your weight can change across your cycle, mainly because of water retention in the days before and at the start of your period. This is normal and has nothing to do with body fat.",
+   "For comparisons, weigh yourself in a similar cycle phase if you can. If your weight rises for a short time, do not eat or drink less because of it.",
+   "Your safe weight loss per week does not change because of your cycle."
+  ],
+  "cycleActive": [
+   "The weekly plan marks expected period days (\"Period exp.\") and days with possible water retention (\"Water poss.\"). These are estimates: stress, training or illness can shift your cycle. With hormonal contraception or a very irregular cycle it is better to leave the cycle input out.",
+   "On expected period days, lunch and dinner contain iron-rich dishes where your selections allow (marked \"(Fe)\" in the weekly plan), e.g. with lentils, chickpeas, beans, tofu, spinach or lean beef. Combine them with a vitamin C source such as bell pepper, tomatoes or oranges: this helps your body absorb iron from plant foods.",
+   "If your period is heavy or very irregular, or you are constantly tired or suspect low iron, please ask a doctor. Do not start iron supplements on your own."
+  ],
+  "cyclePeriodShort": "Period exp.",
+  "cycleWaterShort": "Water poss.",
+  "missing": "There is no suitable template for this meal with your selections. Please get individual advice.",
+  "adult": "Adult",
+  "teenLabel": "Teenager",
+  "inDays0": "today",
+  "inDays": {
+   "one": "in {n} day",
+   "other": "in {n} days"
+  },
+  "day": "Day {n}",
+  "weekTitle": "Weekly plan – week {k} of {n} ({from} – {to})",
+  "rate": "up to approx. {max} kg",
+  "rateExtra": "up to approx. {max} kg (without training: {base} kg)",
+  "cycleRowText": {
+   "one": "Last period from {date}, cycle length {len} day",
+   "other": "Last period from {date}, cycle length {len} days"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Rolled oats",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Wholegrain bread",
+    "amt": "2 slices"
+   },
+   "noodles": {
+    "name": "Wholegrain pasta",
+    "amt": "80 g (dry weight)"
+   },
+   "rice": {
+    "name": "Rice",
+    "amt": "70 g (dry weight)"
+   },
+   "millet": {
+    "name": "Millet",
+    "amt": "60 g (dry weight)"
+   },
+   "buckwheat": {
+    "name": "Buckwheat",
+    "amt": "60 g (dry weight)"
+   },
+   "potato": {
+    "name": "Potatoes",
+    "amt": "3 medium"
+   },
+   "polenta": {
+    "name": "Polenta (cornmeal)",
+    "amt": "60 g (dry weight)"
+   },
+   "riceCakes": {
+    "name": "Rice cakes",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (dry weight)"
+   },
+   "couscous": {
+    "name": "Wholegrain couscous",
+    "amt": "70 g (dry weight)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (dry weight)"
+   },
+   "sweetPotato": {
+    "name": "Sweet potato",
+    "amt": "1 medium"
+   },
+   "wrap": {
+    "name": "Wholegrain wrap (tortilla)",
+    "amt": "1 large"
+   },
+   "milk": {
+    "name": "Milk",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Plain yoghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Low-fat quark (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Hard cheese (e.g. Bergkäse)",
+    "amt": "2 slices (approx. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Oat drink",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Soy yoghurt (unsweetened)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ ball (approx. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Eggs",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Chicken breast",
+    "amt": "1 portion (palm-sized, approx. 120 g)"
+   },
+   "turkey": {
+    "name": "Turkey breast",
+    "amt": "1 portion (palm-sized, approx. 120 g)"
+   },
+   "beef": {
+    "name": "Lean beef",
+    "amt": "1 portion (palm-sized, approx. 120 g)"
+   },
+   "ham": {
+    "name": "Ham",
+    "amt": "3 slices"
+   },
+   "salmon": {
+    "name": "Salmon",
+    "amt": "1 fillet (approx. 120 g)"
+   },
+   "trout": {
+    "name": "Trout",
+    "amt": "1 fillet (approx. 120 g)"
+   },
+   "cod": {
+    "name": "Cod",
+    "amt": "1 fillet (approx. 120 g)"
+   },
+   "tuna": {
+    "name": "Tuna (canned, in water)",
+    "amt": "1 small can (approx. 80 g)"
+   },
+   "lentils": {
+    "name": "Lentils",
+    "amt": "70 g (dry weight)"
+   },
+   "chickpeas": {
+    "name": "Chickpeas",
+    "amt": "100 g (cooked)"
+   },
+   "kidney": {
+    "name": "Kidney beans",
+    "amt": "80 g (cooked)"
+   },
+   "blackBeans": {
+    "name": "Black beans",
+    "amt": "80 g (cooked)"
+   },
+   "peas": {
+    "name": "Green peas",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 tbsp"
+   },
+   "peanutButter": {
+    "name": "Peanut butter",
+    "amt": "1 tbsp"
+   },
+   "walnuts": {
+    "name": "Walnuts",
+    "amt": "1 small handful"
+   },
+   "almonds": {
+    "name": "Almonds",
+    "amt": "1 small handful"
+   },
+   "cashews": {
+    "name": "Cashew nuts",
+    "amt": "1 small handful"
+   },
+   "pumpkinSeeds": {
+    "name": "Pumpkin seeds",
+    "amt": "1 tbsp"
+   },
+   "apple": {
+    "name": "Apple",
+    "amt": "1 whole"
+   },
+   "pear": {
+    "name": "Pear",
+    "amt": "1 whole"
+   },
+   "banana": {
+    "name": "Banana",
+    "amt": "1 whole"
+   },
+   "orange": {
+    "name": "Orange",
+    "amt": "1 whole"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dates",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Berries (fresh or frozen)",
+    "amt": "1 large handful"
+   },
+   "carrot": {
+    "name": "Carrots",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido pumpkin",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Cabbage",
+    "amt": "2 fists"
+   },
+   "spinach": {
+    "name": "Spinach",
+    "amt": "1 large handful"
+   },
+   "broccoli": {
+    "name": "Broccoli",
+    "amt": "2 fists"
+   },
+   "tomato": {
+    "name": "Tomatoes",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avocado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Aubergine (eggplant)",
+    "amt": "1 small"
+   },
+   "olives": {
+    "name": "Olives",
+    "amt": "1 small handful"
+   },
+   "cucumber": {
+    "name": "Cucumber",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Bell pepper",
+    "amt": "1 whole"
+   },
+   "zucchini": {
+    "name": "Zucchini",
+    "amt": "1 small"
+   },
+   "mushrooms": {
+    "name": "Mushrooms",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Beetroot",
+    "amt": "2 small"
+   },
+   "salad": {
+    "name": "Leaf salad",
+    "amt": "1 large portion"
+   },
+   "celeriac": {
+    "name": "Celeriac",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapeseed oil",
+    "amt": "1 tbsp"
+   },
+   "oliveOil": {
+    "name": "Olive oil",
+    "amt": "1 tbsp"
+   },
+   "pumpkinOil": {
+    "name": "Styrian pumpkin seed oil",
+    "amt": "1 tsp"
+   },
+   "honey": {
+    "name": "Honey",
+    "amt": "1 tsp"
+   }
+  },
+  "dishes": {
+   "b1": "Porridge with milk, apple and walnuts",
+   "b2": "Oat porridge with oat drink, banana and pumpkin seeds",
+   "b3": "Skyr bowl with berries, pumpkin seeds and honey",
+   "b4": "Wholegrain bread with egg, tomato and cucumber",
+   "b5": "Wholegrain bread with quark, bell pepper and cucumber",
+   "b6": "Millet porridge with pear and pumpkin seeds",
+   "b7": "Soy yoghurt with banana, berries and pumpkin seeds",
+   "b8": "Scrambled eggs with bell pepper and pan-fried potatoes",
+   "b9": "Millet porridge with almonds and apple",
+   "b10": "Skyr with mango, kiwi and oats",
+   "b11": "Wholegrain bread with avocado and egg",
+   "b12": "Oat porridge with mango and cashew nuts",
+   "b13": "Quinoa porridge with oat drink, kiwi and almonds",
+   "s1": "Apple with walnuts",
+   "s2": "Wholegrain bread with peanut butter and banana",
+   "s3": "Plain yoghurt with berries",
+   "s4": "Carrot and cucumber sticks with hummus",
+   "s5": "Pear with pumpkin seeds",
+   "s6": "Low-fat quark with berries and honey",
+   "s7": "Rice cakes with banana",
+   "s8": "Hard-boiled eggs with tomatoes",
+   "s9": "Orange with almonds",
+   "s10": "Soy yoghurt with banana",
+   "s11": "Apple with pumpkin seeds",
+   "s12": "Skyr with mango",
+   "s13": "Dates with almonds",
+   "s14": "Mozzarella with tomatoes",
+   "s15": "Wholegrain bread with avocado",
+   "s16": "Mango with cashew nuts",
+   "s17": "Kiwi with plain yoghurt",
+   "t1": "Rice cakes with honey and banana",
+   "t2": "Skyr with oats and berries",
+   "t3": "Wholegrain bread with quark and banana",
+   "t4": "Rice cakes with peanut butter and banana",
+   "t5": "Soy yoghurt with oats and banana",
+   "t6": "Millet porridge with banana",
+   "t7": "Rice and fruit bowl with berries and banana",
+   "t8": "Plain yoghurt with oats and apple",
+   "t9": "Dates with banana and almonds",
+   "t10": "Wholegrain wrap with peanut butter and banana",
+   "l1": "Chicken breast with rice and broccoli",
+   "l2": "Lentil stew with carrots, potatoes and celeriac",
+   "l3": "Salmon with parsley potatoes and spinach",
+   "l4": "Wholegrain pasta with tomato sauce and turkey strips",
+   "l5": "Chickpea and vegetable pan with millet",
+   "l6": "Tofu and vegetable stir-fry with rice",
+   "l7": "Trout with potatoes and cabbage salad",
+   "l8": "Lean beef with buckwheat and vegetables",
+   "l9": "Vegetable omelette with salad and wholegrain bread",
+   "l10": "Tuna and bean salad with wholegrain bread",
+   "l11": "Quinoa bowl with avocado, chickpeas and tomatoes",
+   "l12": "Chicken breast with couscous and aubergine-pepper vegetables",
+   "l13": "Cod with sweet potato and broccoli",
+   "l14": "Wholegrain wrap with turkey breast, salad and avocado",
+   "l15": "Greek salad with feta, olives and wholegrain bread",
+   "l16": "Rice with black beans, bell pepper and avocado",
+   "d1": "Hokkaido pumpkin soup with pumpkin seed oil and wholegrain bread",
+   "d2": "Vegetable pan with egg and potatoes",
+   "d3": "Chicken breast with oven vegetables and potatoes",
+   "d4": "Wholegrain pasta with spinach and quark",
+   "d5": "Salmon, vegetable and rice pan",
+   "d6": "Tofu and pumpkin curry with rice",
+   "d7": "Potato salad with egg, cucumber and leaf salad",
+   "d8": "Wholegrain bread with ham, cheese and salad",
+   "d9": "Chickpea and spinach stew with rice",
+   "d10": "Turkey breast with polenta and vegetables",
+   "d11": "Sweet potato and lentil curry with spinach",
+   "d12": "Wholegrain pasta with aubergine, tomatoes and mozzarella",
+   "d13": "Salmon with quinoa and green peas",
+   "d14": "Bulgur and vegetable pan with egg",
+   "d15": "Tofu and rice bowl with avocado and carrots"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 slice",
+   "o3": "½",
+   "o4": "50 g (dry weight)",
+   "o5": "1 small",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (cereals)",
+   "crustaceans": "Crustaceans",
+   "eggs": "Eggs",
+   "fish": "Fish",
+   "peanuts": "Peanuts",
+   "soy": "Soy",
+   "milk": "Milk",
+   "nuts": "Tree nuts",
+   "celery": "Celery",
+   "mustard": "Mustard",
+   "sesame": "Sesame",
+   "sulphites": "Sulphites",
+   "lupin": "Lupin",
+   "molluscs": "Molluscs"
+  },
+  "slots": {
+   "breakfast": "Breakfast",
+   "snack1": "Mid-morning snack",
+   "lunch": "Lunch",
+   "snack2": "Afternoon snack (around training)",
+   "dinner": "Dinner",
+   "training": "Around training (on training days)"
+  }
+ }
+}

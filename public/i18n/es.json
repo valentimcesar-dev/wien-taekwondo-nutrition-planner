@@ -1,0 +1,742 @@
+{
+ "meta": {
+  "code": "es",
+  "name": "Español",
+  "flag": "es",
+  "decimal": ",",
+  "date": "DD/MM/YYYY",
+  "short": "DD/MM"
+ },
+ "weekdays": [
+  "Dom",
+  "Lun",
+  "Mar",
+  "Mié",
+  "Jue",
+  "Vie",
+  "Sáb"
+ ],
+ "ui": {
+  "title": "Planificador de nutrición para competición",
+  "intro": "Introduce tu peso, la fecha de la competición y tu peso objetivo. Recibirás en PDF una plantilla de alimentación general y equilibrada, sin ayunos, sin restricción de líquidos y sin dietas extremas.",
+  "privacy": "Tus datos no se guardan.",
+  "hBasics": "Tus datos",
+  "age": "Grupo de edad",
+  "ageEmpty": "Elige una opción",
+  "teen": "Adolescente (menor de 18)",
+  "adult": "Adulto (18 o más)",
+  "sex": "Sexo",
+  "sexNone": "Prefiero no decirlo",
+  "male": "Hombre",
+  "female": "Mujer",
+  "hCycle": "Ciclo (opcional)",
+  "hintCycle": "Opcional. Indica el primer día de tu última regla y la duración de tu ciclo. El plan marcará los días previstos de regla y los días con posible retención de líquidos, y usará platos ricos en hierro en los días de regla. Tu pérdida de peso segura no cambia por esto. Si usas anticonceptivos hormonales o tu ciclo es muy irregular, deja los campos vacíos. No se guarda nada.",
+  "lastPeriod": "Primer día de la última regla",
+  "cycleLen": "Duración del ciclo (días)",
+  "tagPeriod": "Regla prev.",
+  "tagWater": "Posible agua",
+  "ironTag": "rico en hierro",
+  "errCycle": "Revisa el ciclo: el inicio de la regla debe ser hoy o hace un máximo de 120 días, y la duración del ciclo entre 21 y 40 días.",
+  "date": "Fecha de la competición",
+  "current": "Peso actual (kg)",
+  "target": "Peso objetivo / categoría de peso (kg)",
+  "hTraining": "Tu entrenamiento",
+  "hintTraining": "¿Cuántas horas entrenas por semana y con qué intensidad media? Cuanto más entrenas, más energía gastas: el plan se ajusta a ello.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Resistencia / cardio",
+   "strength": "Entrenamiento de fuerza",
+   "other": "Otro (p. ej. ciclismo, estiramientos)"
+  },
+  "classes": {
+   "high": "Intensidad alta",
+   "mid": "Intensidad media",
+   "low": "Intensidad baja"
+  },
+  "hours": "Horas / semana",
+  "effort": "Esfuerzo",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "muy suave",
+   "muy suave",
+   "suave",
+   "suave",
+   "moderado",
+   "moderado",
+   "duro",
+   "duro",
+   "muy duro",
+   "máximo"
+  ],
+  "tiers": {
+   "none": "sin entrenamiento indicado",
+   "light": "ligera",
+   "moderate": "moderada",
+   "high": "alta",
+   "veryHigh": "muy alta"
+  },
+  "tierLabel": "Carga de entrenamiento",
+  "rateLabel": "Pérdida de peso máxima por semana",
+  "errTraining": "Revisa tus horas de entrenamiento (máximo 40 horas por semana en total).",
+  "weighIn": "Pesaje",
+  "wiBefore": "El día antes de la competición",
+  "wiSame": "El día de la competición",
+  "trainingDays": "Días de entrenamiento / semana",
+  "hProgress": "Control de progreso",
+  "hintProgress": "Pasada una semana más o menos: indica tu peso inicial y la fecha de inicio, y rellena arriba tu peso de hoy, el peso objetivo, la fecha de la competición y el entrenamiento. No se guarda nada.",
+  "startKg": "Peso inicial (kg)",
+  "startDate": "Fecha de inicio del plan",
+  "progressBtn": "Comprobar progreso",
+  "progLost": "Perdido hasta ahora",
+  "progRate": "Ritmo por semana",
+  "progMax": "Máximo seguro por semana",
+  "progPlanned": "Previsto hasta ahora",
+  "errProgress": "Indica un peso inicial y una fecha de inicio (hoy o anterior).",
+  "hFood": "Alimentación",
+  "diet": "Tipo de dieta",
+  "diets": {
+   "omnivore": "De todo",
+   "pescatarian": "Pescetariana (pescado, sin carne)",
+   "vegetarian": "Vegetariana",
+   "vegan": "Vegana",
+   "halal": "Sin cerdo (según halal)"
+  },
+  "allergens": "Alergias (alérgenos de la UE)",
+  "hintAllergens": "Los cacahuetes y los frutos de cáscara son grupos distintos. Marca ambos si debes evitar los dos.",
+  "lactose": "Intolerancia a la lactosa",
+  "other": "Otras alergias / intolerancias (separadas por comas)",
+  "dislikes": "Alimentos que no me gustan (separados por comas)",
+  "submit": "Crear plan",
+  "working": "Espera un momento …",
+  "daysLeft": "Días hasta la competición",
+  "toGo": "Diferencia con el objetivo",
+  "kgUnit": "kg",
+  "previewTitle": "Vista previa: día de ejemplo",
+  "weekMenuTitle": "Menús semanales hasta la competición",
+  "weekMenuHint": "Hay un menú distinto para cada semana hasta la competición. Elige la semana. El menú completo de todas las semanas está en el PDF.",
+  "restSnack": "Día de descanso: sin merienda extra",
+  "trainDay": "Entrenamiento",
+  "restDay": "Descanso",
+  "pdf": "Descargar PDF",
+  "contains": "Contiene:",
+  "noOption": "Con tus selecciones no hay una plantilla adecuada para esta comida. Busca asesoramiento individual.",
+  "errAge": "Elige un grupo de edad.",
+  "errNum": "Introduce pesos válidos (30–200 kg).",
+  "errDate": "Elige una fecha válida.",
+  "errNet": "Error de conexión. Inténtalo de nuevo.",
+  "privacyApp": "Tus datos no se guardan en nuestro servidor. Los planes guardados se conservan en tu dispositivo, no con nosotros.",
+  "save": "Guardar plan en este dispositivo",
+  "saved": "Guardado en este dispositivo.",
+  "hHistory": "Planes guardados",
+  "hintHistory": "Se guardan en tu dispositivo, no en nuestro servidor. Según los ajustes de tu dispositivo, las copias de seguridad (p. ej. iCloud) pueden incluir estos datos. Un plan guardado contiene tus datos (p. ej. peso, alergias y ciclo, si lo indicaste). Al abrir un plan se vuelve a calcular (hace falta internet). Si no guardas, no queda nada en el dispositivo.",
+  "noPlans": "Aún no hay planes guardados.",
+  "open": "Abrir",
+  "del": "Eliminar",
+  "clearAll": "Eliminar todos los planes guardados",
+  "confirmDel": "¿Eliminar este plan guardado?",
+  "confirmClear": "¿Eliminar todos los planes guardados en este dispositivo?",
+  "savedOn": "Guardado el",
+  "toTarget": "Objetivo",
+  "foot": "Plantilla general; no es asesoramiento médico ni nutricional individual. Si tienes alguna enfermedad, alergias graves o dudas sobre tu peso, consulta a un médico o a un dietista-nutricionista titulado. La información sobre alérgenos es genérica para cada ingrediente; lee siempre la lista de ingredientes de los productos envasados.",
+  "trainingTotal": "Entrenamiento total: {h} horas por semana",
+  "rate": "hasta aprox. {max} kg",
+  "rateExtra": "hasta aprox. {max} kg (sin tu entrenamiento: {base} kg)",
+  "weekLabel": "Semana {k} de {n} ({from} – {to})",
+  "dUnit": {
+   "one": " día",
+   "many": " días",
+   "other": " días"
+  }
+ },
+ "msg": {
+  "invalid": "Revisa los datos introducidos.",
+  "pastDate": "La fecha de la competición ya ha pasado.",
+  "tooFar": "La fecha de la competición es demasiado lejana (máximo 400 días).",
+  "blockedTotal": "No se crea ningún plan para este peso objetivo: la pérdida de peso necesaria es demasiado grande para lograrla de forma segura. Habla con tu entrenador para ver si te conviene más otra categoría de peso.",
+  "blockedTime": "No se crea ningún plan para este peso objetivo: la pérdida de peso necesaria no se puede lograr de forma segura en el tiempo que queda. Habla con tu entrenador sobre otra categoría de peso o una competición posterior.",
+  "maintain": "Tu peso objetivo es igual o superior a tu peso actual. No necesitas perder peso: el plan te apoya con una alimentación deportiva equilibrada.",
+  "ok": "Tu objetivo está dentro de un margen prudente. El plan es una plantilla general sin ayunos ni restricción de líquidos.",
+  "warn": {
+   "highLossHighLoad": "Atención: mucho entrenamiento junto con una pérdida de peso cercana al límite aumenta el riesgo de comer menos de lo que necesitas. Come lo suficiente en torno al entrenamiento y habla con tu entrenador sobre si el objetivo es realista.",
+   "cycleWeighIn": "Ciclo: es probable que tu pesaje o tu competición coincidan con una fase en la que tu peso puede ser algo mayor por la retención de líquidos. Es normal y no es motivo para comer o beber menos. Habla pronto con tu entrenador (p. ej. sobre la categoría de peso y los plazos). La previsión es solo una estimación.",
+   "cycleFar": "Ciclo: el pesaje y la competición quedan demasiado lejos para predecir tu ciclo con sentido. Vuelve a crear el plan cuando la fecha esté más cerca y hayas indicado una regla más reciente.",
+   "taper": "Semana de competición: partimos de que reduces el entrenamiento, por eso tus horas de entrenamiento indicadas solo cuentan en parte."
+  },
+  "progress": {
+   "tooEarly": "Es pronto para un control de progreso. Vuelve a pesarte al menos unos días después de la fecha de inicio.",
+   "reached": "Has alcanzado tu peso objetivo. Mantenlo con una alimentación equilibrada: no pierdas más.",
+   "tooFast": "Estás perdiendo peso más rápido de lo que es seguro. Come más, sobre todo en torno al entrenamiento, y no pierdas más hasta haber hablado con tu entrenador.",
+   "notReachable": "El peso objetivo ya no se puede alcanzar de forma segura en el tiempo que queda. Habla con tu entrenador sobre otra categoría de peso o una competición posterior.",
+   "cycleHigh": "Ciclo: es probable que el peso de hoy sea algo mayor por la retención de líquidos. Compáralo con un valor de una fase similar del ciclo antes de cambiar nada, y no comas menos por ello.",
+   "cycleLow": "Ciclo: es probable que tu peso inicial se tomara en una fase con más agua en el cuerpo. Parte de lo perdido puede ser agua, así que el progreso real probablemente sea menor.",
+   "behind": "Vas un poco por detrás del plan. No pasa nada: no recortes la comida, sigue con las comidas del plan y vuelve a comprobarlo la semana que viene.",
+   "onTrack": "Vas según lo previsto y dentro del margen seguro. Sigue así."
+  },
+  "noOption": "Con tus selecciones no hay una plantilla adecuada para esta comida. Busca asesoramiento individual con un profesional de la nutrición."
+ },
+ "pdf": {
+  "title": "Plan de nutrición para competición",
+  "subtitle": "Plantilla general de nutrición deportiva",
+  "summary": "Tus datos",
+  "competition": "Competición",
+  "weightToday": "Peso actual",
+  "targetWeight": "Peso objetivo",
+  "diet": "Tipo de dieta",
+  "dietNames": {
+   "omnivore": "De todo",
+   "pescatarian": "Pescetariana",
+   "vegetarian": "Vegetariana",
+   "vegan": "Vegana",
+   "halal": "Sin cerdo (según halal)"
+  },
+  "allergies": "Alergias / intolerancias",
+  "lactose": "Intolerancia a la lactosa",
+  "dislikes": "No me gusta",
+  "none": "ninguna indicada",
+  "howTitle": "Cómo funciona el plan",
+  "how": [
+   "Método del plato: aproximadamente la mitad verduras o fruta, un cuarto hidratos de carbono (p. ej. integrales, patatas, arroz, mijo) y un cuarto proteínas.",
+   "3 comidas principales y 2 tentempiés. No te saltes comidas.",
+   "Bebe agua o infusiones sin azúcar a lo largo del día. No restrinjas los líquidos.",
+   "En torno al entrenamiento: un tentempié ligero y rico en hidratos de carbono (p. ej. plátano, tortitas de arroz) 1–2 horas antes y, después, proteínas e hidratos de carbono.",
+   "No pruebes alimentos nuevos en la semana de competición.",
+   "Las cantidades son medidas caseras y orientaciones aproximadas, no objetivos individuales."
+  ],
+  "dayPlan": "Plan diario – día de ejemplo",
+  "contains": "Contiene:",
+  "weekPlan": "Plan semanal",
+  "pageWord": "Página",
+  "slotsShort": {
+   "breakfast": "Desayuno",
+   "snack1": "Tentempié de media mañana",
+   "lunch": "Comida",
+   "snack2": "Merienda",
+   "training": "En torno al entrenamiento",
+   "dinner": "Cena"
+  },
+  "trainingDaysRow": "Días de entrenamiento por semana",
+  "weighInRow": "Pesaje",
+  "weighIn": {
+   "dayBefore": "el día antes de la competición",
+   "sameDay": "el día de la competición"
+  },
+  "warnTitle": "Nota",
+  "trainShort": "Entreno",
+  "restShort": "Descanso",
+  "restCell": "Descanso: sin merienda extra",
+  "checkTitle": "Controles semanales",
+  "checkIntro": "Pésate una vez por semana a la misma hora (p. ej. por la mañana, al levantarte). Si estás por debajo del límite «no menos de», estás perdiendo peso demasiado rápido: come más y habla con tu entrenador. En la versión online puedes hacer un control de progreso con tu peso inicial y la fecha de inicio.",
+  "checkCols": [
+   "Fecha",
+   "Peso del plan",
+   "No menos de"
+  ],
+  "countTitle": "Los últimos días antes del pesaje y la competición",
+  "countIntro": "Sin alimentos nuevos, sin ayunos, sin restricción de líquidos. Come y bebe como estás acostumbrado en los entrenamientos.",
+  "countTexts": {
+   "normal": "Come como de costumbre: 3 comidas y tentempiés, agua o infusión sin azúcar según tenga sed. Solo alimentos conocidos, no pruebes nada nuevo.",
+   "dayBefore": "Comidas conocidas y bien toleradas, ricas en hidratos de carbono (p. ej. arroz, pasta, patatas, pan), con proteína moderada y poca grasa. Bebe con normalidad. No cenes demasiado tarde ni demasiado copioso.",
+   "weighInDay": "Antes del pesaje: tu desayuno habitual y bebe con normalidad. Después del pesaje: come y bebe enseguida (hidratos de carbono, algo de proteína, agua) y sigue comiendo con regularidad durante el día.",
+   "competition": "Tu desayuno habitual unas 3–4 horas antes del primer combate. Entre combates, tentempiés pequeños de hidratos de carbono fáciles de digerir (p. ej. plátano, tortitas de arroz) y agua. Después, proteínas e hidratos de carbono.",
+   "weighInAndCompetition": "Tu desayuno habitual con tiempo y bebe con normalidad: no tienes que dejar nada de lado. Después del pesaje come y bebe (plátano, tortitas de arroz, agua). Entre combates, tentempiés pequeños de hidratos de carbono y agua; después, proteínas e hidratos de carbono."
+  },
+  "countNames": {
+   "normal": "Día normal",
+   "dayBefore": "Día antes del pesaje",
+   "weighInDay": "Día del pesaje",
+   "competition": "Día de competición",
+   "weighInAndCompetition": "Día de pesaje y competición"
+  },
+  "fightWeekTitle": "Semana de competición",
+  "trainingRow": "Entrenamiento por semana",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Cardio",
+   "strength": "Fuerza",
+   "other": "Otro"
+  },
+  "effortShort": "esfuerzo",
+  "hoursShort": "h",
+  "loadRow": "Carga de entrenamiento",
+  "tiers": {
+   "none": "sin entrenamiento indicado",
+   "light": "ligera",
+   "moderate": "moderada",
+   "high": "alta",
+   "veryHigh": "muy alta"
+  },
+  "rateRow": "Pérdida máx. por semana",
+  "trainingTitle": "Entrenamiento y alimentación",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tu entrenamiento es bastante ligero. El plan se queda con la plantilla básica."
+   ],
+   "moderate": [
+    "Tentempié extra en los días de entrenamiento: ligero y rico en hidratos de carbono, unas 1–2 horas antes del entrenamiento o después. Puedes omitirlo en los días de descanso."
+   ],
+   "high": [
+    "Tentempié extra en los días de entrenamiento: rico en hidratos de carbono, antes o después del entrenamiento. Puedes omitirlo en los días de descanso.",
+    "Tu entrenamiento gasta mucha energía. En los días de entrenamiento, añade una ración extra de hidratos de carbono (p. ej. arroz, patatas, pan integral) en la comida y en la cena, y no te saltes ninguna comida."
+   ],
+   "veryHigh": [
+    "Tentempié extra en los días de entrenamiento: rico en hidratos de carbono, antes o después del entrenamiento. Puedes omitirlo en los días de descanso.",
+    "Tu entrenamiento gasta muchísima energía. En los días de entrenamiento, añade una ración extra de hidratos de carbono en la comida y en la cena, y no te saltes ninguna comida. Con este volumen, perder peso solo tiene sentido con el apoyo de tu entrenador y de un dietista-nutricionista titulado."
+   ]
+  },
+  "trainingPace": "Parte de tu pérdida de peso viene del entrenamiento, por eso es posible un ritmo semanal algo mayor. Esto no significa que debas comer menos. No recortes las comidas en torno al entrenamiento.",
+  "trainingWarn": "Señales de alarma de falta de energía: cansancio constante, bajada del rendimiento, infecciones o lesiones frecuentes, mareos, sensación de frío, dificultad para concentrarse, ausencia de la regla. Si notas alguna, habla con tu entrenador y con un médico y deja de perder peso.",
+  "limited": "Con tus selecciones hay menos variantes disponibles, por lo que los platos se repiten.",
+  "notRecommendedTitle": "No recomendado",
+  "notRecommended": "Ayunar, restringir líquidos, sauna o trajes para sudar, laxantes o diuréticos, pastillas adelgazantes y dietas extremas. Son peligrosos y pueden perjudicar tu rendimiento y tu salud.",
+  "teenTitle": "Para adolescentes",
+  "teen": "Todavía estás creciendo y necesitas suficiente energía. Habla de la alimentación y de la categoría de peso con tus padres o tutores y con tu entrenador.",
+  "seasonTitle": "Consejos de temporada",
+  "season": {
+   "winter": "En invierno suele haber col, zanahorias, remolacha, apio nabo, calabaza y manzanas de conservación.",
+   "spring": "En primavera suele haber espinacas, rábanos y las primeras ensaladas de la zona.",
+   "summer": "En verano suele haber tomates, pimientos, calabacines, pepinos y frutos rojos.",
+   "autumn": "En otoño suele haber calabaza, manzanas, peras, col, remolacha y setas."
+  },
+  "seasonNote": "Lo que hay disponible puede variar según la tienda o el mercado.",
+  "importantTitle": "Notas importantes",
+  "important": [
+   "Este plan es una plantilla general y no constituye asesoramiento médico ni nutricional individual.",
+   "Si tienes alguna enfermedad, reacciones alérgicas graves o un trastorno de la conducta alimentaria, tomas medicación o tienes dudas sobre tu peso, consulta a un médico o a un dietista-nutricionista titulado.",
+   "La información sobre alérgenos es genérica para cada ingrediente. Los productos envasados pueden variar: lee siempre la lista de ingredientes. No se tiene en cuenta la contaminación cruzada.",
+   "Los cacahuetes y los frutos de cáscara son grupos de alérgenos distintos. Solo se han excluido los grupos que marcaste.",
+   "Las alergias y los alimentos que no te gustan escritos como texto libre solo se compararon con los nombres de los ingredientes.",
+   "La aplicación no guarda tus datos."
+  ],
+  "cycleRow": "Ciclo (estimación)",
+  "cycleTitle": "Ciclo y peso",
+  "cycleGeneral": [
+   "Tu peso puede variar a lo largo del ciclo, sobre todo por la retención de líquidos en los días previos y al comienzo de la regla. Es normal y no tiene nada que ver con la grasa corporal.",
+   "Para comparar, pésate en una fase similar del ciclo si puedes. Si tu peso sube durante un tiempo breve, no comas ni bebas menos por ello.",
+   "Tu pérdida de peso segura por semana no cambia por el ciclo."
+  ],
+  "cycleActive": [
+   "El plan semanal marca los días previstos de regla («Regla prev.») y los días con posible retención de líquidos («Posible agua»). Son estimaciones: el estrés, el entrenamiento o una enfermedad pueden alterar tu ciclo. Con anticonceptivos hormonales o un ciclo muy irregular es mejor no indicar el ciclo.",
+   "En los días previstos de regla, la comida y la cena incluyen platos ricos en hierro cuando tus selecciones lo permiten (marcados con «(Fe)» en el plan semanal), p. ej. con lentejas, garbanzos, alubias, tofu, espinacas o ternera magra. Combínalos con una fuente de vitamina C, como pimiento, tomate o naranja: ayuda a tu cuerpo a absorber el hierro de los alimentos vegetales.",
+   "Si tu regla es abundante o muy irregular, o estás constantemente cansada o sospechas que tienes poco hierro, consulta a un médico. No empieces a tomar suplementos de hierro por tu cuenta."
+  ],
+  "cyclePeriodShort": "Regla prev.",
+  "cycleWaterShort": "Posible agua",
+  "missing": "Con tus selecciones no hay una plantilla adecuada para esta comida. Busca asesoramiento individual.",
+  "adult": "Adulto",
+  "teenLabel": "Adolescente",
+  "inDays0": "hoy",
+  "inDays": {
+   "one": "en {n} día",
+   "many": "en {n} días",
+   "other": "en {n} días"
+  },
+  "day": "Día {n}",
+  "weekTitle": "Plan semanal – semana {k} de {n} ({from} – {to})",
+  "rate": "hasta aprox. {max} kg",
+  "rateExtra": "hasta aprox. {max} kg (sin entrenamiento: {base} kg)",
+  "cycleRowText": {
+   "one": "Última regla desde el {date}, duración del ciclo {len} día",
+   "many": "Última regla desde el {date}, duración del ciclo {len} días",
+   "other": "Última regla desde el {date}, duración del ciclo {len} días"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Copos de avena",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Pan integral",
+    "amt": "2 rebanadas"
+   },
+   "noodles": {
+    "name": "Pasta integral",
+    "amt": "80 g (peso en seco)"
+   },
+   "rice": {
+    "name": "Arroz",
+    "amt": "70 g (peso en seco)"
+   },
+   "millet": {
+    "name": "Mijo",
+    "amt": "60 g (peso en seco)"
+   },
+   "buckwheat": {
+    "name": "Trigo sarraceno",
+    "amt": "60 g (peso en seco)"
+   },
+   "potato": {
+    "name": "Patatas",
+    "amt": "3 medianas"
+   },
+   "polenta": {
+    "name": "Polenta (harina de maíz)",
+    "amt": "60 g (peso en seco)"
+   },
+   "riceCakes": {
+    "name": "Tortitas de arroz",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (peso en seco)"
+   },
+   "couscous": {
+    "name": "Cuscús integral",
+    "amt": "70 g (peso en seco)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (peso en seco)"
+   },
+   "sweetPotato": {
+    "name": "Boniato",
+    "amt": "1 mediano"
+   },
+   "wrap": {
+    "name": "Wrap integral (tortilla)",
+    "amt": "1 grande"
+   },
+   "milk": {
+    "name": "Leche",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Yogur natural",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Queso fresco batido desnatado (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Queso curado (p. ej. Bergkäse)",
+    "amt": "2 lonchas (aprox. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Bebida de avena",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Yogur de soja (sin azúcar)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ bola (aprox. 60 g)"
+   },
+   "feta": {
+    "name": "Queso feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Huevos",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Pechuga de pollo",
+    "amt": "1 ración (del tamaño de la palma, aprox. 120 g)"
+   },
+   "turkey": {
+    "name": "Pechuga de pavo",
+    "amt": "1 ración (del tamaño de la palma, aprox. 120 g)"
+   },
+   "beef": {
+    "name": "Ternera magra",
+    "amt": "1 ración (del tamaño de la palma, aprox. 120 g)"
+   },
+   "ham": {
+    "name": "Jamón cocido",
+    "amt": "3 lonchas"
+   },
+   "salmon": {
+    "name": "Salmón",
+    "amt": "1 filete (aprox. 120 g)"
+   },
+   "trout": {
+    "name": "Trucha",
+    "amt": "1 filete (aprox. 120 g)"
+   },
+   "cod": {
+    "name": "Bacalao",
+    "amt": "1 filete (aprox. 120 g)"
+   },
+   "tuna": {
+    "name": "Atún (en conserva, al natural)",
+    "amt": "1 lata pequeña (aprox. 80 g)"
+   },
+   "lentils": {
+    "name": "Lentejas",
+    "amt": "70 g (peso en seco)"
+   },
+   "chickpeas": {
+    "name": "Garbanzos",
+    "amt": "100 g (cocidos)"
+   },
+   "kidney": {
+    "name": "Alubias rojas",
+    "amt": "80 g (cocidas)"
+   },
+   "blackBeans": {
+    "name": "Frijoles negros",
+    "amt": "80 g (cocidos)"
+   },
+   "peas": {
+    "name": "Guisantes",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 cucharadas"
+   },
+   "peanutButter": {
+    "name": "Crema de cacahuete",
+    "amt": "1 cucharada"
+   },
+   "walnuts": {
+    "name": "Nueces",
+    "amt": "1 puñado pequeño"
+   },
+   "almonds": {
+    "name": "Almendras",
+    "amt": "1 puñado pequeño"
+   },
+   "cashews": {
+    "name": "Anacardos",
+    "amt": "1 puñado pequeño"
+   },
+   "pumpkinSeeds": {
+    "name": "Pipas de calabaza",
+    "amt": "1 cucharada"
+   },
+   "apple": {
+    "name": "Manzana",
+    "amt": "1 entera"
+   },
+   "pear": {
+    "name": "Pera",
+    "amt": "1 entera"
+   },
+   "banana": {
+    "name": "Plátano",
+    "amt": "1 entero"
+   },
+   "orange": {
+    "name": "Naranja",
+    "amt": "1 entera"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dátiles",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Frutos rojos (frescos o congelados)",
+    "amt": "1 puñado grande"
+   },
+   "carrot": {
+    "name": "Zanahorias",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Calabaza Hokkaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Col",
+    "amt": "2 puños"
+   },
+   "spinach": {
+    "name": "Espinacas",
+    "amt": "1 puñado grande"
+   },
+   "broccoli": {
+    "name": "Brócoli",
+    "amt": "2 puños"
+   },
+   "tomato": {
+    "name": "Tomates",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Aguacate",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Berenjena",
+    "amt": "1 pequeña"
+   },
+   "olives": {
+    "name": "Aceitunas",
+    "amt": "1 puñado pequeño"
+   },
+   "cucumber": {
+    "name": "Pepino",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Pimiento",
+    "amt": "1 entero"
+   },
+   "zucchini": {
+    "name": "Calabacín",
+    "amt": "1 pequeño"
+   },
+   "mushrooms": {
+    "name": "Champiñones",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Remolacha",
+    "amt": "2 pequeñas"
+   },
+   "salad": {
+    "name": "Ensalada de hojas verdes",
+    "amt": "1 ración grande"
+   },
+   "celeriac": {
+    "name": "Apio nabo",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Aceite de colza",
+    "amt": "1 cucharada"
+   },
+   "oliveOil": {
+    "name": "Aceite de oliva",
+    "amt": "1 cucharada"
+   },
+   "pumpkinOil": {
+    "name": "Aceite de pipas de calabaza de Estiria",
+    "amt": "1 cucharadita"
+   },
+   "honey": {
+    "name": "Miel",
+    "amt": "1 cucharadita"
+   }
+  },
+  "dishes": {
+   "b1": "Gachas de avena con leche, manzana y nueces",
+   "b2": "Gachas de avena con bebida de avena, plátano y pipas de calabaza",
+   "b3": "Bol de skyr con frutos rojos, pipas de calabaza y miel",
+   "b4": "Pan integral con huevo, tomate y pepino",
+   "b5": "Pan integral con queso fresco batido, pimiento y pepino",
+   "b6": "Gachas de mijo con pera y pipas de calabaza",
+   "b7": "Yogur de soja con plátano, frutos rojos y pipas de calabaza",
+   "b8": "Huevos revueltos con pimiento y patatas salteadas",
+   "b9": "Gachas de mijo con almendras y manzana",
+   "b10": "Skyr con mango, kiwi y copos de avena",
+   "b11": "Pan integral con aguacate y huevo",
+   "b12": "Gachas de avena con mango y anacardos",
+   "b13": "Gachas de quinoa con bebida de avena, kiwi y almendras",
+   "s1": "Manzana con nueces",
+   "s2": "Pan integral con crema de cacahuete y plátano",
+   "s3": "Yogur natural con frutos rojos",
+   "s4": "Palitos de zanahoria y pepino con hummus",
+   "s5": "Pera con pipas de calabaza",
+   "s6": "Queso fresco batido desnatado con frutos rojos y miel",
+   "s7": "Tortitas de arroz con plátano",
+   "s8": "Huevos cocidos con tomates",
+   "s9": "Naranja con almendras",
+   "s10": "Yogur de soja con plátano",
+   "s11": "Manzana con pipas de calabaza",
+   "s12": "Skyr con mango",
+   "s13": "Dátiles con almendras",
+   "s14": "Mozzarella con tomates",
+   "s15": "Pan integral con aguacate",
+   "s16": "Mango con anacardos",
+   "s17": "Kiwi con yogur natural",
+   "t1": "Tortitas de arroz con miel y plátano",
+   "t2": "Skyr con copos de avena y frutos rojos",
+   "t3": "Pan integral con queso fresco batido y plátano",
+   "t4": "Tortitas de arroz con crema de cacahuete y plátano",
+   "t5": "Yogur de soja con copos de avena y plátano",
+   "t6": "Gachas de mijo con plátano",
+   "t7": "Bol de arroz y fruta con frutos rojos y plátano",
+   "t8": "Yogur natural con copos de avena y manzana",
+   "t9": "Dátiles con plátano y almendras",
+   "t10": "Wrap integral con crema de cacahuete y plátano",
+   "l1": "Pechuga de pollo con arroz y brócoli",
+   "l2": "Guiso de lentejas con zanahorias, patatas y apio nabo",
+   "l3": "Salmón con patatas al perejil y espinacas",
+   "l4": "Pasta integral con salsa de tomate y tiras de pavo",
+   "l5": "Salteado de garbanzos y verduras con mijo",
+   "l6": "Salteado de tofu y verduras con arroz",
+   "l7": "Trucha con patatas y ensalada de col",
+   "l8": "Ternera magra con trigo sarraceno y verduras",
+   "l9": "Tortilla de verduras con ensalada y pan integral",
+   "l10": "Ensalada de atún y alubias con pan integral",
+   "l11": "Bol de quinoa con aguacate, garbanzos y tomates",
+   "l12": "Pechuga de pollo con cuscús y verduras de berenjena y pimiento",
+   "l13": "Bacalao con boniato y brócoli",
+   "l14": "Wrap integral con pechuga de pavo, ensalada y aguacate",
+   "l15": "Ensalada griega con queso feta, aceitunas y pan integral",
+   "l16": "Arroz con frijoles negros, pimiento y aguacate",
+   "d1": "Crema de calabaza Hokkaido con aceite de pipas de calabaza y pan integral",
+   "d2": "Salteado de verduras con huevo y patatas",
+   "d3": "Pechuga de pollo con verduras al horno y patatas",
+   "d4": "Pasta integral con espinacas y queso fresco batido",
+   "d5": "Salteado de salmón, verduras y arroz",
+   "d6": "Curry de tofu y calabaza con arroz",
+   "d7": "Ensalada de patata con huevo, pepino y ensalada de hojas verdes",
+   "d8": "Pan integral con jamón cocido, queso y ensalada",
+   "d9": "Guiso de garbanzos y espinacas con arroz",
+   "d10": "Pechuga de pavo con polenta y verduras",
+   "d11": "Curry de boniato y lentejas con espinacas",
+   "d12": "Pasta integral con berenjena, tomates y mozzarella",
+   "d13": "Salmón con quinoa y guisantes",
+   "d14": "Salteado de bulgur y verduras con huevo",
+   "d15": "Bol de tofu y arroz con aguacate y zanahorias"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 rebanada",
+   "o3": "½",
+   "o4": "50 g (peso en seco)",
+   "o5": "1 pequeño",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (cereales)",
+   "crustaceans": "Crustáceos",
+   "eggs": "Huevos",
+   "fish": "Pescado",
+   "peanuts": "Cacahuetes",
+   "soy": "Soja",
+   "milk": "Leche",
+   "nuts": "Frutos de cáscara",
+   "celery": "Apio",
+   "mustard": "Mostaza",
+   "sesame": "Sésamo",
+   "sulphites": "Sulfitos",
+   "lupin": "Altramuces",
+   "molluscs": "Moluscos"
+  },
+  "slots": {
+   "breakfast": "Desayuno",
+   "snack1": "Tentempié de media mañana",
+   "lunch": "Comida",
+   "snack2": "Merienda (en torno al entrenamiento)",
+   "dinner": "Cena",
+   "training": "En torno al entrenamiento (en días de entrenamiento)"
+  }
+ }
+}

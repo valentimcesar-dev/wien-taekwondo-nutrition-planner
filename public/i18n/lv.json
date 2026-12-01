@@ -1,0 +1,742 @@
+{
+ "meta": {
+  "code": "lv",
+  "name": "Latviešu",
+  "flag": "lv",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Sv",
+  "Pr",
+  "Ot",
+  "Tr",
+  "Ce",
+  "Pk",
+  "Se"
+ ],
+ "ui": {
+  "title": "Sacensību uztura plānotājs",
+  "intro": "Ievadi savu svaru, sacensību datumu un mērķa svaru. Tu saņemsi vispārīgu, sabalansētu uztura sagatavi PDF formātā – bez badošanās, bez šķidruma ierobežošanas un bez galējām diētām.",
+  "privacy": "Tavi ievadītie dati netiek saglabāti.",
+  "hBasics": "Tavi dati",
+  "age": "Vecuma grupa",
+  "ageEmpty": "Lūdzu, izvēlies",
+  "teen": "Pusaudzis (līdz 18 gadiem)",
+  "adult": "Pieaugušais (no 18 gadiem)",
+  "sex": "Dzimums",
+  "sexNone": "Nevēlos norādīt",
+  "male": "Vīrietis",
+  "female": "Sieviete",
+  "hCycle": "Cikls (neobligāti)",
+  "hintCycle": "Neobligāti. Ievadi pēdējo menstruāciju pirmo dienu un cikla garumu. Tad plānā tiek atzīmētas paredzamās menstruāciju dienas un dienas ar iespējamu ūdens aizturi, un menstruāciju dienās tiek izmantoti dzelzs bagāti ēdieni. Tavs drošais svara zudums šā iemesla dēļ nemainās. Ja lieto hormonālo kontracepciju vai cikls ir ļoti neregulārs, atstāj laukus tukšus. Nekas netiek saglabāts.",
+  "lastPeriod": "Pēdējo menstruāciju pirmā diena",
+  "cycleLen": "Cikla garums (dienas)",
+  "tagPeriod": "Menstr. (apm.)",
+  "tagWater": "Iesp. ūdens",
+  "ironTag": "bagāts ar dzelzi",
+  "errCycle": "Lūdzu, pārbaudi ciklu: menstruācijas sākās šodien vai ne agrāk kā pirms 120 dienām, cikla garums 21–40 dienas.",
+  "date": "Sacensību datums",
+  "current": "Šodienas svars (kg)",
+  "target": "Mērķa svars / svara kategorija (kg)",
+  "hTraining": "Tavi treniņi",
+  "hintTraining": "Cik stundu nedēļā tu trenējies un cik smagi vidēji? Vairāk treniņu patērē vairāk enerģijas – plāns tiek pielāgots tam.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Izturība / kardio",
+   "strength": "Spēka treniņi",
+   "other": "Cits (piem., riteņbraukšana, stiepšanās)"
+  },
+  "classes": {
+   "high": "Augsta intensitāte",
+   "mid": "Vidēja intensitāte",
+   "low": "Zema intensitāte"
+  },
+  "hours": "Stundas / nedēļā",
+  "effort": "Slodze",
+  "hUnit": " h",
+  "efforts": [
+   "–",
+   "ļoti viegla",
+   "ļoti viegla",
+   "viegla",
+   "viegla",
+   "mērena",
+   "mērena",
+   "smaga",
+   "smaga",
+   "ļoti smaga",
+   "maksimāla"
+  ],
+  "tiers": {
+   "none": "treniņi nav ievadīti",
+   "light": "viegla",
+   "moderate": "mērena",
+   "high": "augsta",
+   "veryHigh": "ļoti augsta"
+  },
+  "tierLabel": "Treniņu slodze",
+  "rateLabel": "Maksimālais svara zudums nedēļā",
+  "errTraining": "Lūdzu, pārbaudi treniņu stundas (kopā ne vairāk kā 40 stundas nedēļā).",
+  "weighIn": "Svēršanās",
+  "wiBefore": "Diena pirms sacensībām",
+  "wiSame": "Sacensību dienā",
+  "trainingDays": "Treniņu dienas / nedēļā",
+  "hProgress": "Progresa pārbaude",
+  "hintProgress": "Apmēram pēc nedēļas: ievadi sākuma svaru un sākuma datumu, bet augstāk – šodienas svaru, mērķa svaru, sacensību datumu un treniņus. Nekas netiek saglabāts.",
+  "startKg": "Sākuma svars (kg)",
+  "startDate": "Plāna sākuma datums",
+  "progressBtn": "Pārbaudīt progresu",
+  "progLost": "Līdz šim zaudēts",
+  "progRate": "Temps nedēļā",
+  "progMax": "Drošais maksimums nedēļā",
+  "progPlanned": "Līdz šim plānots",
+  "errProgress": "Lūdzu, ievadi sākuma svaru un sākuma datumu (šodien vai agrāk).",
+  "hFood": "Uzturs",
+  "diet": "Diēta",
+  "diets": {
+   "omnivore": "Ēdu visu",
+   "pescatarian": "Pesketārietis (zivis, bez gaļas)",
+   "vegetarian": "Veģetārā",
+   "vegan": "Vegāna",
+   "halal": "Bez cūkgaļas (pēc halal principiem)"
+  },
+  "allergens": "Alerģijas (ES alergēni)",
+  "hintAllergens": "Zemesrieksti un rieksti ir atsevišķas grupas. Atzīmē abas, ja jāizvairās no abām.",
+  "lactose": "Laktozes nepanesība",
+  "other": "Citas alerģijas / nepanesības (atdali ar komatiem)",
+  "dislikes": "Produkti, kas man negaršo (atdali ar komatiem)",
+  "submit": "Izveidot plānu",
+  "working": "Lūdzu, uzgaidi …",
+  "daysLeft": "Dienas līdz sacensībām",
+  "toGo": "Starpība līdz mērķim",
+  "kgUnit": "kg",
+  "previewTitle": "Priekšskatījums: parauga diena",
+  "weekMenuTitle": "Nedēļas ēdienkartes līdz sacensībām",
+  "weekMenuHint": "Katrai nedēļai līdz sacensībām ir sava ēdienkarte. Izvēlies nedēļu. Pilnā ēdienkarte visām nedēļām ir PDF failā.",
+  "restSnack": "Atpūtas diena – bez papildu uzkodas",
+  "trainDay": "Treniņš",
+  "restDay": "Atpūtas diena",
+  "pdf": "Lejupielādēt PDF",
+  "contains": "Satur:",
+  "noOption": "Ar tavām izvēlēm šai ēdienreizei piemērotas sagataves nav. Lūdzu, vērsies pēc individuālas konsultācijas.",
+  "errAge": "Lūdzu, izvēlies vecuma grupu.",
+  "errNum": "Lūdzu, ievadi derīgu svaru (30–200 kg).",
+  "errDate": "Lūdzu, izvēlies derīgu datumu.",
+  "errNet": "Savienojums neizdevās. Lūdzu, mēģini vēlreiz.",
+  "privacyApp": "Tavi ievadītie dati netiek saglabāti mūsu serverī. Saglabātie plāni tiek glabāti tavā ierīcē, nevis pie mums.",
+  "save": "Saglabāt plānu šajā ierīcē",
+  "saved": "Saglabāts šajā ierīcē.",
+  "hHistory": "Saglabātie plāni",
+  "hintHistory": "Glabājas tavā ierīcē, nevis mūsu serverī. Atkarībā no ierīces iestatījumiem ierīces dublējumi (piem., iCloud) var saturēt šos datus. Saglabātais plāns satur tavus ievadītos datus (piem., svaru, alerģijas, ciklu, ja ievadīts). Atverot plānu, tas tiek pārrēķināts (nepieciešams internets). Ja nesaglabāsi, ierīcē nekas nepaliks.",
+  "noPlans": "Saglabātu plānu vēl nav.",
+  "open": "Atvērt",
+  "del": "Dzēst",
+  "clearAll": "Dzēst visus saglabātos plānus",
+  "confirmDel": "Dzēst šo saglabāto plānu?",
+  "confirmClear": "Dzēst visus šajā ierīcē saglabātos plānus?",
+  "savedOn": "Saglabāts",
+  "toTarget": "Mērķis",
+  "foot": "Vispārīga sagatave, nevis medicīnisks vai individuāls uztura padoms. Ja tev ir veselības problēmas, smagas alerģijas vai jautājumi par svaru, lūdzu, vērsies pie ārsta vai reģistrēta dietologa. Informācija par alergēniem ir vispārīga par sastāvdaļu; iepakotiem produktiem vienmēr izlasi sastāvdaļu sarakstu.",
+  "trainingTotal": "Treniņi kopā: {h} stundas nedēļā",
+  "rate": "līdz apm. {max} kg",
+  "rateExtra": "līdz apm. {max} kg (bez taviem treniņiem: {base} kg)",
+  "weekLabel": "{k}. nedēļa no {n} ({from} – {to})",
+  "dUnit": {
+   "zero": " dienu",
+   "one": " diena",
+   "other": " dienas"
+  }
+ },
+ "msg": {
+  "invalid": "Lūdzu, pārbaudi ievadītos datus.",
+  "pastDate": "Sacensību datums ir pagātnē.",
+  "tooFar": "Sacensību datums ir pārāk tālu nākotnē (maksimums 400 dienas).",
+  "blockedTotal": "Šim mērķa svaram plāns netiek izveidots: nepieciešamais svara zudums ir pārāk liels, lai to sasniegtu droši. Lūdzu, aprunājies ar treneri, vai tev nederētu cita svara kategorija.",
+  "blockedTime": "Šim mērķa svaram plāns netiek izveidots: nepieciešamo svara zudumu atlikušajā laikā nevar sasniegt droši. Lūdzu, aprunājies ar treneri par citu svara kategoriju vai vēlākām sacensībām.",
+  "maintain": "Tavs mērķa svars ir vienāds ar pašreizējo svaru vai lielāks par to. Tev nav jāzaudē svars – plāns tevi atbalsta ar sabalansētu sportista uzturu.",
+  "ok": "Tavs mērķis ir piesardzīgās robežās. Plāns ir vispārīga sagatave bez badošanās un bez šķidruma ierobežošanas.",
+  "warn": {
+   "highLossHighLoad": "Uzmanību: daudz treniņu kopā ar svara zudumu tuvu robežai palielina risku ēst pārāk maz attiecībā pret enerģijas vajadzībām. Ēd pietiekami ap treniņiem un aprunājies ar treneri, vai mērķis ir reāls.",
+   "cycleWeighIn": "Cikls: tava svēršanās vai sacensības, visticamāk, iekrīt fāzē, kad svars ūdens aiztures dēļ var būt nedaudz lielāks. Tas ir normāli un nav iemesls ēst vai dzert mazāk. Laikus aprunājies ar treneri (piem., par svara kategoriju un laiku). Prognoze ir tikai aplēse.",
+   "cycleFar": "Cikls: svēršanās un sacensības ir pārāk tālu, lai ciklu varētu saprātīgi prognozēt. Izveido plānu vēlreiz, kad datums būs tuvāk un ievadīsi jaunāku menstruāciju datumu.",
+   "taper": "Sacensību nedēļa: pieņemam, ka samazini treniņus, tāpēc norādītās treniņu stundas tiek ņemtas vērā tikai daļēji."
+  },
+  "progress": {
+   "tooEarly": "Pārāk agri progresa pārbaudei. Nosver sevi vēlreiz vismaz pēc dažām dienām kopš sākuma datuma.",
+   "reached": "Mērķa svars ir sasniegts. Saglabā to ar sabalansētu uzturu – vairs nezaudē svaru.",
+   "tooFast": "Tu zaudē svaru ātrāk, nekā tas ir droši. Ēd vairāk, īpaši ap treniņiem, un vairs nezaudē svaru, kamēr neesi aprunājies ar treneri.",
+   "notReachable": "Mērķa svaru atlikušajā laikā vairs nevar sasniegt droši. Lūdzu, aprunājies ar treneri par citu svara kategoriju vai vēlākām sacensībām.",
+   "cycleHigh": "Cikls: šodienas svars, visticamāk, ir nedaudz lielāks ūdens aiztures dēļ. Pirms ko mainīt, salīdzini ar vērtību no līdzīgas cikla fāzes – un šā iemesla dēļ neēd mazāk.",
+   "cycleLow": "Cikls: tavs sākuma svars, visticamāk, tika nosvērts fāzē, kad organismā bija vairāk ūdens. Daļa zaudētā var būt ūdens, tāpēc patiesais progress, visticamāk, ir mazāks.",
+   "behind": "Tu nedaudz atpaliec no plāna. Tas nav slikti: nesamazini ēdienu, turies pie ēdienreizēm un pārbaudi vēlreiz nākamajā nedēļā.",
+   "onTrack": "Tu seko plānam un esi drošajās robežās. Turpini tā."
+  },
+  "noOption": "Ar tavām izvēlēm šai ēdienreizei piemērotas sagataves nav. Lūdzu, vērsies pēc individuālas konsultācijas pie uztura speciālista."
+ },
+ "pdf": {
+  "title": "Sacensību uztura plāns",
+  "subtitle": "Vispārīga sportista uztura sagatave",
+  "summary": "Tavi dati",
+  "competition": "Sacensības",
+  "weightToday": "Šodienas svars",
+  "targetWeight": "Mērķa svars",
+  "diet": "Diēta",
+  "dietNames": {
+   "omnivore": "Ēdu visu",
+   "pescatarian": "Pesketārietis",
+   "vegetarian": "Veģetārā",
+   "vegan": "Vegāna",
+   "halal": "Bez cūkgaļas (pēc halal principiem)"
+  },
+  "allergies": "Alerģijas / nepanesības",
+  "lactose": "Laktozes nepanesība",
+  "dislikes": "Negaršo",
+  "none": "nav norādīts",
+  "howTitle": "Kā darbojas plāns",
+  "how": [
+   "Šķīvja metode: apmēram puse dārzeņu vai augļu, ceturtdaļa ogļhidrātu (piem., pilngraudu produkti, kartupeļi, rīsi, prosa), ceturtdaļa olbaltumvielu.",
+   "3 pamatēdienreizes un 2 uzkodas. Neizlaid ēdienreizes.",
+   "Dzer ūdeni vai nesaldinātu tēju visu dienu. Neierobežo šķidrumu.",
+   "Ap treniņu: viegla, ogļhidrātiem bagāta uzkoda (piem., banāns, rīsu galetes) apmēram 1–2 stundas pirms, pēc tam olbaltumvielas un ogļhidrāti.",
+   "Sacensību nedēļā neizmēģini jaunus produktus.",
+   "Daudzumi ir mājsaimniecības mēri un aptuvens ceļvedis, nevis individuāli mērķi."
+  ],
+  "dayPlan": "Dienas plāns – parauga diena",
+  "contains": "Satur:",
+  "weekPlan": "Nedēļas plāns",
+  "pageWord": "Lapa",
+  "slotsShort": {
+   "breakfast": "Brokastis",
+   "snack1": "Uzkoda pirms pusdienām",
+   "lunch": "Pusdienas",
+   "snack2": "Launags",
+   "training": "Ap treniņu",
+   "dinner": "Vakariņas"
+  },
+  "trainingDaysRow": "Treniņu dienas nedēļā",
+  "weighInRow": "Svēršanās",
+  "weighIn": {
+   "dayBefore": "diena pirms sacensībām",
+   "sameDay": "sacensību dienā"
+  },
+  "warnTitle": "Piezīme",
+  "trainShort": "Treniņš",
+  "restShort": "Atpūtas diena",
+  "restCell": "Atpūtas diena – bez papildu uzkodas",
+  "checkTitle": "Nedēļas kontrolpunkti",
+  "checkIntro": "Sver sevi reizi nedēļā vienā un tajā pašā laikā (piem., no rīta pēc piecelšanās). Ja tavs svars ir zem robežas „ne mazāk“, tu zaudē svaru pārāk ātri: ēd vairāk un aprunājies ar treneri. Tiešsaistē vari veikt progresa pārbaudi ar sākuma svaru un sākuma datumu.",
+  "checkCols": [
+   "Datums",
+   "Plāna svars",
+   "Ne mazāk"
+  ],
+  "countTitle": "Pēdējās dienas pirms svēršanās un sacensībām",
+  "countIntro": "Nekādu jaunu produktu, nekādas badošanās, nekāda šķidruma ierobežojuma. Ēd un dzer tā, kā tev ierasts treniņos.",
+  "countTexts": {
+   "normal": "Ēd kā parasti: 3 ēdienreizes un uzkodas, ūdens vai nesaldināta tēja pēc slāpēm. Tikai pazīstami produkti, neizmēģini neko jaunu.",
+   "dayBefore": "Pazīstamas, labi panesamas ēdienreizes ar daudz ogļhidrātu (piem., rīsi, makaroni, kartupeļi, maize), mērens olbaltumvielu daudzums, ne pārāk treknas. Dzer kā parasti. Vakarā neēd pārāk vēlu un pārāk smagi.",
+   "weighInDay": "Pirms svēršanās: tavas ierastās brokastis, dzer kā parasti. Pēc svēršanās: uzreiz ēd un dzer (ogļhidrāti, nedaudz olbaltumvielu, ūdens) un turpini ēst regulāri visu dienu.",
+   "competition": "Tavas ierastās brokastis apmēram 3–4 stundas pirms pirmās cīņas. Starp cīņām mazas, viegli sagremojamas ogļhidrātu uzkodas (piem., banāns, rīsu galetes) un ūdens. Pēc tam olbaltumvielas un ogļhidrāti.",
+   "weighInAndCompetition": "Tavas ierastās brokastis laikus, dzer kā parasti – nekas nav jāatsakās. Pēc svēršanās ēd un dzer (banāns, rīsu galetes, ūdens). Starp cīņām mazas ogļhidrātu uzkodas un ūdens, pēc tam olbaltumvielas un ogļhidrāti."
+  },
+  "countNames": {
+   "normal": "Parasta diena",
+   "dayBefore": "Diena pirms svēršanās",
+   "weighInDay": "Svēršanās diena",
+   "competition": "Sacensību diena",
+   "weighInAndCompetition": "Svēršanās un sacensību diena"
+  },
+  "fightWeekTitle": "Sacensību nedēļa",
+  "trainingRow": "Treniņi nedēļā",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Spēks",
+   "other": "Cits"
+  },
+  "effortShort": "slodze",
+  "hoursShort": "h",
+  "loadRow": "Treniņu slodze",
+  "tiers": {
+   "none": "treniņi nav ievadīti",
+   "light": "viegla",
+   "moderate": "mērena",
+   "high": "augsta",
+   "veryHigh": "ļoti augsta"
+  },
+  "rateRow": "Maks. svara zudums nedēļā",
+  "trainingTitle": "Treniņi un uzturs",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tavi treniņi ir diezgan viegli. Plāns paliek pie pamata sagataves."
+   ],
+   "moderate": [
+    "Papildu uzkoda treniņu dienās: viegla un ogļhidrātiem bagāta, apmēram 1–2 stundas pirms treniņa vai pēc tā. Atpūtas dienās to var izlaist."
+   ],
+   "high": [
+    "Papildu uzkoda treniņu dienās: ogļhidrātiem bagāta, pirms vai pēc treniņa. Atpūtas dienās to var izlaist.",
+    "Tavi treniņi patērē daudz enerģijas. Treniņu dienās pusdienās un vakariņās pievieno vienu papildu ogļhidrātu porciju (piem., rīsus, kartupeļus, pilngraudu maizi) un neizlaid nevienu ēdienreizi."
+   ],
+   "veryHigh": [
+    "Papildu uzkoda treniņu dienās: ogļhidrātiem bagāta, pirms vai pēc treniņa. Atpūtas dienās to var izlaist.",
+    "Tavi treniņi patērē ļoti daudz enerģijas. Treniņu dienās pusdienās un vakariņās pievieno vienu papildu ogļhidrātu porciju un neizlaid nevienu ēdienreizi. Pie šāda apjoma svara zudumam ir jēga tikai ar trenera un reģistrēta dietologa atbalstu."
+   ]
+  },
+  "trainingPace": "Daļa tava svara zuduma rodas treniņu dēļ, tāpēc nedēļas temps var būt nedaudz lielāks. Tas nenozīmē, ka jāēd mazāk. Netaupi ēdienreizes ap treniņiem.",
+  "trainingWarn": "Pārāk maza enerģijas daudzuma pazīmes: pastāvīgs nogurums, snieguma kritums, biežas infekcijas vai traumas, reibonis, aukstuma sajūta, koncentrēšanās grūtības, menstruāciju izpalikšana. Ja to pamani, aprunājies ar treneri un ārstu un pārtrauc zaudēt svaru.",
+  "limited": "Ar tavām izvēlēm ir pieejami mazāk variantu, tāpēc ēdieni atkārtojas.",
+  "notRecommendedTitle": "Nav ieteicams",
+  "notRecommended": "Badošanās, šķidruma ierobežošana, pirts vai svīšanas tērpi, caurejas un urīndzenošie līdzekļi, tabletes svara samazināšanai un galējas diētas. Tie ir bīstami un var kaitēt tavam sniegumam un veselībai.",
+  "teenTitle": "Pusaudžiem",
+  "teen": "Tu vēl augi un tev vajag pietiekami daudz enerģijas. Lūdzu, pārrunā uzturu un svara kategoriju ar vecākiem vai aizbildņiem un ar treneri.",
+  "seasonTitle": "Sezonas padomi",
+  "season": {
+   "winter": "Ziemā bieži ir kāposti, burkāni, biešu saknes, selerijas saknes, ķirbis un uzglabāti āboli.",
+   "spring": "Pavasarī bieži ir spināti, redīsi un pirmie vietējie salāti.",
+   "summer": "Vasarā bieži ir tomāti, paprikas, cukīni, gurķi un ogas.",
+   "autumn": "Rudenī bieži ir ķirbis, āboli, bumbieri, kāposti, bietes un sēnes."
+  },
+  "seasonNote": "Tas, kas ir pieejams, var atšķirties atkarībā no veikala vai tirgus.",
+  "importantTitle": "Svarīgas piezīmes",
+  "important": [
+   "Šis plāns ir vispārīga sagatave, nevis medicīnisks vai individuāls uztura padoms.",
+   "Ja tev ir veselības problēmas, smagas alerģiskas reakcijas, ēšanas traucējumi, lieto zāles vai tev ir jautājumi par svaru, lūdzu, vērsies pie ārsta vai reģistrēta dietologa.",
+   "Informācija par alergēniem ir vispārīga par sastāvdaļu. Iepakoti produkti var atšķirties: vienmēr izlasi sastāvdaļu sarakstu. Krusteniskais piesārņojums nav ņemts vērā.",
+   "Zemesrieksti un rieksti ir atsevišķas alergēnu grupas. Izslēgtas tika tikai tevis atzīmētās grupas.",
+   "Alerģijas un nepatika, kas ievadīta brīvā tekstā, tika salīdzināta tikai ar sastāvdaļu nosaukumiem.",
+   "Lietotne neglabā tavus ievadītos datus."
+  ],
+  "cycleRow": "Cikls (aplēse)",
+  "cycleTitle": "Cikls un svars",
+  "cycleGeneral": [
+   "Tavs svars cikla laikā var svārstīties, galvenokārt ūdens aiztures dēļ dažas dienas pirms menstruācijām un to sākumā. Tas ir normāli un nav saistīts ar ķermeņa taukiem.",
+   "Salīdzināšanai, ja iespējams, sver sevi līdzīgā cikla fāzē. Ja svars uz īsu laiku pieaug, šā iemesla dēļ neēd un nedzer mazāk.",
+   "Tavs drošais svara zudums nedēļā cikla dēļ nemainās."
+  ],
+  "cycleActive": [
+   "Nedēļas plānā ir atzīmētas paredzamās menstruāciju dienas („Menstr. (apm.)“) un dienas ar iespējamu ūdens aizturi („Iesp. ūdens“). Tās ir aplēses: stress, treniņi vai slimība var pārbīdīt ciklu. Ja lieto hormonālo kontracepciju vai cikls ir ļoti neregulārs, labāk ciklu neievadīt.",
+   "Paredzamajās menstruāciju dienās pusdienu un vakariņu ēdieni, cik tavas izvēles atļauj, satur dzelzi (nedēļas plānā atzīmēti ar „(Fe)“), piem., ar lēcām, aunazirņiem, pupiņām, tofu, spinātiem vai liesu liellopu gaļu. Apvieno tos ar C vitamīna avotu, piemēram, papriku, tomātiem vai apelsīniem: tas palīdz organismam uzņemt dzelzi no augu izcelsmes pārtikas.",
+   "Ja menstruācijas ir stipras vai ļoti neregulāras, vai jūti pastāvīgu nogurumu vai nojauti dzelzs trūkumu, lūdzu, vērsies pie ārsta. Nesāc lietot dzelzs piedevas pats."
+  ],
+  "cyclePeriodShort": "Menstr. (apm.)",
+  "cycleWaterShort": "Iesp. ūdens",
+  "missing": "Ar tavām izvēlēm šai ēdienreizei piemērotas sagataves nav. Lūdzu, vērsies pēc individuālas konsultācijas.",
+  "adult": "Pieaugušais",
+  "teenLabel": "Pusaudzis",
+  "inDays0": "šodien",
+  "inDays": {
+   "zero": "pēc {n} dienām",
+   "one": "pēc {n} dienas",
+   "other": "pēc {n} dienām"
+  },
+  "day": "{n}. diena",
+  "weekTitle": "Nedēļas plāns – {k}. nedēļa no {n} ({from} – {to})",
+  "rate": "līdz apm. {max} kg",
+  "rateExtra": "līdz apm. {max} kg (bez treniņiem: {base} kg)",
+  "cycleRowText": {
+   "zero": "Pēdējās menstruācijas no {date}, cikla garums {len} dienu",
+   "one": "Pēdējās menstruācijas no {date}, cikla garums {len} diena",
+   "other": "Pēdējās menstruācijas no {date}, cikla garums {len} dienas"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Auzu pārslas",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Pilngraudu maize",
+    "amt": "2 šķēles"
+   },
+   "noodles": {
+    "name": "Pilngraudu makaroni",
+    "amt": "80 g (sausā svarā)"
+   },
+   "rice": {
+    "name": "Rīsi",
+    "amt": "70 g (sausā svarā)"
+   },
+   "millet": {
+    "name": "Prosa",
+    "amt": "60 g (sausā svarā)"
+   },
+   "buckwheat": {
+    "name": "Griķi",
+    "amt": "60 g (sausā svarā)"
+   },
+   "potato": {
+    "name": "Kartupeļi",
+    "amt": "3 vidēji"
+   },
+   "polenta": {
+    "name": "Polenta (kukurūzas putraimi)",
+    "amt": "60 g (sausā svarā)"
+   },
+   "riceCakes": {
+    "name": "Rīsu galetes",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kvinoja",
+    "amt": "60 g (sausā svarā)"
+   },
+   "couscous": {
+    "name": "Pilngraudu kuskuss",
+    "amt": "70 g (sausā svarā)"
+   },
+   "bulgur": {
+    "name": "Bulgurs",
+    "amt": "70 g (sausā svarā)"
+   },
+   "sweetPotato": {
+    "name": "Batāte",
+    "amt": "1 vidēja"
+   },
+   "wrap": {
+    "name": "Pilngraudu vrapa (tortilja)",
+    "amt": "1 liela"
+   },
+   "milk": {
+    "name": "Piens",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Dabīgais jogurts",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Zema tauku satura biezpiens (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Cietais siers (piem., Bergkäse)",
+    "amt": "2 šķēles (apm. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Auzu dzēriens",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojas jogurts (nesaldināts)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mocarella",
+    "amt": "½ bumbiņas (apm. 60 g)"
+   },
+   "feta": {
+    "name": "Fetas siers",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Olas",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Vistas krūtiņa",
+    "amt": "1 porcija (plaukstas lielumā, apm. 120 g)"
+   },
+   "turkey": {
+    "name": "Tītara krūtiņa",
+    "amt": "1 porcija (plaukstas lielumā, apm. 120 g)"
+   },
+   "beef": {
+    "name": "Liesa liellopu gaļa",
+    "amt": "1 porcija (plaukstas lielumā, apm. 120 g)"
+   },
+   "ham": {
+    "name": "Šķiņķis",
+    "amt": "3 šķēles"
+   },
+   "salmon": {
+    "name": "Lasis",
+    "amt": "1 fileja (apm. 120 g)"
+   },
+   "trout": {
+    "name": "Forele",
+    "amt": "1 fileja (apm. 120 g)"
+   },
+   "cod": {
+    "name": "Menca",
+    "amt": "1 fileja (apm. 120 g)"
+   },
+   "tuna": {
+    "name": "Tuncis (konservēts, ūdenī)",
+    "amt": "1 maza bundža (apm. 80 g)"
+   },
+   "lentils": {
+    "name": "Lēcas",
+    "amt": "70 g (sausā svarā)"
+   },
+   "chickpeas": {
+    "name": "Aunazirņi",
+    "amt": "100 g (vārīti)"
+   },
+   "kidney": {
+    "name": "Sarkanās pupiņas",
+    "amt": "80 g (vārītas)"
+   },
+   "blackBeans": {
+    "name": "Melnās pupiņas",
+    "amt": "80 g (vārītas)"
+   },
+   "peas": {
+    "name": "Zaļie zirnīši",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Humuss",
+    "amt": "3 ēdamkarotes"
+   },
+   "peanutButter": {
+    "name": "Zemesriekstu sviests",
+    "amt": "1 ēdamkarote"
+   },
+   "walnuts": {
+    "name": "Valrieksti",
+    "amt": "1 neliela sauja"
+   },
+   "almonds": {
+    "name": "Mandeles",
+    "amt": "1 neliela sauja"
+   },
+   "cashews": {
+    "name": "Indijas rieksti",
+    "amt": "1 neliela sauja"
+   },
+   "pumpkinSeeds": {
+    "name": "Ķirbju sēklas",
+    "amt": "1 ēdamkarote"
+   },
+   "apple": {
+    "name": "Ābols",
+    "amt": "1 vesels"
+   },
+   "pear": {
+    "name": "Bumbieris",
+    "amt": "1 vesels"
+   },
+   "banana": {
+    "name": "Banāns",
+    "amt": "1 vesels"
+   },
+   "orange": {
+    "name": "Apelsīns",
+    "amt": "1 vesels"
+   },
+   "kiwi": {
+    "name": "Kivi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dateles",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Ogas (svaigas vai saldētas)",
+    "amt": "1 liela sauja"
+   },
+   "carrot": {
+    "name": "Burkāni",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokaido ķirbis",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kāposti",
+    "amt": "2 dūres"
+   },
+   "spinach": {
+    "name": "Spināti",
+    "amt": "1 liela sauja"
+   },
+   "broccoli": {
+    "name": "Brokoļi",
+    "amt": "2 dūres"
+   },
+   "tomato": {
+    "name": "Tomāti",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Baklažāns",
+    "amt": "1 mazs"
+   },
+   "olives": {
+    "name": "Olīvas",
+    "amt": "1 neliela sauja"
+   },
+   "cucumber": {
+    "name": "Gurķis",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 vesela"
+   },
+   "zucchini": {
+    "name": "Cukīni",
+    "amt": "1 mazs"
+   },
+   "mushrooms": {
+    "name": "Šampinjoni",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Bietes",
+    "amt": "2 mazas"
+   },
+   "salad": {
+    "name": "Lapu salāti",
+    "amt": "1 liela porcija"
+   },
+   "celeriac": {
+    "name": "Selerijas sakne",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapšu eļļa",
+    "amt": "1 ēdamkarote"
+   },
+   "oliveOil": {
+    "name": "Olīveļļa",
+    "amt": "1 ēdamkarote"
+   },
+   "pumpkinOil": {
+    "name": "Štīrijas ķirbju sēklu eļļa",
+    "amt": "1 tējkarote"
+   },
+   "honey": {
+    "name": "Medus",
+    "amt": "1 tējkarote"
+   }
+  },
+  "dishes": {
+   "b1": "Auzu putra ar pienu, ābolu un valriekstiem",
+   "b2": "Auzu putra ar auzu dzērienu, banānu un ķirbju sēklām",
+   "b3": "Skyr bļodiņa ar ogām, ķirbju sēklām un medu",
+   "b4": "Pilngraudu maize ar olu, tomātu un gurķi",
+   "b5": "Pilngraudu maize ar biezpienu, papriku un gurķi",
+   "b6": "Prosas putra ar bumbieri un ķirbju sēklām",
+   "b7": "Sojas jogurts ar banānu, ogām un ķirbju sēklām",
+   "b8": "Olu kultenis ar papriku un cepiem kartupeļiem",
+   "b9": "Prosas putra ar mandelēm un ābolu",
+   "b10": "Skyr ar mango, kivi un auzu pārslām",
+   "b11": "Pilngraudu maize ar avokado un olu",
+   "b12": "Auzu putra ar mango un Indijas riekstiem",
+   "b13": "Kvinojas putra ar auzu dzērienu, kivi un mandelēm",
+   "s1": "Ābols ar valriekstiem",
+   "s2": "Pilngraudu maize ar zemesriekstu sviestu un banānu",
+   "s3": "Dabīgais jogurts ar ogām",
+   "s4": "Burkānu un gurķu standziņas ar humusu",
+   "s5": "Bumbieris ar ķirbju sēklām",
+   "s6": "Zema tauku satura biezpiens ar ogām un medu",
+   "s7": "Rīsu galetes ar banānu",
+   "s8": "Cieti vārītas olas ar tomātiem",
+   "s9": "Apelsīns ar mandelēm",
+   "s10": "Sojas jogurts ar banānu",
+   "s11": "Ābols ar ķirbju sēklām",
+   "s12": "Skyr ar mango",
+   "s13": "Dateles ar mandelēm",
+   "s14": "Mocarella ar tomātiem",
+   "s15": "Pilngraudu maize ar avokado",
+   "s16": "Mango ar Indijas riekstiem",
+   "s17": "Kivi ar dabīgo jogurtu",
+   "t1": "Rīsu galetes ar medu un banānu",
+   "t2": "Skyr ar auzu pārslām un ogām",
+   "t3": "Pilngraudu maize ar biezpienu un banānu",
+   "t4": "Rīsu galetes ar zemesriekstu sviestu un banānu",
+   "t5": "Sojas jogurts ar auzu pārslām un banānu",
+   "t6": "Prosas putra ar banānu",
+   "t7": "Rīsu un augļu bļodiņa ar ogām un banānu",
+   "t8": "Dabīgais jogurts ar auzu pārslām un ābolu",
+   "t9": "Dateles ar banānu un mandelēm",
+   "t10": "Pilngraudu vrapa ar zemesriekstu sviestu un banānu",
+   "l1": "Vistas krūtiņa ar rīsiem un brokoļiem",
+   "l2": "Lēcu sautējums ar burkāniem, kartupeļiem un selerijas sakni",
+   "l3": "Lasis ar pētersīļu kartupeļiem un spinātiem",
+   "l4": "Pilngraudu makaroni ar tomātu mērci un tītara strēmelēm",
+   "l5": "Aunazirņu un dārzeņu panna ar prosu",
+   "l6": "Tofu un dārzeņu voks ar rīsiem",
+   "l7": "Forele ar kartupeļiem un kāpostu salātiem",
+   "l8": "Liesa liellopu gaļa ar griķiem un dārzeņiem",
+   "l9": "Dārzeņu omlete ar salātiem un pilngraudu maizi",
+   "l10": "Tunča un pupiņu salāti ar pilngraudu maizi",
+   "l11": "Kvinojas bļodiņa ar avokado, aunazirņiem un tomātiem",
+   "l12": "Vistas krūtiņa ar kuskusu un baklažānu un papriku dārzeņiem",
+   "l13": "Menca ar batāti un brokoļiem",
+   "l14": "Pilngraudu vrapa ar tītara krūtiņu, salātiem un avokado",
+   "l15": "Grieķu salāti ar fetas sieru, olīvām un pilngraudu maizi",
+   "l16": "Rīsi ar melnajām pupiņām, papriku un avokado",
+   "d1": "Hokaido ķirbju zupa ar ķirbju sēklu eļļu un pilngraudu maizi",
+   "d2": "Dārzeņu panna ar olu un kartupeļiem",
+   "d3": "Vistas krūtiņa ar krāsnī ceptiem dārzeņiem un kartupeļiem",
+   "d4": "Pilngraudu makaroni ar spinātiem un biezpienu",
+   "d5": "Laša, dārzeņu un rīsu panna",
+   "d6": "Tofu un ķirbju karijs ar rīsiem",
+   "d7": "Kartupeļu salāti ar olu, gurķi un lapu salātiem",
+   "d8": "Pilngraudu maize ar šķiņķi, sieru un salātiem",
+   "d9": "Aunazirņu un spinātu sautējums ar rīsiem",
+   "d10": "Tītara krūtiņa ar polentu un dārzeņiem",
+   "d11": "Batātes un lēcu karijs ar spinātiem",
+   "d12": "Pilngraudu makaroni ar baklažānu, tomātiem un mocarellu",
+   "d13": "Lasis ar kvinoju un zaļajiem zirnīšiem",
+   "d14": "Bulgura un dārzeņu panna ar olu",
+   "d15": "Tofu un rīsu bļodiņa ar avokado un burkāniem"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 šķēle",
+   "o3": "½",
+   "o4": "50 g (sausā svarā)",
+   "o5": "1 mazs",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Graudaugi, kas satur glutēnu",
+   "crustaceans": "Vēžveidīgie",
+   "eggs": "Olas",
+   "fish": "Zivis",
+   "peanuts": "Zemesrieksti",
+   "soy": "Soja",
+   "milk": "Piens",
+   "nuts": "Rieksti",
+   "celery": "Selerijas",
+   "mustard": "Sinepes",
+   "sesame": "Sezama sēklas",
+   "sulphites": "Sulfīti",
+   "lupin": "Lupīna",
+   "molluscs": "Mīkstmieši"
+  },
+  "slots": {
+   "breakfast": "Brokastis",
+   "snack1": "Uzkoda pirms pusdienām",
+   "lunch": "Pusdienas",
+   "snack2": "Launags (ap treniņu)",
+   "dinner": "Vakariņas",
+   "training": "Ap treniņu (treniņu dienās)"
+  }
+ }
+}

@@ -1,0 +1,748 @@
+{
+ "meta": {
+  "code": "ga",
+  "name": "Gaeilge",
+  "flag": "ie",
+  "decimal": ".",
+  "date": "DD/MM/YYYY",
+  "short": "DD/MM"
+ },
+ "weekdays": [
+  "Dom",
+  "Lua",
+  "Mái",
+  "Céa",
+  "Déa",
+  "Aoi",
+  "Sat"
+ ],
+ "ui": {
+  "title": "Pleanálaí Cothaithe Comórtais",
+  "intro": "Cuir isteach do mheáchan, dáta an chomórtais agus do spriocmheáchan. Gheobhaidh tú teimpléad cothaithe ginearálta, cothrom i bhfoirm PDF – gan troscadh, gan srian ar leachtanna agus gan aiste bia foircneach.",
+  "privacy": "Ní stóráiltear do chuid sonraí.",
+  "hBasics": "Do chuid sonraí",
+  "age": "Aoisghrúpa",
+  "ageEmpty": "Roghnaigh",
+  "teen": "Déagóir (faoi 18)",
+  "adult": "Duine fásta (18 agus os a chionn)",
+  "sex": "Gnéas",
+  "sexNone": "B'fhearr liom gan a rá",
+  "male": "Fireann",
+  "female": "Baineann",
+  "hCycle": "Timthriall (roghnach)",
+  "hintCycle": "Roghnach. Cuir isteach céad lá do thréimhse dheireanach agus fad do thimthriall. Marcálfaidh an plean ansin na laethanta ionchasacha tréimhse agus na laethanta ina bhféadfadh uisce a choinneáil, agus úsáidfidh sé béilí a bhfuil go leor iarainn iontu ar laethanta tréimhse. Ní athraíonn do chaillteanas meáchain sábháilte mar gheall air seo. Má úsáideann tú frithcheilg hormónach nó má tá do thimthriall an-neamhrialta, fág na réimsí folamh. Ní stóráiltear aon rud.",
+  "lastPeriod": "Céad lá do thréimhse dheireanach",
+  "cycleLen": "Fad an timthrialla (laethanta)",
+  "tagPeriod": "Tréimhse (meas.)",
+  "tagWater": "Uisce féid.",
+  "ironTag": "saibhir in iarann",
+  "errCycle": "Seiceáil an timthriall: tús na tréimhse inniu nó suas le 120 lá ó shin, fad an timthrialla 21–40 lá.",
+  "date": "Dáta an chomórtais",
+  "current": "Meáchan inniu (kg)",
+  "target": "Spriocmheáchan / catagóir mheáchain (kg)",
+  "hTraining": "Do chuid oiliúna",
+  "hintTraining": "Cé mhéad uair an chloig sa tseachtain a dhéanann tú oiliúint, agus cé chomh crua is atá sí ar an meán? Úsáideann níos mó oiliúna níos mó fuinnimh – tá an plean oiriúnaithe dó sin.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Marthanacht / cardio",
+   "strength": "Oiliúint neart",
+   "other": "Eile (e.g. rothaíocht, síneadh)"
+  },
+  "classes": {
+   "high": "Déine ard",
+   "mid": "Déine mheánach",
+   "low": "Déine íseal"
+  },
+  "hours": "Uaireanta / seachtain",
+  "effort": "Iarracht",
+  "hUnit": " u",
+  "efforts": [
+   "",
+   "an-éasca",
+   "an-éasca",
+   "éasca",
+   "éasca",
+   "measartha",
+   "measartha",
+   "crua",
+   "crua",
+   "an-chrua",
+   "uasta"
+  ],
+  "tiers": {
+   "none": "gan oiliúint curtha isteach",
+   "light": "éadrom",
+   "moderate": "measartha",
+   "high": "ard",
+   "veryHigh": "an-ard"
+  },
+  "tierLabel": "Ualach oiliúna",
+  "rateLabel": "Uasmhéid caillteanais meáchain sa tseachtain",
+  "errTraining": "Seiceáil d'uaireanta oiliúna (40 uair an chloig sa tseachtain ar a mhéad san iomlán).",
+  "weighIn": "Meáchan a thomhas",
+  "wiBefore": "An lá roimh an gcomórtas",
+  "wiSame": "Ar lá an chomórtais",
+  "trainingDays": "Laethanta oiliúna / seachtain",
+  "hProgress": "Seiceáil ar dhul chun cinn",
+  "hintProgress": "Tar éis seachtaine nó mar sin: cuir isteach do mheáchan tosaigh agus an dáta tosaigh, agus líon isteach thuas do mheáchan inniu, do spriocmheáchan, dáta an chomórtais agus d'oiliúint. Ní stóráiltear aon rud.",
+  "startKg": "Meáchan tosaigh (kg)",
+  "startDate": "Dáta tosaigh an phlean",
+  "progressBtn": "Seiceáil dul chun cinn",
+  "progLost": "Caillte go dtí seo",
+  "progRate": "Luas sa tseachtain",
+  "progMax": "Uasmhéid sábháilte sa tseachtain",
+  "progPlanned": "Pleanáilte go dtí seo",
+  "errProgress": "Cuir isteach meáchan tosaigh agus dáta tosaigh (inniu nó níos luaithe).",
+  "hFood": "Cothú",
+  "diet": "Aiste bia",
+  "diets": {
+   "omnivore": "Gach rud",
+   "pescatarian": "Peiscitéireach (iasc, gan feoil)",
+   "vegetarian": "Vegetarian",
+   "vegan": "Vegan",
+   "halal": "Gan muiceoil (de réir halal)"
+  },
+  "allergens": "Ailléirgí (ailléirginí an AE)",
+  "hintAllergens": "Is grúpaí ar leith iad pischineacha agus cnónna crainn. Roghnaigh an dá cheann má bhíonn orthu araon a sheachaint.",
+  "lactose": "Éadulaingt lachtóis",
+  "other": "Ailléirgí / éadulaingtí eile (scar le camóga)",
+  "dislikes": "Bianna nach maith liom (scar le camóga)",
+  "submit": "Cruthaigh plean",
+  "working": "Fan go fóill …",
+  "daysLeft": "Laethanta go dtí an comórtas",
+  "toGo": "Difríocht ón sprioc",
+  "kgUnit": "kg",
+  "previewTitle": "Réamhamharc: lá samplach",
+  "weekMenuTitle": "Roghchláir sheachtainiúla go dtí an comórtas",
+  "weekMenuHint": "Tá roghchlár ar leith ann do gach seachtain go dtí an comórtas. Roghnaigh an tseachtain. Tá an roghchlár iomlán do gach seachtain sa PDF.",
+  "restSnack": "Lá scíthe – gan sneaic breise",
+  "trainDay": "Oiliúint",
+  "restDay": "Lá scíthe",
+  "pdf": "Íoslódáil PDF",
+  "contains": "Tá ann:",
+  "noOption": "Níl aon teimpléad oiriúnach don bhéile seo leis na roghanna atá déanta agat. Faigh comhairle aonair le do thoil.",
+  "errAge": "Roghnaigh aoisghrúpa le do thoil.",
+  "errNum": "Cuir isteach meáchain bhailí le do thoil (30–200 kg).",
+  "errDate": "Roghnaigh dáta bailí le do thoil.",
+  "errNet": "Theip ar an nasc. Bain triail eile as le do thoil.",
+  "privacyApp": "Ní stóráiltear do chuid sonraí ar ár bhfreastalaí. Fanann na pleananna sábháilte ar do ghléas, ní againne.",
+  "save": "Sábháil an plean ar an ngléas seo",
+  "saved": "Sábháilte ar an ngléas seo.",
+  "hHistory": "Pleananna sábháilte",
+  "hintHistory": "Stóráilte ar do ghléas, ní ar ár bhfreastalaí. Ag brath ar shocruithe do ghléis, féadfaidh cúltacaí gléis (e.g. iCloud) na sonraí seo a áireamh. Tá do chuid sonraí curtha isteach i bplean sábháilte (e.g. meáchan, ailléirgí, timthriall más rud é gur cuireadh isteach é). Athríomhtar plean nuair a osclaítear é (teastaíonn idirlíon). Mura sábhálann tú, ní fhanann aon rud ar an ngléas.",
+  "noPlans": "Níl aon phlean sábháilte fós.",
+  "open": "Oscail",
+  "del": "Scrios",
+  "clearAll": "Scrios gach plean sábháilte",
+  "confirmDel": "An scriosfar an plean sábháilte seo?",
+  "confirmClear": "An scriosfar gach plean sábháilte ar an ngléas seo?",
+  "savedOn": "Sábháilte ar",
+  "toTarget": "Sprioc",
+  "foot": "Teimpléad ginearálta, ní comhairle liachta ná comhairle chothaithe aonair é. Má tá riocht leighis ort, ailléirgí tromchúiseacha nó ceisteanna faoi do mheáchan, fiafraigh de dhochtúir nó de bhiaschiste cláraithe le do thoil. Tá an fhaisnéis faoi ailléirginí ginearálta don chomhábhar; léigh liosta na gcomhábhar i gcónaí ar tháirgí pacáistithe.",
+  "trainingTotal": "Oiliúint iomlán: {h} uair an chloig sa tseachtain",
+  "rate": "suas le thart ar {max} kg",
+  "rateExtra": "suas le thart ar {max} kg (gan d'oiliúint: {base} kg)",
+  "weekLabel": "Seachtain {k} de {n} ({from} – {to})",
+  "dUnit": {
+   "one": " lá",
+   "two": " lá",
+   "few": " lá",
+   "many": " lá",
+   "other": " lá"
+  }
+ },
+ "msg": {
+  "invalid": "Seiceáil na sonraí a chuir tú isteach le do thoil.",
+  "pastDate": "Tá dáta an chomórtais san am atá caite.",
+  "tooFar": "Tá dáta an chomórtais i bhfad ró-fhada (400 lá ar a mhéad).",
+  "blockedTotal": "Ní chruthaítear plean don spriocmheáchan seo: tá an caillteanas meáchain a theastaíonn rómhór le baint amach go sábháilte. Labhair le do chóitseálaí faoi cibé an oireann catagóir mheáchain eile níos fearr duit.",
+  "blockedTime": "Ní chruthaítear plean don spriocmheáchan seo: ní féidir an caillteanas meáchain a theastaíonn a bhaint amach go sábháilte sa mhéid ama atá fágtha. Labhair le do chóitseálaí faoi chatagóir mheáchain eile nó faoi chomórtas níos déanaí.",
+  "maintain": "Tá do spriocmheáchan chomh hard le do mheáchan reatha nó níos airde. Ní gá duit meáchan a chailleadh – tacaíonn an plean leat le cothú spóirt cothrom.",
+  "ok": "Tá do sprioc laistigh de raon stuamúil. Is teimpléad ginearálta é an plean gan troscadh ná srian ar leachtanna.",
+  "warn": {
+   "highLossHighLoad": "Fainic: méadaíonn a lán oiliúna mar aon le caillteanas meáchain in aice leis an teorainn an riosca go n-íosfaidh tú ró-bheag i gcomparáid le do riachtanais fuinnimh. Ith go leor timpeall na hoiliúna agus labhair le do chóitseálaí faoi cibé an bhfuil an sprioc réadúil.",
+   "cycleWeighIn": "Timthriall: is dócha go dtiteann do mheáchan a thomhas nó an comórtas i gcéim ina bhféadfadh do mheáchan a bheith beagán níos airde de bharr uisce a choinneáil. Is gnáth é seo agus ní cúis é le níos lú a ithe ná a ól. Labhair le do chóitseálaí go luath (e.g. faoin gcatagóir mheáchain agus faoin am). Is meastachán amháin é an tuar.",
+   "cycleFar": "Timthriall: tá an meáchan a thomhas agus an comórtas rófhada uait chun do thimthriall a thuar go ciallmhar. Cruthaigh an plean arís nuair a bheidh an dáta níos gaire agus tréimhse níos úire curtha isteach agat.",
+   "taper": "Seachtain an chomórtais: glacaimid leis go laghdaíonn tú d'oiliúint, mar sin ní chomhaireamhtar d'uaireanta oiliúna tuairiscithe ach go páirteach."
+  },
+  "progress": {
+   "tooEarly": "Tá sé rómhoch le dul chun cinn a sheiceáil. Tomhais do mheáchan arís ar a laghad cúpla lá tar éis an dáta tosaigh.",
+   "reached": "Tá do spriocmheáchan bainte amach agat. Coinnigh é le cothú cothrom – ná caill a thuilleadh.",
+   "tooFast": "Tá tú ag cailleadh meáchain níos tapúla ná mar is sábháilte. Ith níos mó, go háirithe timpeall na hoiliúna, agus ná caill a thuilleadh go dtí go mbeidh labhairt déanta agat le do chóitseálaí.",
+   "notReachable": "Ní féidir an spriocmheáchan a bhaint amach go sábháilte a thuilleadh sa mhéid ama atá fágtha. Labhair le do chóitseálaí faoi chatagóir mheáchain eile nó faoi chomórtas níos déanaí.",
+   "cycleHigh": "Timthriall: is dócha go bhfuil do mheáchan inniu beagán níos airde de bharr uisce a choinneáil. Cuir i gcomparáid é le luach ó chéim chomhchosúil den timthriall sula n-athraíonn tú aon rud – agus ná hith níos lú mar gheall air.",
+   "cycleLow": "Timthriall: is dócha gur tomhaiseadh do mheáchan tosaigh i gcéim a raibh níos mó uisce sa chorp. D'fhéadfadh cuid den chaillteanas a bheith ina uisce, mar sin is dócha go bhfuil an dul chun cinn fíor níos lú.",
+   "behind": "Tá tú beagán taobh thiar den phlean. Tá sé sin ceart go leor: ná gearr siar ar do bhia, cloí leis na béilí agus seiceáil arís an tseachtain seo chugainn.",
+   "onTrack": "Tá tú ar an mbóthar ceart agus laistigh den raon sábháilte. Lean ort."
+  },
+  "noOption": "Níl aon teimpléad oiriúnach don bhéile seo leis na roghanna atá déanta agat. Faigh comhairle aonair ó ghairmí cothaithe le do thoil."
+ },
+ "pdf": {
+  "title": "Plean Cothaithe Comórtais",
+  "subtitle": "Teimpléad ginearálta do chothú spóirt",
+  "summary": "Do chuid sonraí",
+  "competition": "Comórtas",
+  "weightToday": "Meáchan inniu",
+  "targetWeight": "Spriocmheáchan",
+  "diet": "Aiste bia",
+  "dietNames": {
+   "omnivore": "Gach rud",
+   "pescatarian": "Peiscitéireach",
+   "vegetarian": "Vegetarian",
+   "vegan": "Vegan",
+   "halal": "Gan muiceoil (de réir halal)"
+  },
+  "allergies": "Ailléirgí / éadulaingtí",
+  "lactose": "Éadulaingt lachtóis",
+  "dislikes": "Rudaí nach maith liom",
+  "none": "gan aon cheann luaite",
+  "howTitle": "Conas a oibríonn an plean",
+  "how": [
+   "Modh an phláta: thart ar leath glasraí nó torthaí, ceathrú carbaihiodráití (e.g. gránach iomlán, prátaí, rís, mílís), ceathrú próitéin.",
+   "3 phríomhbhéile agus 2 ghnáthbhia éadrom. Ná scipeáil béilí.",
+   "Ól uisce nó tae gan siúcra ar fud an lae. Ná cuir srian ar leachtanna.",
+   "Timpeall na hoiliúna: sneaic éadrom saibhir i gcarbaihiodráití (e.g. banana, cácaí rís) thart ar 1–2 uair an chloig roimhe, agus próitéin agus carbaihiodráití ina dhiaidh.",
+   "Ná triail bianna nua i seachtain an chomórtais.",
+   "Is tomhais tí agus treoir garbh iad na méideanna, ní spriocanna aonair."
+  ],
+  "dayPlan": "Plean laethúil – lá samplach",
+  "contains": "Tá ann:",
+  "weekPlan": "Plean seachtainiúil",
+  "pageWord": "Leathanach",
+  "slotsShort": {
+   "breakfast": "Bricfeasta",
+   "snack1": "Sneaic lár maidine",
+   "lunch": "Lón",
+   "snack2": "Sneaic tráthnóna",
+   "training": "Timpeall na hoiliúna",
+   "dinner": "Dinnéar"
+  },
+  "trainingDaysRow": "Laethanta oiliúna sa tseachtain",
+  "weighInRow": "Meáchan a thomhas",
+  "weighIn": {
+   "dayBefore": "an lá roimh an gcomórtas",
+   "sameDay": "ar lá an chomórtais"
+  },
+  "warnTitle": "Nóta",
+  "trainShort": "Oiliúint",
+  "restShort": "Scíth",
+  "restCell": "Lá scíthe – gan sneaic breise",
+  "checkTitle": "Seicphointí seachtainiúla",
+  "checkIntro": "Tomhais do mheáchan uair sa tseachtain ag an am céanna (e.g. ar maidin tar éis duit éirí). Má tá tú faoi bhun na teorann \"ní faoi bhun\", tá tú ag cailleadh meáchain ró-thapa: ith níos mó agus labhair le do chóitseálaí. Ar líne is féidir leat seiceáil dul chun cinn a dhéanamh le do mheáchan tosaigh agus do dháta tosaigh.",
+  "checkCols": [
+   "Dáta",
+   "Meáchan pleanáilte",
+   "Ní faoi bhun"
+  ],
+  "countTitle": "Na laethanta deireanacha roimh an meáchan a thomhas agus an comórtas",
+  "countIntro": "Gan bianna nua, gan troscadh, gan srian ar leachtanna. Ith agus ól mar a bhíonn de nós agat ag an oiliúint.",
+  "countTexts": {
+   "normal": "Ith mar is gnách: 3 bhéile agus sneaiceanna éadroma, uisce nó tae gan siúcra de réir mar a iarrann tart. Bianna eolacha amháin, ná triail aon rud nua.",
+   "dayBefore": "Béilí eolacha ar a n-oireann duit, saibhir i gcarbaihiodráití (e.g. rís, pasta, prátaí, arán), próitéin mheasartha, gan a bheith ró-ramhar. Ól go gnáth. Ná hith ró-dhéanach ná róthrom sa tráthnóna.",
+   "weighInDay": "Roimh an meáchan a thomhas: do ghnáthbhricfeasta, ól go gnáth. Tar éis an meáchan a thomhas: ith agus ól láithreach (carbaihiodráití, roinnt próitéine, uisce) agus lean ar aghaidh go rialta i rith an lae.",
+   "competition": "Do ghnáthbhricfeasta thart ar 3–4 uair an chloig roimh an gcéad troid. Idir troideanna, sneaiceanna beaga carbaihiodráite atá éasca le díleá (e.g. banana, cácaí rís) agus uisce. Ina dhiaidh sin próitéin agus carbaihiodráití.",
+   "weighInAndCompetition": "Do ghnáthbhricfeasta in am maith, ól go gnáth – ní gá duit aon rud a fhágáil ar lár. Tar éis an meáchan a thomhas ith agus ól (banana, cácaí rís, uisce). Idir troideanna sneaiceanna beaga carbaihiodráite agus uisce, ina dhiaidh sin próitéin agus carbaihiodráití."
+  },
+  "countNames": {
+   "normal": "Gnáthlá",
+   "dayBefore": "An lá roimh an meáchan a thomhas",
+   "weighInDay": "Lá an mheáchain a thomhas",
+   "competition": "Lá an chomórtais",
+   "weighInAndCompetition": "Lá an mheáchain a thomhas agus an chomórtais"
+  },
+  "fightWeekTitle": "Seachtain an chomórtais",
+  "trainingRow": "Oiliúint sa tseachtain",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Cardio",
+   "strength": "Neart",
+   "other": "Eile"
+  },
+  "effortShort": "iarracht",
+  "hoursShort": "u",
+  "loadRow": "Ualach oiliúna",
+  "tiers": {
+   "none": "gan oiliúint curtha isteach",
+   "light": "éadrom",
+   "moderate": "measartha",
+   "high": "ard",
+   "veryHigh": "an-ard"
+  },
+  "rateRow": "Uas. caillteanas meáchain sa tseachtain",
+  "trainingTitle": "Oiliúint agus cothú",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tá d'oiliúint measartha éadrom. Fanann an plean ar an teimpléad bunúsach."
+   ],
+   "moderate": [
+    "Sneaic breise ar laethanta oiliúna: éadrom agus saibhir i gcarbaihiodráití, thart ar 1–2 uair an chloig roimh an oiliúint nó ina diaidh. Is féidir leat é a scipeáil ar laethanta scíthe."
+   ],
+   "high": [
+    "Sneaic breise ar laethanta oiliúna: saibhir i gcarbaihiodráití, roimh an oiliúint nó ina diaidh. Is féidir leat é a scipeáil ar laethanta scíthe.",
+    "Úsáideann d'oiliúint a lán fuinnimh. Ar laethanta oiliúna, cuir cuid bhreise carbaihiodráití (e.g. rís, prátaí, arán iomlán) leis an lón agus leis an dinnéar, agus ná scipeáil aon bhéile."
+   ],
+   "veryHigh": [
+    "Sneaic breise ar laethanta oiliúna: saibhir i gcarbaihiodráití, roimh an oiliúint nó ina diaidh. Is féidir leat é a scipeáil ar laethanta scíthe.",
+    "Úsáideann d'oiliúint an-chuid fuinnimh. Ar laethanta oiliúna, cuir cuid bhreise carbaihiodráití leis an lón agus leis an dinnéar, agus ná scipeáil aon bhéile. Ag an méid seo, ní bhíonn ciall le meáchan a chailleadh ach amháin le tacaíocht ó do chóitseálaí agus ó bhiaschiste cláraithe."
+   ]
+  },
+  "trainingPace": "Tagann cuid de do chaillteanas meáchain ón oiliúint, agus is é sin an fáth go bhfuil luas seachtainiúil beagán níos airde indéanta. Ní chiallaíonn sé sin gur cheart duit níos lú a ithe. Ná gearr siar ar bhéilí timpeall na hoiliúna.",
+  "trainingWarn": "Comharthaí rabhaidh go bhfuil róbheag fuinnimh á úsáid agat: tuirse leanúnach, laghdú ar fheidhmíocht, ionfhabhtuithe nó gortuithe go minic, meadhrán, mothú fuar, deacracht díriú, tréimhsí a chailleadh. Má thugann tú faoi deara iad seo, labhair le do chóitseálaí agus le dochtúir agus stop de mheáchan a chailleadh.",
+  "limited": "Le do chuid roghanna tá níos lú leaganacha ar fáil, mar sin athrá sé na béilí.",
+  "notRecommendedTitle": "Ní mholtar",
+  "notRecommended": "Troscadh, srian ar leachtanna, sauna nó éadaí allais, caithimh a scaoileann nó diúiréiseacha, piollairí aiste bia agus aistí bia foircneacha. Tá siad contúirteach agus féadfaidh siad dochar a dhéanamh do d'fheidhmíocht agus do do shláinte.",
+  "teenTitle": "Do dhéagóirí",
+  "teen": "Tá tú ag fás go fóill agus teastaíonn go leor fuinnimh uait. Pléigh an cothú agus an chatagóir mheáchain le do thuismitheoirí nó le do chaomhnóirí agus le do chóitseálaí le do thoil.",
+  "seasonTitle": "Leideanna séasúracha",
+  "season": {
+   "winter": "Sa gheimhreadh bíonn cabáiste, cairéid, biatais, folaireacht, puimcín agus úlla stóráilte ar fáil go minic.",
+   "spring": "San earrach bíonn spionáiste, raidisí agus na chéad sailéid réigiúnacha ar fáil go minic.",
+   "summer": "San samhradh bíonn trátaí, piobair, cúrgéití, cumaisc agus caora ar fáil go minic.",
+   "autumn": "San fhómhar bíonn puimcín, úlla, piorraí, cabáiste, biatais agus muisriúin ar fáil go minic."
+  },
+  "seasonNote": "D'fhéadfadh an méid atá ar fáil a bheith difriúil de réir siopa nó margaidh.",
+  "importantTitle": "Nótaí tábhachtacha",
+  "important": [
+   "Is teimpléad ginearálta é an plean seo agus ní comhairle liachta ná comhairle chothaithe aonair é.",
+   "Má tá riocht leighis ort, imoibrithe ailléirgeacha tromchúiseacha, neamhord itheacháin, má thógann tú cógais, nó má tá ceisteanna agat faoi do mheáchan, fiafraigh de dhochtúir nó de bhiaschiste cláraithe le do thoil.",
+   "Tá an fhaisnéis faoi ailléirginí ginearálta don chomhábhar. Féadfaidh táirgí pacáistithe a bheith difriúil: léigh liosta na gcomhábhar i gcónaí. Ní chuirtear tras-éilliú san áireamh.",
+   "Is grúpaí ailléirginí ar leith iad pischineacha agus cnónna crainn. Ní bhfuil ach na grúpaí a roghnaigh tú eisiata.",
+   "Níor mheaitseáladh ailléirgí agus rudaí nach maith leat a cuireadh isteach mar théacs saor ach le hainmneacha comhábhar.",
+   "Ní stórálann an aip do chuid sonraí."
+  ],
+  "cycleRow": "Timthriall (meastachán)",
+  "cycleTitle": "Timthriall agus meáchan",
+  "cycleGeneral": [
+   "Féadann do mheáchan athrú le linn do thimthrialla, go príomha de bharr uisce a choinneáil sna laethanta roimh do thréimhse agus ag tús na tréimhse. Is gnáth é seo agus níl baint ar bith aige le saill choirp.",
+   "Le haghaidh comparáidí, tomhais do mheáchan i gcéim chomhchosúil den timthriall más féidir leat. Má ardaíonn do mheáchan ar feadh tamaill ghearr, ná hith ná ól níos lú mar gheall air.",
+   "Ní athraíonn do chaillteanas meáchain sábháilte sa tseachtain de bharr do thimthrialla."
+  ],
+  "cycleActive": [
+   "Marcálann an plean seachtainiúil na laethanta tréimhse ionchasacha (\"Tréimhse (meas.)\") agus na laethanta ina bhféadfadh uisce a choinneáil (\"Uisce féid.\"). Is meastacháin iad seo: féadfaidh strus, oiliúint nó tinneas do thimthriall a athrú. Le frithcheilg hormónach nó le timthriall an-neamhrialta is fearr gan an timthriall a chur isteach.",
+   "Ar laethanta tréimhse ionchasacha, tá béilí saibhir in iarann sa lón agus sa dinnéar nuair a cheadaíonn do chuid roghanna é (marcáilte \"(Fe)\" sa phlean seachtainiúil), e.g. le lintilí, cainí, pónairí, tofu, spionáiste nó mairteoil chaol. Cuir le foinse vitimín C iad mar phiobar, trátaí nó oráistí: cuidíonn sé seo le do chorp an t-iarann ó bhianna plandaí a ionsú.",
+   "Má tá do thréimhse trom nó an-neamhrialta, nó má tá tuirse leanúnach ort nó má tá amhras ort go bhfuil iarann íseal, fiafraigh de dhochtúir le do thoil. Ná tosaigh ar fhorlíonta iarainn leat féin."
+  ],
+  "cyclePeriodShort": "Tréimhse (meas.)",
+  "cycleWaterShort": "Uisce féid.",
+  "missing": "Níl aon teimpléad oiriúnach don bhéile seo leis na roghanna atá déanta agat. Faigh comhairle aonair le do thoil.",
+  "adult": "Duine fásta",
+  "teenLabel": "Déagóir",
+  "inDays0": "inniu",
+  "inDays": {
+   "one": "i gceann {n} lá",
+   "two": "i gceann {n} lá",
+   "few": "i gceann {n} lá",
+   "many": "i gceann {n} lá",
+   "other": "i gceann {n} lá"
+  },
+  "day": "Lá {n}",
+  "weekTitle": "Plean seachtainiúil – seachtain {k} de {n} ({from} – {to})",
+  "rate": "suas le thart ar {max} kg",
+  "rateExtra": "suas le thart ar {max} kg (gan oiliúint: {base} kg)",
+  "cycleRowText": {
+   "one": "An tréimhse dheireanach ó {date}, fad an timthrialla {len} lá",
+   "two": "An tréimhse dheireanach ó {date}, fad an timthrialla {len} lá",
+   "few": "An tréimhse dheireanach ó {date}, fad an timthrialla {len} lá",
+   "many": "An tréimhse dheireanach ó {date}, fad an timthrialla {len} lá",
+   "other": "An tréimhse dheireanach ó {date}, fad an timthrialla {len} lá"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Min choirce rollta",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Arán gráin iomláin",
+    "amt": "2 slisne"
+   },
+   "noodles": {
+    "name": "Pasta gráin iomláin",
+    "amt": "80 g (meáchan tirim)"
+   },
+   "rice": {
+    "name": "Rís",
+    "amt": "70 g (meáchan tirim)"
+   },
+   "millet": {
+    "name": "Mílís",
+    "amt": "60 g (meáchan tirim)"
+   },
+   "buckwheat": {
+    "name": "Cruithneacht dhubh",
+    "amt": "60 g (meáchan tirim)"
+   },
+   "potato": {
+    "name": "Prátaí",
+    "amt": "3 mheánmhéide"
+   },
+   "polenta": {
+    "name": "Polenta (min arbhair)",
+    "amt": "60 g (meáchan tirim)"
+   },
+   "riceCakes": {
+    "name": "Cácaí rís",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Cuineo",
+    "amt": "60 g (meáchan tirim)"
+   },
+   "couscous": {
+    "name": "Cúscús gráin iomláin",
+    "amt": "70 g (meáchan tirim)"
+   },
+   "bulgur": {
+    "name": "Bulgar",
+    "amt": "70 g (meáchan tirim)"
+   },
+   "sweetPotato": {
+    "name": "Práta milis",
+    "amt": "1 mheánmhéide"
+   },
+   "wrap": {
+    "name": "Tortilla gráin iomláin (wrap)",
+    "amt": "1 mhór"
+   },
+   "milk": {
+    "name": "Bainne",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Iógart simplí",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Cuaichín lán-íseal saille (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Cáis chrua (e.g. Bergkäse)",
+    "amt": "2 slisne (thart ar 30 g)"
+   },
+   "oatMilk": {
+    "name": "Deoch choirce",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Iógart soighe (gan siúcra)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ liathróid (thart ar 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Uibheacha",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Brollach sicín",
+    "amt": "1 chuid (méid dhroim na láimhe, thart ar 120 g)"
+   },
+   "turkey": {
+    "name": "Brollach turcaí",
+    "amt": "1 chuid (méid dhroim na láimhe, thart ar 120 g)"
+   },
+   "beef": {
+    "name": "Mairteoil chaol",
+    "amt": "1 chuid (méid dhroim na láimhe, thart ar 120 g)"
+   },
+   "ham": {
+    "name": "Liamhás",
+    "amt": "3 slisne"
+   },
+   "salmon": {
+    "name": "Bradán",
+    "amt": "1 filléad (thart ar 120 g)"
+   },
+   "trout": {
+    "name": "Breac",
+    "amt": "1 filléad (thart ar 120 g)"
+   },
+   "cod": {
+    "name": "Trosc",
+    "amt": "1 filléad (thart ar 120 g)"
+   },
+   "tuna": {
+    "name": "Tuinnín (stánaithe, in uisce)",
+    "amt": "1 channa beag (thart ar 80 g)"
+   },
+   "lentils": {
+    "name": "Lintilí",
+    "amt": "70 g (meáchan tirim)"
+   },
+   "chickpeas": {
+    "name": "Cainí",
+    "amt": "100 g (bruite)"
+   },
+   "kidney": {
+    "name": "Pónairí duánacha",
+    "amt": "80 g (bruite)"
+   },
+   "blackBeans": {
+    "name": "Pónairí dubha",
+    "amt": "80 g (bruite)"
+   },
+   "peas": {
+    "name": "Piseanna glasa",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Húmas",
+    "amt": "3 spúnóg bhoird"
+   },
+   "peanutButter": {
+    "name": "Im pischineach",
+    "amt": "1 spúnóg bhoird"
+   },
+   "walnuts": {
+    "name": "Gallchnónna",
+    "amt": "1 bhosáil bheag"
+   },
+   "almonds": {
+    "name": "Almóinní",
+    "amt": "1 bhosáil bheag"
+   },
+   "cashews": {
+    "name": "Cnónna caisiú",
+    "amt": "1 bhosáil bheag"
+   },
+   "pumpkinSeeds": {
+    "name": "Síolta puimcín",
+    "amt": "1 spúnóg bhoird"
+   },
+   "apple": {
+    "name": "Úll",
+    "amt": "1 iomlán"
+   },
+   "pear": {
+    "name": "Piorra",
+    "amt": "1 iomlán"
+   },
+   "banana": {
+    "name": "Banana",
+    "amt": "1 iomlán"
+   },
+   "orange": {
+    "name": "Oráiste",
+    "amt": "1 iomlán"
+   },
+   "kiwi": {
+    "name": "Cíobhaí",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mangó",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dáta",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Caora (úr nó reoite)",
+    "amt": "1 bhosáil mhór"
+   },
+   "carrot": {
+    "name": "Cairéid",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Puimcín Hokkaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Cabáiste",
+    "amt": "2 dhorn"
+   },
+   "spinach": {
+    "name": "Spionáiste",
+    "amt": "1 bhosáil mhór"
+   },
+   "broccoli": {
+    "name": "Bróicil",
+    "amt": "2 dhorn"
+   },
+   "tomato": {
+    "name": "Trátaí",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Abhacád",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Ubhphlanda",
+    "amt": "1 bheag"
+   },
+   "olives": {
+    "name": "Ológa",
+    "amt": "1 bhosáil bheag"
+   },
+   "cucumber": {
+    "name": "Cumar",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Piobar cloigín",
+    "amt": "1 iomlán"
+   },
+   "zucchini": {
+    "name": "Cúrgéit",
+    "amt": "1 bheag"
+   },
+   "mushrooms": {
+    "name": "Muisiriúin",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Biatas",
+    "amt": "2 bheag"
+   },
+   "salad": {
+    "name": "Sailéad duilleog",
+    "amt": "1 chuid mhór"
+   },
+   "celeriac": {
+    "name": "Folaireacht",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Ola ráib",
+    "amt": "1 spúnóg bhoird"
+   },
+   "oliveOil": {
+    "name": "Ola olóige",
+    "amt": "1 spúnóg bhoird"
+   },
+   "pumpkinOil": {
+    "name": "Ola shíolta puimcín na Stíre",
+    "amt": "1 tsp"
+   },
+   "honey": {
+    "name": "Mil",
+    "amt": "1 tsp"
+   }
+  },
+  "dishes": {
+   "b1": "Leite le bainne, úll agus gallchnónna",
+   "b2": "Leite choirce le deoch choirce, banana agus síolta puimcín",
+   "b3": "Babhla skyr le caora, síolta puimcín agus mil",
+   "b4": "Arán gráin iomláin le huibheacha, tráta agus cumar",
+   "b5": "Arán gráin iomláin le cuaichín, piobar agus cumar",
+   "b6": "Leite mílís le piorra agus síolta puimcín",
+   "b7": "Iógart soighe le banana, caora agus síolta puimcín",
+   "b8": "Uibheacha scrofa le piobar agus prátaí friochta",
+   "b9": "Leite mílís le almóinní agus úll",
+   "b10": "Skyr le mangó, cíobhaí agus min choirce rollta",
+   "b11": "Arán gráin iomláin le habhacád agus uibheacha",
+   "b12": "Leite choirce le mangó agus cnónna caisiú",
+   "b13": "Leite cuineo le deoch choirce, cíobhaí agus almóinní",
+   "s1": "Úll le gallchnónna",
+   "s2": "Arán gráin iomláin le him pischineach agus banana",
+   "s3": "Iógart simplí le caora",
+   "s4": "Bataí cairéad agus cumair le húmas",
+   "s5": "Piorra le síolta puimcín",
+   "s6": "Cuaichín lán-íseal saille le caora agus mil",
+   "s7": "Cácaí rís le banana",
+   "s8": "Uibheacha cruabhruite le trátaí",
+   "s9": "Oráiste le almóinní",
+   "s10": "Iógart soighe le banana",
+   "s11": "Úll le síolta puimcín",
+   "s12": "Skyr le mangó",
+   "s13": "Dátaí le almóinní",
+   "s14": "Mozzarella le trátaí",
+   "s15": "Arán gráin iomláin le habhacád",
+   "s16": "Mangó le cnónna caisiú",
+   "s17": "Cíobhaí le iógart simplí",
+   "t1": "Cácaí rís le mil agus banana",
+   "t2": "Skyr le min choirce rollta agus caora",
+   "t3": "Arán gráin iomláin le cuaichín agus banana",
+   "t4": "Cácaí rís le him pischineach agus banana",
+   "t5": "Iógart soighe le min choirce rollta agus banana",
+   "t6": "Leite mílís le banana",
+   "t7": "Babhla ríse agus torthaí le caora agus banana",
+   "t8": "Iógart simplí le min choirce rollta agus úll",
+   "t9": "Dátaí le banana agus almóinní",
+   "t10": "Tortilla gráin iomláin le him pischineach agus banana",
+   "l1": "Brollach sicín le rís agus bróicil",
+   "l2": "Stobhach lintilí le cairéid, prátaí agus folaireacht",
+   "l3": "Bradán le prátaí peirsile agus spionáiste",
+   "l4": "Pasta gráin iomláin le anlann trátaí agus stiallacha turcaí",
+   "l5": "Pan caineanna agus glasraí le mílís",
+   "l6": "Tofu agus glasraí stir-fry le rís",
+   "l7": "Breac le prátaí agus sailéad cabáiste",
+   "l8": "Mairteoil chaol le cruithneacht dhubh agus glasraí",
+   "l9": "Ommleád glasraí le sailéad agus arán gráin iomláin",
+   "l10": "Sailéad tuinnín agus pónairí le arán gráin iomláin",
+   "l11": "Babhla cuineo le habhacád, cainí agus trátaí",
+   "l12": "Brollach sicín le cúscús gráin iomláin agus glasraí ubhphlanda agus piobair",
+   "l13": "Trosc le práta milis agus bróicil",
+   "l14": "Tortilla gráin iomláin le brollach turcaí, sailéad agus abhacád",
+   "l15": "Sailéad Gréagach le feta, ológa agus arán gráin iomláin",
+   "l16": "Rís le pónairí dubha, piobar cloigín agus abhacád",
+   "d1": "Anraith puimcín Hokkaido le hola shíolta puimcín agus arán gráin iomláin",
+   "d2": "Pan glasraí le huibheacha agus prátaí",
+   "d3": "Brollach sicín le glasraí oighinn agus prátaí",
+   "d4": "Pasta gráin iomláin le spionáiste agus cuaichín",
+   "d5": "Pan bradáin, glasraí agus ríse",
+   "d6": "Curaí tofu agus puimcín le rís",
+   "d7": "Sailéad prátaí le huibheacha, cumar agus sailéad duilleog",
+   "d8": "Arán gráin iomláin le liamhás, cáis agus sailéad",
+   "d9": "Stobhach cainí agus spionáiste le rís",
+   "d10": "Brollach turcaí le polenta agus glasraí",
+   "d11": "Curaí práta milis agus lintilí le spionáiste",
+   "d12": "Pasta gráin iomláin le ubhphlanda, trátaí agus mozzarella",
+   "d13": "Bradán le cuineo agus piseanna glasa",
+   "d14": "Pan bulgair agus glasraí le huibheacha",
+   "d15": "Babhla tofu agus ríse le habhacád agus cairéid"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 slisne",
+   "o3": "½",
+   "o4": "50 g (meáchan tirim)",
+   "o5": "1 bheag",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Glútan (gránaigh)",
+   "crustaceans": "Crústaigh",
+   "eggs": "Uibheacha",
+   "fish": "Iasc",
+   "peanuts": "Pischineacha",
+   "soy": "Soighe",
+   "milk": "Bainne",
+   "nuts": "Cnónna crainn",
+   "celery": "Soilire",
+   "mustard": "Mustard",
+   "sesame": "Sesame",
+   "sulphites": "Sulfaití",
+   "lupin": "Lúpain",
+   "molluscs": "Moileasca"
+  },
+  "slots": {
+   "breakfast": "Bricfeasta",
+   "snack1": "Sneaic lár maidine",
+   "lunch": "Lón",
+   "snack2": "Sneaic tráthnóna (timpeall na hoiliúna)",
+   "dinner": "Dinnéar",
+   "training": "Timpeall na hoiliúna (ar laethanta oiliúna)"
+  }
+ }
+}

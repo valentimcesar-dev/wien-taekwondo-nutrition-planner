@@ -1,0 +1,748 @@
+{
+ "meta": {
+  "code": "mt",
+  "name": "Malti",
+  "flag": "mt",
+  "decimal": ".",
+  "date": "DD/MM/YYYY",
+  "short": "DD/MM"
+ },
+ "weekdays": [
+  "Ħad",
+  "Tni",
+  "Tli",
+  "Erb",
+  "Ħam",
+  "Ġim",
+  "Sib"
+ ],
+ "ui": {
+  "title": "Ippjanar tan-Nutrizzjoni għall-Kompetizzjoni",
+  "intro": "Daħħal il-piż tiegħek, id-data tal-kompetizzjoni u l-piż fil-mira. Tirċievi mudell ġenerali u bilanċjat ta' nutrizzjoni bħala PDF – mingħajr sawm, mingħajr restrizzjoni tal-fluwidi u mingħajr dieti estremi.",
+  "privacy": "Id-data li tiddaħħal ma tinħażenx.",
+  "hBasics": "Id-dettalji tiegħek",
+  "age": "Grupp tal-età",
+  "ageEmpty": "Jekk jogħġbok agħżel",
+  "teen": "Adolexxenti (taħt it-18)",
+  "adult": "Adult (18 jew aktar)",
+  "sex": "Sess",
+  "sexNone": "Nippreferi ma ngħidx",
+  "male": "Raġel",
+  "female": "Mara",
+  "hCycle": "Ċiklu (mhux obbligatorju)",
+  "hintCycle": "Mhux obbligatorju. Daħħal l-ewwel jum tal-aħħar mestrwazzjoni u t-tul taċ-ċiklu tiegħek. Il-pjan imbagħad jimmarka l-jiem mistennija tal-mestrwazzjoni u l-jiem b'żamma possibbli tal-ilma, u juża platti għani fil-ħadid fil-jiem tal-mestrwazzjoni. It-telf sigur tiegħek fil-piż ma jinbidilx minħabba dan. Jekk tuża kontraċettivi ormonali jew għandek ċiklu irregolari ħafna, ħalli l-għelieqi vojta. Xejn ma jinħażen.",
+  "lastPeriod": "L-ewwel jum tal-aħħar mestrwazzjoni",
+  "cycleLen": "Tul taċ-ċiklu (ġranet)",
+  "tagPeriod": "Mestr. mist.",
+  "tagWater": "Ilma possibbli",
+  "ironTag": "għani fil-ħadid",
+  "errCycle": "Jekk jogħġbok iċċekkja ċ-ċiklu: il-bidu tal-mestrwazzjoni illum jew sa 120 jum ilu, tul taċ-ċiklu 21–40 jum.",
+  "date": "Data tal-kompetizzjoni",
+  "current": "Il-piż illum (kg)",
+  "target": "Piż fil-mira / kategorija tal-piż (kg)",
+  "hTraining": "It-taħriġ tiegħek",
+  "hintTraining": "Kemm-il siegħa fil-ġimgħa tittrenja, u kemm hu iebes bħala medja? Aktar taħriġ juża aktar enerġija – il-pjan tiegħek jiġi adattat għal dan.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Reżistenza / kardjo",
+   "strength": "Taħriġ tal-qawwa",
+   "other": "Oħrajn (eż. rikba tar-roti, stretching)"
+  },
+  "classes": {
+   "high": "Intensità għolja",
+   "mid": "Intensità medja",
+   "low": "Intensità baxxa"
+  },
+  "hours": "Sigħat / ġimgħa",
+  "effort": "Sforz",
+  "hUnit": " h",
+  "efforts": [
+   "–",
+   "ħafif ħafna",
+   "ħafif ħafna",
+   "ħafif",
+   "ħafif",
+   "moderat",
+   "moderat",
+   "iebes",
+   "iebes",
+   "iebes ħafna",
+   "massimu"
+  ],
+  "tiers": {
+   "none": "ebda taħriġ imdaħħal",
+   "light": "ħafif",
+   "moderate": "moderat",
+   "high": "għoli",
+   "veryHigh": "għoli ħafna"
+  },
+  "tierLabel": "Tagħbija tat-taħriġ",
+  "rateLabel": "Telf massimu fil-piż fil-ġimgħa",
+  "errTraining": "Jekk jogħġbok iċċekkja s-sigħat tat-taħriġ (massimu ta' 40 siegħa fil-ġimgħa b'kollox).",
+  "weighIn": "It-tiżjin",
+  "wiBefore": "Il-jum ta' qabel il-kompetizzjoni",
+  "wiSame": "Fil-jum tal-kompetizzjoni",
+  "trainingDays": "Jiem ta' taħriġ / ġimgħa",
+  "hProgress": "Kontroll tal-progress",
+  "hintProgress": "Wara madwar ġimgħa: daħħal il-piż tal-bidu u d-data tal-bidu, u imla hawn fuq il-piż ta' illum, il-piż fil-mira, id-data tal-kompetizzjoni u t-taħriġ. Xejn ma jinħażen.",
+  "startKg": "Piż tal-bidu (kg)",
+  "startDate": "Data tal-bidu tal-pjan",
+  "progressBtn": "Iċċekkja l-progress",
+  "progLost": "Mitluf s'issa",
+  "progRate": "Ritmu fil-ġimgħa",
+  "progMax": "Massimu sigur fil-ġimgħa",
+  "progPlanned": "Ippjanat s'issa",
+  "errProgress": "Jekk jogħġbok daħħal piż tal-bidu u data tal-bidu (illum jew qabel).",
+  "hFood": "Nutrizzjoni",
+  "diet": "Dieta",
+  "diets": {
+   "omnivore": "Kollox",
+   "pescatarian": "Peskatarjan (ħut, mingħajr laħam)",
+   "vegetarian": "Veġetarjan",
+   "vegan": "Vegan",
+   "halal": "Mingħajr ħanzir (orjentat lejn il-halal)"
+  },
+  "allergens": "Allerġiji (allerġeni tal-UE)",
+  "hintAllergens": "Il-karawett u l-frott tal-qoxra huma gruppi separati. Immarka t-tnejn jekk għandek tevita t-tnejn.",
+  "lactose": "Intolleranza għal-lattosju",
+  "other": "Allerġiji / intolleranzi oħra (separa bil-virgola)",
+  "dislikes": "Ikel li ma nħobbx (separa bil-virgola)",
+  "submit": "Oħloq il-pjan",
+  "working": "Jekk jogħġbok stenna …",
+  "daysLeft": "Jiem sal-kompetizzjoni",
+  "toGo": "Differenza mill-mira",
+  "kgUnit": "kg",
+  "previewTitle": "Dehra minn qabel: jum ta' eżempju",
+  "weekMenuTitle": "Menus ta' kull ġimgħa sal-kompetizzjoni",
+  "weekMenuHint": "Hemm menu separat għal kull ġimgħa sal-kompetizzjoni. Agħżel il-ġimgħa. Il-menu sħiħ għal kull ġimgħa jinsab fil-PDF.",
+  "restSnack": "Jum ta' mistrieħ – ebda snack żejjed",
+  "trainDay": "Taħriġ",
+  "restDay": "Jum ta' mistrieħ",
+  "pdf": "Niżżel il-PDF",
+  "contains": "Fih:",
+  "noOption": "M'hemm l-ebda mudell adattat għal dan l-ikla bl-għażliet tiegħek. Jekk jogħġbok fittex parir individwali.",
+  "errAge": "Jekk jogħġbok agħżel grupp tal-età.",
+  "errNum": "Jekk jogħġbok daħħal piżijiet validi (30–200 kg).",
+  "errDate": "Jekk jogħġbok agħżel data valida.",
+  "errNet": "Il-konnessjoni falliet. Jekk jogħġbok erġa' pprova.",
+  "privacyApp": "Id-data li tiddaħħal ma tinħażenx fuq is-server tagħna. Il-pjanijiet salvati jinżammu fuq l-apparat tiegħek, mhux magħna.",
+  "save": "Salva l-pjan fuq dan l-apparat",
+  "saved": "Salvat fuq dan l-apparat.",
+  "hHistory": "Pjanijiet salvati",
+  "hintHistory": "Maħżuna fuq l-apparat tiegħek, mhux fuq is-server tagħna. Skont is-settings tal-apparat tiegħek, il-backups tal-apparat (eż. iCloud) jistgħu jinkludu din id-data. Pjan salvat fih dak li daħħalt (eż. piż, allerġiji, ċiklu jekk imdaħħal). Meta tiftaħ pjan, jerġa' jiġi kkalkulat (jeħtieġ l-internet). Jekk ma tissejvjax, xejn ma jibqa' fuq l-apparat.",
+  "noPlans": "Għad m'hemm l-ebda pjan salvat.",
+  "open": "Iftaħ",
+  "del": "Ħassar",
+  "clearAll": "Ħassar il-pjanijiet salvati kollha",
+  "confirmDel": "Tħassar dan il-pjan salvat?",
+  "confirmClear": "Tħassar il-pjanijiet salvati kollha fuq dan l-apparat?",
+  "savedOn": "Salvat fi",
+  "toTarget": "Mira",
+  "foot": "Mudell ġenerali, mhux parir mediku jew nutrizzjonali individwali. Jekk għandek kundizzjoni medika, allerġiji severi jew mistoqsijiet dwar il-piż tiegħek, jekk jogħġbok staqsi lil tabib jew lil dijetista reġistrat. L-informazzjoni dwar l-allerġeni hija ġenerika għall-ingredjent; dejjem aqra l-lista tal-ingredjenti fuq prodotti ppakkjati.",
+  "trainingTotal": "Taħriġ totali: {h} siegħa fil-ġimgħa",
+  "rate": "sa madwar {max} kg",
+  "rateExtra": "sa madwar {max} kg (mingħajr it-taħriġ tiegħek: {base} kg)",
+  "weekLabel": "Ġimgħa {k} minn {n} ({from} – {to})",
+  "dUnit": {
+   "one": " jum",
+   "two": " jumejn",
+   "few": " ijiem",
+   "many": " jum",
+   "other": " jum"
+  }
+ },
+ "msg": {
+  "invalid": "Jekk jogħġbok iċċekkja dak li daħħalt.",
+  "pastDate": "Id-data tal-kompetizzjoni hija fil-passat.",
+  "tooFar": "Id-data tal-kompetizzjoni hija mbogħda wisq (massimu ta' 400 jum).",
+  "blockedTotal": "Ma jinħoloq l-ebda pjan għal dan il-piż fil-mira: it-telf fil-piż meħtieġ huwa kbir wisq biex jintlaħaq b'mod sigur. Jekk jogħġbok kellem lill-kowċ tiegħek dwar jekk kategorija oħra tal-piż tkunx aħjar għalik.",
+  "blockedTime": "Ma jinħoloq l-ebda pjan għal dan il-piż fil-mira: it-telf fil-piż meħtieġ ma jistax jintlaħaq b'mod sigur fiż-żmien li fadal. Jekk jogħġbok kellem lill-kowċ tiegħek dwar kategorija oħra tal-piż jew kompetizzjoni aktar tard.",
+  "maintain": "Il-piż fil-mira tiegħek huwa daqs il-piż attwali tiegħek jew ogħla. M'għandekx bżonn titlef il-piż – il-pjan jappoġġak b'nutrizzjoni sportiva bilanċjata.",
+  "ok": "L-għan tiegħek huwa fi ħdan firxa prudenti. Il-pjan huwa mudell ġenerali mingħajr sawm jew restrizzjoni tal-fluwidi.",
+  "warn": {
+   "highLossHighLoad": "Attenzjoni: ħafna taħriġ flimkien ma' telf fil-piż qrib il-limitu jżid ir-riskju li tiekol inqas milli teħtieġ l-enerġija tiegħek. Kul biżżejjed madwar it-taħriġ u kellem lill-kowċ tiegħek dwar jekk l-għan huwiex realistiku.",
+   "cycleWeighIn": "Ċiklu: it-tiżjin jew il-kompetizzjoni tiegħek x'aktarx jaqgħu f'fażi meta l-piż tiegħek jista' jkun ftit ogħla minħabba ż-żamma tal-ilma. Dan huwa normali u mhux raġuni biex tiekol jew tixrob inqas. Kellem lill-kowċ tiegħek kmieni (eż. dwar il-kategorija tal-piż u ż-żmien). It-tbassir huwa biss stima.",
+   "cycleFar": "Ċiklu: it-tiżjin u l-kompetizzjoni huma mbogħdin wisq biex iċ-ċiklu tiegħek jiġi mbassar b'mod sensibbli. Oħloq il-pjan mill-ġdid meta d-data tkun eqreb u tkun daħħalt mestrwazzjoni aktar riċenti.",
+   "taper": "Ġimgħa tal-kompetizzjoni: nassumu li inti tnaqqas it-taħriġ, għalhekk is-sigħat ta' taħriġ li ddikjarajt jingħaddu biss parzjalment."
+  },
+  "progress": {
+   "tooEarly": "Bikri wisq għal kontroll tal-progress. Erġa' żen lilek innifsek mill-inqas ftit jiem wara d-data tal-bidu.",
+   "reached": "Laħaqt il-piż fil-mira tiegħek. Żommu b'ikel bilanċjat – tbaxxix aktar.",
+   "tooFast": "Qed titlef il-piż aktar malajr milli hu sigur. Kul aktar, speċjalment madwar it-taħriġ, u tbaxxix aktar sakemm ma tkellimx lill-kowċ tiegħek.",
+   "notReachable": "Il-piż fil-mira ma jistax jintlaħaq b'mod sigur fiż-żmien li fadal. Jekk jogħġbok kellem lill-kowċ tiegħek dwar kategorija oħra tal-piż jew kompetizzjoni aktar tard.",
+   "cycleHigh": "Ċiklu: il-piż ta' illum x'aktarx huwa ftit ogħla minħabba ż-żamma tal-ilma. Qabbel ma' valur minn fażi simili taċ-ċiklu qabel ma tibdel xejn – u tiekolx inqas minħabba f'hekk.",
+   "cycleLow": "Ċiklu: il-piż tal-bidu tiegħek x'aktarx ittieħed f'fażi b'aktar ilma fil-ġisem. Parti mit-telf tista' tkun ilma, għalhekk il-progress reali x'aktarx huwa iżgħar.",
+   "behind": "Int ftit lura mill-pjan. Dan m'huwiex problema: tnaqqasx l-ikel tiegħek, żomm mal-ikliet u erġa' iċċekkja l-ġimgħa d-dieħla.",
+   "onTrack": "Int fuq it-triq it-tajba u fi ħdan il-firxa sigura. Kompli hekk."
+  },
+  "noOption": "M'hemm l-ebda mudell adattat għal dan l-ikla bl-għażliet tiegħek. Jekk jogħġbok fittex parir individwali minn professjonist tan-nutrizzjoni."
+ },
+ "pdf": {
+  "title": "Pjan ta' Nutrizzjoni għall-Kompetizzjoni",
+  "subtitle": "Mudell ġenerali għan-nutrizzjoni sportiva",
+  "summary": "Id-dettalji tiegħek",
+  "competition": "Kompetizzjoni",
+  "weightToday": "Piż illum",
+  "targetWeight": "Piż fil-mira",
+  "diet": "Dieta",
+  "dietNames": {
+   "omnivore": "Kollox",
+   "pescatarian": "Peskatarjan",
+   "vegetarian": "Veġetarjan",
+   "vegan": "Vegan",
+   "halal": "Mingħajr ħanzir (orjentat lejn il-halal)"
+  },
+  "allergies": "Allerġiji / intolleranzi",
+  "lactose": "Intolleranza għal-lattosju",
+  "dislikes": "Ikel li ma jogħġobx",
+  "none": "ma ngħatat l-ebda waħda",
+  "howTitle": "Kif jaħdem il-pjan",
+  "how": [
+   "Metodu tal-platt: madwar nofs ħxejjex jew frott, kwart karboidrati (eż. ċereali sħaħ, patata, ross, millieġ), kwart proteina.",
+   "3 ikliet ewlenin u 2 snacks. Taqbiżx l-ikliet.",
+   "Ixrob ilma jew te bla zokkor matul il-jum. Tirrestrinġix il-fluwidi.",
+   "Madwar it-taħriġ: snack ħafif, għani fil-karboidrati (eż. banana, kejkijiet tar-ross) madwar siegħa sa sagħtejn qabel, imbagħad proteina u karboidrati wara.",
+   "Tipprovax ikel ġdid fil-ġimgħa tal-kompetizzjoni.",
+   "Il-kwantitajiet huma miżuri tad-dar u linji gwida approssimati, mhux miri individwali."
+  ],
+  "dayPlan": "Pjan ta' kuljum – jum ta' eżempju",
+  "contains": "Fih:",
+  "weekPlan": "Pjan ta' kull ġimgħa",
+  "pageWord": "Paġna",
+  "slotsShort": {
+   "breakfast": "Kolazzjon",
+   "snack1": "Snack tal-għodu",
+   "lunch": "Ikla ta' nofsinhar",
+   "snack2": "Snack tal-wara nofsinhar",
+   "training": "Madwar it-taħriġ",
+   "dinner": "Ikla ta' filgħaxija"
+  },
+  "trainingDaysRow": "Jiem ta' taħriġ fil-ġimgħa",
+  "weighInRow": "Tiżjin",
+  "weighIn": {
+   "dayBefore": "il-jum ta' qabel il-kompetizzjoni",
+   "sameDay": "fil-jum tal-kompetizzjoni"
+  },
+  "warnTitle": "Nota",
+  "trainShort": "Taħriġ",
+  "restShort": "Mistrieħ",
+  "restCell": "Mistrieħ – ebda snack żejjed",
+  "checkTitle": "Punti ta' kontroll ta' kull ġimgħa",
+  "checkIntro": "Żen lilek innifsek darba fil-ġimgħa fl-istess ħin (eż. filgħodu wara li tqum). Jekk int taħt il-limitu \"mhux taħt\" qed titlef il-piż malajr wisq: kul aktar u kellem lill-kowċ tiegħek. Online tista' tagħmel kontroll tal-progress bil-piż tal-bidu u d-data tal-bidu.",
+  "checkCols": [
+   "Data",
+   "Piż tal-pjan",
+   "Mhux taħt"
+  ],
+  "countTitle": "L-aħħar jiem qabel it-tiżjin u l-kompetizzjoni",
+  "countIntro": "L-ebda ikel ġdid, l-ebda sawm, l-ebda restrizzjoni tal-fluwidi. Kul u ixrob kif int imdorri fit-taħriġ.",
+  "countTexts": {
+   "normal": "Kul kif suppost: 3 ikliet u snacks, ilma jew te bla zokkor skont l-għatx. Ikel familjari biss, tipprovax xejn ġdid.",
+   "dayBefore": "Ikliet familjari u li tittollera tajjeb, għonja fil-karboidrati (eż. ross, għaġin, patata, ħobż), proteina moderata, mhux xaħmin wisq. Ixrob normalment. Tiekolx tard wisq jew tqil wisq filgħaxija.",
+   "weighInDay": "Qabel it-tiżjin: il-kolazzjon tas-soltu tiegħek, ixrob normalment. Wara t-tiżjin: kul u ixrob minnufih (karboidrati, ftit proteina, ilma) u kompli kul regolarment matul il-jum.",
+   "competition": "Il-kolazzjon tas-soltu tiegħek madwar 3–4 sigħat qabel l-ewwel ġlieda. Bejn il-ġlidiet snacks żgħar ta' karboidrati faċli biex jiġu diġeriti (eż. banana, kejkijiet tar-ross) u ilma. Wara, proteina u karboidrati.",
+   "weighInAndCompetition": "Il-kolazzjon tas-soltu tiegħek fi żmien tajjeb, ixrob normalment – m'għandekx bżonn tħalli xejn barra. Wara t-tiżjin kul u ixrob (banana, kejkijiet tar-ross, ilma). Bejn il-ġlidiet snacks żgħar ta' karboidrati u ilma, wara proteina u karboidrati."
+  },
+  "countNames": {
+   "normal": "Jum normali",
+   "dayBefore": "Il-jum qabel it-tiżjin",
+   "weighInDay": "Jum it-tiżjin",
+   "competition": "Jum il-kompetizzjoni",
+   "weighInAndCompetition": "Jum it-tiżjin u l-kompetizzjoni"
+  },
+  "fightWeekTitle": "Ġimgħa tal-kompetizzjoni",
+  "trainingRow": "Taħriġ fil-ġimgħa",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardjo",
+   "strength": "Qawwa",
+   "other": "Oħrajn"
+  },
+  "effortShort": "sforz",
+  "hoursShort": "h",
+  "loadRow": "Tagħbija tat-taħriġ",
+  "tiers": {
+   "none": "ebda taħriġ imdaħħal",
+   "light": "ħafif",
+   "moderate": "moderat",
+   "high": "għoli",
+   "veryHigh": "għoli ħafna"
+  },
+  "rateRow": "Telf massimu fil-piż fil-ġimgħa",
+  "trainingTitle": "Taħriġ u nutrizzjoni",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "It-taħriġ tiegħek huwa pjuttost ħafif. Il-pjan jibqa' mal-mudell bażiku."
+   ],
+   "moderate": [
+    "Snack żejjed fil-jiem ta' taħriġ: ħafif u għani fil-karboidrati, madwar siegħa sa sagħtejn qabel it-taħriġ jew wara. Tista' taqbeż dan fil-jiem ta' mistrieħ."
+   ],
+   "high": [
+    "Snack żejjed fil-jiem ta' taħriġ: għani fil-karboidrati, qabel jew wara t-taħriġ. Tista' taqbeż dan fil-jiem ta' mistrieħ.",
+    "It-taħriġ tiegħek juża ħafna enerġija. Fil-jiem ta' taħriġ, żid porzjon żejjed ta' karboidrati (eż. ross, patata, ħobż tal-qamħ sħiħ) fl-ikla ta' nofsinhar u f'dik ta' filgħaxija, u taqbiżx l-ebda ikla."
+   ],
+   "veryHigh": [
+    "Snack żejjed fil-jiem ta' taħriġ: għani fil-karboidrati, qabel jew wara t-taħriġ. Tista' taqbeż dan fil-jiem ta' mistrieħ.",
+    "It-taħriġ tiegħek juża ammont kbir ħafna ta' enerġija. Fil-jiem ta' taħriġ, żid porzjon żejjed ta' karboidrati fl-ikla ta' nofsinhar u f'dik ta' filgħaxija, u taqbiżx l-ebda ikla. B'dan il-volum, it-telf tal-piż għandu sens biss bl-appoġġ tal-kowċ tiegħek u ta' dijetista reġistrat."
+   ]
+  },
+  "trainingPace": "Parti mit-telf tal-piż tiegħek tiġi mit-taħriġ, u għalhekk ritmu ftit ogħla fil-ġimgħa huwa possibbli. Ma jfissirx li għandek tiekol inqas. Tnaqqasx l-ikliet madwar it-taħriġ.",
+  "trainingWarn": "Sinjali ta' twissija ta' ftit wisq enerġija: għeja kostanti, tnaqqis fil-prestazzjoni, infezzjonijiet jew korrimenti frekwenti, sturdament, tħossok kiesaħ, diffikultà biex tikkonċentra, mestrwazzjoni li ma tiġix. Jekk tinnota dawn, kellem lill-kowċ tiegħek u lil tabib u waqqaf it-telf tal-piż.",
+  "limited": "Bl-għażliet tiegħek hemm inqas varjanti disponibbli, għalhekk il-platti jirrepetu.",
+  "notRecommendedTitle": "Mhux rakkomandat",
+  "notRecommended": "Sawm, restrizzjoni tal-fluwidi, sawna jew ilbies tal-għaraq, lassattivi jew dijuretiċi, pilloli tad-dieta u dieti estremi. Huma perikolużi u jistgħu jagħmlu ħsara lill-prestazzjoni u lis-saħħa tiegħek.",
+  "teenTitle": "Għall-adolexxenti",
+  "teen": "Għadek qed tikber u għandek bżonn biżżejjed enerġija. Jekk jogħġbok iddiskuti n-nutrizzjoni u l-kategorija tal-piż mal-ġenituri jew mal-gwardjani tiegħek u mal-kowċ tiegħek.",
+  "seasonTitle": "Suġġerimenti skont l-istaġun",
+  "season": {
+   "winter": "Fix-xitwa spiss ikun hemm kaboċċi, zunnarija, pastard, karfus tal-għerq, qargħa u tuffieħ maħżun.",
+   "spring": "Fir-rebbiegħa spiss ikun hemm spinaċi, ravanell u l-ewwel insalati lokali.",
+   "summer": "Fis-sajf spiss ikun hemm tadam, bżar, qargħa tonda, ħjar u berries.",
+   "autumn": "Fil-ħarifa spiss ikun hemm qargħa ħamra, tuffieħ, lanġas, kaboċċi, pastard u faqqiegħ."
+  },
+  "seasonNote": "Dak li hu disponibbli jista' jvarja skont il-ħanut jew is-suq.",
+  "importantTitle": "Noti importanti",
+  "important": [
+   "Dan il-pjan huwa mudell ġenerali u mhux parir mediku jew nutrizzjonali individwali.",
+   "Jekk għandek kundizzjoni medika, reazzjonijiet allerġiċi severi, disturb tal-ikel, tieħu mediċini jew għandek mistoqsijiet dwar il-piż tiegħek, jekk jogħġbok staqsi lil tabib jew lil dijetista reġistrat.",
+   "L-informazzjoni dwar l-allerġeni hija ġenerika għall-ingredjent. Prodotti ppakkjati jistgħu jvarjaw: dejjem aqra l-lista tal-ingredjenti. Il-kontaminazzjoni inkroċjata ma tiġix ikkunsidrata.",
+   "Il-karawett u l-frott tal-qoxra huma gruppi separati ta' allerġeni. Ġew esklużi biss il-gruppi li immarkajt.",
+   "L-allerġiji u l-affarijiet li ma togħġbokx imdaħħlin bħala test ħieles ġew imqabbla biss mal-ismijiet tal-ingredjenti.",
+   "L-app ma taħżinx dak li tiddaħħal."
+  ],
+  "cycleRow": "Ċiklu (stima)",
+  "cycleTitle": "Ċiklu u piż",
+  "cycleGeneral": [
+   "Il-piż tiegħek jista' jvarja matul iċ-ċiklu, l-aktar minħabba ż-żamma tal-ilma fil-jiem ta' qabel u fil-bidu tal-mestrwazzjoni. Dan huwa normali u m'għandu x'jaqsam xejn mal-grass tal-ġisem.",
+   "Għall-paragun, żen lilek innifsek f'fażi simili taċ-ċiklu jekk tista'. Jekk il-piż tiegħek jogħla għal żmien qasir, tiekolx jew tixrobx inqas minħabba f'hekk.",
+   "It-telf sigur tiegħek fil-piż fil-ġimgħa ma jinbidilx minħabba ċ-ċiklu tiegħek."
+  ],
+  "cycleActive": [
+   "Il-pjan ta' kull ġimgħa jimmarka l-jiem mistennija tal-mestrwazzjoni (\"Mestr. mist.\") u l-jiem b'żamma possibbli tal-ilma (\"Ilma possibbli\"). Dawn huma stimi: l-istress, it-taħriġ jew mard jistgħu jbiddlu ċ-ċiklu tiegħek. B'kontraċettivi ormonali jew ċiklu irregolari ħafna aħjar ma tiddaħħalx id-data taċ-ċiklu.",
+   "Fil-jiem mistennija tal-mestrwazzjoni, l-ikla ta' nofsinhar u dik ta' filgħaxija fihom platti għonja fil-ħadid fejn l-għażliet tiegħek jippermettu (immarkati \"(Fe)\" fil-pjan ta' kull ġimgħa), eż. bl-għads, ħummus, fażola, tofu, spinaċi jew laħam ta' nofs baqra rqiq. Ikkombinahom ma' sors ta' vitamina C bħal bżar, tadam jew larinġ: dan jgħin lill-ġisem jassorbi l-ħadid mill-ikel tan-nebbieta.",
+   "Jekk il-mestrwazzjoni tiegħek hija qawwija jew irregolari ħafna, jew int għajjien kostantement jew tissuspetta ftit ħadid, jekk jogħġbok staqsi lil tabib. Tibdax tieħu supplimenti tal-ħadid waħdek."
+  ],
+  "cyclePeriodShort": "Mestr. mist.",
+  "cycleWaterShort": "Ilma possibbli",
+  "missing": "M'hemm l-ebda mudell adattat għal dan l-ikla bl-għażliet tiegħek. Jekk jogħġbok fittex parir individwali.",
+  "adult": "Adult",
+  "teenLabel": "Adolexxenti",
+  "inDays0": "illum",
+  "inDays": {
+   "one": "f'{n} jum",
+   "two": "fi {n} jumejn",
+   "few": "f'{n} ijiem",
+   "many": "f'{n} jum",
+   "other": "f'{n} jum"
+  },
+  "day": "Jum {n}",
+  "weekTitle": "Pjan ta' kull ġimgħa – ġimgħa {k} minn {n} ({from} – {to})",
+  "rate": "sa madwar {max} kg",
+  "rateExtra": "sa madwar {max} kg (mingħajr taħriġ: {base} kg)",
+  "cycleRowText": {
+   "one": "L-aħħar mestrwazzjoni minn {date}, tul taċ-ċiklu {len} jum",
+   "two": "L-aħħar mestrwazzjoni minn {date}, tul taċ-ċiklu {len} jumejn",
+   "few": "L-aħħar mestrwazzjoni minn {date}, tul taċ-ċiklu {len} ijiem",
+   "many": "L-aħħar mestrwazzjoni minn {date}, tul taċ-ċiklu {len} jum",
+   "other": "L-aħħar mestrwazzjoni minn {date}, tul taċ-ċiklu {len} jum"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Ħafur",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Ħobż tal-qamħ sħiħ",
+    "amt": "2 flieli"
+   },
+   "noodles": {
+    "name": "Għaġin tal-qamħ sħiħ",
+    "amt": "80 g (piż niexef)"
+   },
+   "rice": {
+    "name": "Ross",
+    "amt": "70 g (piż niexef)"
+   },
+   "millet": {
+    "name": "Millieġ",
+    "amt": "60 g (piż niexef)"
+   },
+   "buckwheat": {
+    "name": "Qamħ iswed",
+    "amt": "60 g (piż niexef)"
+   },
+   "potato": {
+    "name": "Patata",
+    "amt": "3 medji"
+   },
+   "polenta": {
+    "name": "Polenta (smid tal-qamħirrum)",
+    "amt": "60 g (piż niexef)"
+   },
+   "riceCakes": {
+    "name": "Kejkijiet tar-ross",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kinwa",
+    "amt": "60 g (piż niexef)"
+   },
+   "couscous": {
+    "name": "Kuskus tal-qamħ sħiħ",
+    "amt": "70 g (piż niexef)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (piż niexef)"
+   },
+   "sweetPotato": {
+    "name": "Patata ħelwa",
+    "amt": "1 medja"
+   },
+   "wrap": {
+    "name": "Wrap tal-qamħ sħiħ (tortilla)",
+    "amt": "1 kbira"
+   },
+   "milk": {
+    "name": "Ħalib",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Jogurt naturali",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Quark baxx fix-xaħam (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Ġobon iebes (eż. Bergkäse)",
+    "amt": "2 flieli (madwar 30 g)"
+   },
+   "oatMilk": {
+    "name": "Xarba tal-ħafur",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Jogurt tas-soja (bla zokkor)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ borża (madwar 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Bajd",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Sider tat-tiġieġ",
+    "amt": "1 porzjon (daqs il-palma tal-id, madwar 120 g)"
+   },
+   "turkey": {
+    "name": "Sider tad-dundjan",
+    "amt": "1 porzjon (daqs il-palma tal-id, madwar 120 g)"
+   },
+   "beef": {
+    "name": "Laħam ta' nofs baqra rqiq",
+    "amt": "1 porzjon (daqs il-palma tal-id, madwar 120 g)"
+   },
+   "ham": {
+    "name": "Perżut",
+    "amt": "3 flieli"
+   },
+   "salmon": {
+    "name": "Salamun",
+    "amt": "1 filett (madwar 120 g)"
+   },
+   "trout": {
+    "name": "Trota",
+    "amt": "1 filett (madwar 120 g)"
+   },
+   "cod": {
+    "name": "Merluzz",
+    "amt": "1 filett (madwar 120 g)"
+   },
+   "tuna": {
+    "name": "Tonn (fil-landa, fl-ilma)",
+    "amt": "1 landa żgħira (madwar 80 g)"
+   },
+   "lentils": {
+    "name": "Għads",
+    "amt": "70 g (piż niexef)"
+   },
+   "chickpeas": {
+    "name": "Ċiċri",
+    "amt": "100 g (mgħolli)"
+   },
+   "kidney": {
+    "name": "Fażola ħamra",
+    "amt": "80 g (mgħolli)"
+   },
+   "blackBeans": {
+    "name": "Fażola sewda",
+    "amt": "80 g (mgħolli)"
+   },
+   "peas": {
+    "name": "Piżelli ħodor",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Ħummus",
+    "amt": "3 mgħaref"
+   },
+   "peanutButter": {
+    "name": "Butir tal-karawett",
+    "amt": "1 mgħarfa"
+   },
+   "walnuts": {
+    "name": "Ġewż",
+    "amt": "1 qabda żgħira"
+   },
+   "almonds": {
+    "name": "Lewż",
+    "amt": "1 qabda żgħira"
+   },
+   "cashews": {
+    "name": "Kaxu",
+    "amt": "1 qabda żgħira"
+   },
+   "pumpkinSeeds": {
+    "name": "Żerriegħa tal-qargħa ħamra",
+    "amt": "1 mgħarfa"
+   },
+   "apple": {
+    "name": "Tuffieħa",
+    "amt": "1 sħiħa"
+   },
+   "pear": {
+    "name": "Langasa",
+    "amt": "1 sħiħa"
+   },
+   "banana": {
+    "name": "Banana",
+    "amt": "1 sħiħa"
+   },
+   "orange": {
+    "name": "Larinġ",
+    "amt": "1 sħiħ"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Manga",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Tamal",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Berries (friski jew iffriżati)",
+    "amt": "1 qabda kbira"
+   },
+   "carrot": {
+    "name": "Zunnarija",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Qargħa Hokkaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kaboċċa",
+    "amt": "2 vleġġi"
+   },
+   "spinach": {
+    "name": "Spinaċi",
+    "amt": "1 qabda kbira"
+   },
+   "broccoli": {
+    "name": "Brokkoli",
+    "amt": "2 vleġġi"
+   },
+   "tomato": {
+    "name": "Tadam",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Brunġiel",
+    "amt": "1 żgħir"
+   },
+   "olives": {
+    "name": "Żebbuġ",
+    "amt": "1 qabda żgħira"
+   },
+   "cucumber": {
+    "name": "Ħjar",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Bżar",
+    "amt": "1 sħiħ"
+   },
+   "zucchini": {
+    "name": "Qargħa tonda",
+    "amt": "1 żgħira"
+   },
+   "mushrooms": {
+    "name": "Faqqiegħ",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Pastard",
+    "amt": "2 żgħar"
+   },
+   "salad": {
+    "name": "Insalata tal-weraq",
+    "amt": "1 porzjon kbir"
+   },
+   "celeriac": {
+    "name": "Karfus tal-għerq",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Żejt tal-kolza",
+    "amt": "1 mgħarfa"
+   },
+   "oliveOil": {
+    "name": "Żejt taż-żebbuġa",
+    "amt": "1 mgħarfa"
+   },
+   "pumpkinOil": {
+    "name": "Żejt Styrian taż-żerriegħa tal-qargħa",
+    "amt": "1 mgħarfa żgħira"
+   },
+   "honey": {
+    "name": "Għasel",
+    "amt": "1 mgħarfa żgħira"
+   }
+  },
+  "dishes": {
+   "b1": "Porriġ tal-ħafur bil-ħalib, tuffieħa u ġewż",
+   "b2": "Porriġ tal-ħafur bix-xarba tal-ħafur, banana u żerriegħa tal-qargħa ħamra",
+   "b3": "Skyr bl-berries, żerriegħa tal-qargħa ħamra u għasel",
+   "b4": "Ħobż tal-qamħ sħiħ bil-bajd, tadam u ħjar",
+   "b5": "Ħobż tal-qamħ sħiħ bil-quark, bżar u ħjar",
+   "b6": "Porriġ tal-millieġ bil-langasa u żerriegħa tal-qargħa ħamra",
+   "b7": "Jogurt tas-soja bil-banana, berries u żerriegħa tal-qargħa ħamra",
+   "b8": "Bajd mqalleb bil-bżar u patata moqlija",
+   "b9": "Porriġ tal-millieġ bil-lewż u tuffieħa",
+   "b10": "Skyr bil-manga, kiwi u ħafur",
+   "b11": "Ħobż tal-qamħ sħiħ bl-avokado u bajd",
+   "b12": "Porriġ tal-ħafur bil-manga u kaxu",
+   "b13": "Porriġ tal-kinwa bix-xarba tal-ħafur, kiwi u lewż",
+   "s1": "Tuffieħa bil-ġewż",
+   "s2": "Ħobż tal-qamħ sħiħ bil-butir tal-karawett u banana",
+   "s3": "Jogurt naturali bl-berries",
+   "s4": "Strixxi taz-zunnarija u tal-ħjar bil-ħummus",
+   "s5": "Langasa bi żerriegħa tal-qargħa ħamra",
+   "s6": "Quark baxx fix-xaħam bl-berries u għasel",
+   "s7": "Kejkijiet tar-ross bil-banana",
+   "s8": "Bajd iebes bit-tadam",
+   "s9": "Larinġ bil-lewż",
+   "s10": "Jogurt tas-soja bil-banana",
+   "s11": "Tuffieħa bi żerriegħa tal-qargħa ħamra",
+   "s12": "Skyr bil-manga",
+   "s13": "Tamal bil-lewż",
+   "s14": "Mozzarella bit-tadam",
+   "s15": "Ħobż tal-qamħ sħiħ bl-avokado",
+   "s16": "Manga bil-kaxu",
+   "s17": "Kiwi bil-jogurt naturali",
+   "t1": "Kejkijiet tar-ross bl-għasel u banana",
+   "t2": "Skyr bil-ħafur u berries",
+   "t3": "Ħobż tal-qamħ sħiħ bil-quark u banana",
+   "t4": "Kejkijiet tar-ross bil-butir tal-karawett u banana",
+   "t5": "Jogurt tas-soja bil-ħafur u banana",
+   "t6": "Porriġ tal-millieġ bil-banana",
+   "t7": "Skutella tar-ross u l-frott bl-berries u banana",
+   "t8": "Jogurt naturali bil-ħafur u tuffieħa",
+   "t9": "Tamal bil-banana u lewż",
+   "t10": "Wrap tal-qamħ sħiħ bil-butir tal-karawett u banana",
+   "l1": "Sider tat-tiġieġ bir-ross u brokkoli",
+   "l2": "Stuffat tal-għads biz-zunnarija, patata u karfus tal-għerq",
+   "l3": "Salamun bil-patata bil-pitrolin u spinaċi",
+   "l4": "Għaġin tal-qamħ sħiħ bis-zalza tat-tadam u strixxi tad-dundjan",
+   "l5": "Taġen taċ-ċiċri u l-ħxejjex bil-millieġ",
+   "l6": "Tofu u ħxejjex moqlija bir-ross",
+   "l7": "Trota bil-patata u insalata tal-kaboċċa",
+   "l8": "Laħam ta' nofs baqra rqiq bil-qamħ iswed u ħxejjex",
+   "l9": "Omelett tal-ħxejjex bl-insalata u ħobż tal-qamħ sħiħ",
+   "l10": "Insalata tat-tonn u l-fażola bil-ħobż tal-qamħ sħiħ",
+   "l11": "Skutella tal-kinwa bl-avokado, ċiċri u tadam",
+   "l12": "Sider tat-tiġieġ bil-kuskus u ħxejjex tal-brunġiel u l-bżar",
+   "l13": "Merluzz bil-patata ħelwa u brokkoli",
+   "l14": "Wrap tal-qamħ sħiħ bis-sider tad-dundjan, insalata u avokado",
+   "l15": "Insalata Griega bil-feta, żebbuġ u ħobż tal-qamħ sħiħ",
+   "l16": "Ross bil-fażola sewda, bżar u avokado",
+   "d1": "Soppa tal-qargħa Hokkaido biż-żejt taż-żerriegħa tal-qargħa u ħobż tal-qamħ sħiħ",
+   "d2": "Taġen tal-ħxejjex bil-bajd u patata",
+   "d3": "Sider tat-tiġieġ bil-ħxejjex fil-forn u patata",
+   "d4": "Għaġin tal-qamħ sħiħ bl-ispinaċi u quark",
+   "d5": "Taġen tas-salamun, ħxejjex u ross",
+   "d6": "Kerri tat-tofu u l-qargħa bir-ross",
+   "d7": "Insalata tal-patata bil-bajd, ħjar u insalata tal-weraq",
+   "d8": "Ħobż tal-qamħ sħiħ bil-perżut, ġobon u insalata",
+   "d9": "Stuffat taċ-ċiċri u l-ispinaċi bir-ross",
+   "d10": "Sider tad-dundjan bil-polenta u ħxejjex",
+   "d11": "Kerri tal-patata ħelwa u l-għads bl-ispinaċi",
+   "d12": "Għaġin tal-qamħ sħiħ bil-brunġiel, tadam u mozzarella",
+   "d13": "Salamun bil-kinwa u piżelli ħodor",
+   "d14": "Taġen tal-bulgur u l-ħxejjex bil-bajd",
+   "d15": "Skutella tat-tofu u r-ross bl-avokado u zunnarija"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 fidwa",
+   "o3": "½",
+   "o4": "50 g (piż niexef)",
+   "o5": "1 żgħir",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (ċereali)",
+   "crustaceans": "Krustaċji",
+   "eggs": "Bajd",
+   "fish": "Ħut",
+   "peanuts": "Karawett",
+   "soy": "Soja",
+   "milk": "Ħalib",
+   "nuts": "Frott tal-qoxra",
+   "celery": "Karfus",
+   "mustard": "Mustarda",
+   "sesame": "Sesamu",
+   "sulphites": "Sulfiti",
+   "lupin": "Lupin",
+   "molluscs": "Molluski"
+  },
+  "slots": {
+   "breakfast": "Kolazzjon",
+   "snack1": "Snack tal-għodu",
+   "lunch": "Ikla ta' nofsinhar",
+   "snack2": "Snack tal-wara nofsinhar (madwar it-taħriġ)",
+   "dinner": "Ikla ta' filgħaxija",
+   "training": "Madwar it-taħriġ (fil-jiem ta' taħriġ)"
+  }
+ }
+}

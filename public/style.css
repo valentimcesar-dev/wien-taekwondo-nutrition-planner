@@ -35,10 +35,16 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ari
 .club { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #e5e7eb; }
 h1 { font-size: 22px; margin: 2px 0 0; }
 h2 { font-size: 16px; margin: 0 0 12px; }
-.lang button { background: transparent; color: #fff; border: 1px solid #6b7280; padding: 6px 12px; cursor: pointer; font-weight: 600; }
-.lang button:first-child { border-radius: 6px 0 0 6px; }
-.lang button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
-.lang button.active { background: #fff; color: var(--dark); }
+.lang { position: relative; }
+.lang button { display: inline-flex; align-items: center; gap: 6px; background: transparent; color: #fff; border: 1px solid #6b7280; border-radius: 6px; padding: 6px 10px; cursor: pointer; font-weight: 600; font-size: 14px; }
+.lang button:hover, .lang button[aria-expanded="true"] { background: rgba(255, 255, 255, .12); }
+.lang .caret { font-size: 11px; opacity: .8; }
+.flag { width: 20px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); object-fit: cover; flex: none; }
+.lang ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; list-style: none; margin: 0; padding: 4px; min-width: 190px; max-height: 60vh; overflow-y: auto; background: #fff; color: var(--dark); border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .28); }
+.lang ul[hidden] { display: none; }
+.lang li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 6px; cursor: pointer; font-size: 15px; }
+.lang li:hover, .lang li:focus { background: #eef2f7; outline: none; }
+.lang li[aria-selected="true"] { font-weight: 700; background: #e5ecf5; }
 .intro { margin: 18px 0 6px; }
 .privacy { margin: 0 0 16px; font-size: 14px; color: var(--mid); }
 .card { background: var(--light); border-radius: 10px; padding: 16px; margin-bottom: 14px; }
@@ -99,11 +105,11 @@ legend { font-size: 14px; font-weight: 600; padding: 0 6px; }
 .hitem .hb { display: flex; gap: 8px; }
 .hitem .hb button { flex: 1; }
 
-/* Small phones: keep the long German title from running under the DE/EN switch */
+/* Small phones: keep long titles from running under the language switch */
 .brand-text h1 { overflow-wrap: anywhere; hyphens: auto; }
 @media (max-width: 420px) {
   .top-inner { gap: 10px; }
   .logo { width: 48px; height: 48px; }
   .brand-text h1 { font-size: 1.1rem; }
-  .lang button { padding: 6px 9px; }
+  .lang button { padding: 6px 8px; }
 }

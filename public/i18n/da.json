@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "da",
+  "name": "Dansk",
+  "flag": "dk",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Søn",
+  "Man",
+  "Tir",
+  "Ons",
+  "Tor",
+  "Fre",
+  "Lør"
+ ],
+ "ui": {
+  "title": "Kostplanlægger til konkurrence",
+  "intro": "Indtast din vægt, konkurrencedatoen og din målvægt. Du får en generel, afbalanceret kostskabelon som PDF – uden faste, uden væskebegrænsning og uden ekstreme diæter.",
+  "privacy": "Dine oplysninger gemmes ikke.",
+  "hBasics": "Dine oplysninger",
+  "age": "Aldersgruppe",
+  "ageEmpty": "Vælg venligst",
+  "teen": "Teenager (under 18)",
+  "adult": "Voksen (18 og derover)",
+  "sex": "Køn",
+  "sexNone": "Vil helst ikke oplyse",
+  "male": "Mand",
+  "female": "Kvinde",
+  "hCycle": "Cyklus (valgfrit)",
+  "hintCycle": "Valgfrit. Indtast første dag i din sidste menstruation og din cykluslængde. Planen markerer så forventede menstruationsdage og dage med mulig væskeophobning og bruger jernrige retter på menstruationsdage. Dit sikre vægttab ændrer sig ikke på grund af dette. Ved hormonel prævention eller en meget uregelmæssig cyklus skal du lade felterne stå tomme. Intet gemmes.",
+  "lastPeriod": "Første dag i sidste menstruation",
+  "cycleLen": "Cykluslængde (dage)",
+  "tagPeriod": "Forv. mens.",
+  "tagWater": "Evt. vand",
+  "ironTag": "jernrig",
+  "errCycle": "Tjek venligst cyklussen: menstruationsstart i dag eller op til 120 dage tilbage, cykluslængde 21–40 dage.",
+  "date": "Konkurrencedato",
+  "current": "Vægt i dag (kg)",
+  "target": "Målvægt / vægtklasse (kg)",
+  "hTraining": "Din træning",
+  "hintTraining": "Hvor mange timer træner du om ugen, og hvor hård er træningen i gennemsnit? Mere træning bruger mere energi – din plan tilpasses det.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Udholdenhed / kondition",
+   "strength": "Styrketræning",
+   "other": "Andet (fx cykling, udstrækning)"
+  },
+  "classes": {
+   "high": "Høj intensitet",
+   "mid": "Middel intensitet",
+   "low": "Lav intensitet"
+  },
+  "hours": "Timer / uge",
+  "effort": "Anstrengelse",
+  "hUnit": " t",
+  "efforts": [
+   "",
+   "meget let",
+   "meget let",
+   "let",
+   "let",
+   "moderat",
+   "moderat",
+   "hårdt",
+   "hårdt",
+   "meget hårdt",
+   "maksimalt"
+  ],
+  "tiers": {
+   "none": "ingen træning indtastet",
+   "light": "let",
+   "moderate": "moderat",
+   "high": "høj",
+   "veryHigh": "meget høj"
+  },
+  "tierLabel": "Træningsbelastning",
+  "rateLabel": "Maksimalt vægttab pr. uge",
+  "errTraining": "Tjek venligst dine træningstimer (højst 40 timer om ugen i alt).",
+  "weighIn": "Vejning",
+  "wiBefore": "Dagen før konkurrencen",
+  "wiSame": "På konkurrencedagen",
+  "trainingDays": "Træningsdage / uge",
+  "hProgress": "Fremskridtstjek",
+  "hintProgress": "Efter cirka en uge: indtast din startvægt og startdato, og udfyld dagens vægt, målvægt, konkurrencedato og træning ovenfor. Intet gemmes.",
+  "startKg": "Startvægt (kg)",
+  "startDate": "Planens startdato",
+  "progressBtn": "Tjek fremskridt",
+  "progLost": "Tabt indtil nu",
+  "progRate": "Tempo pr. uge",
+  "progMax": "Sikkert maksimum pr. uge",
+  "progPlanned": "Planlagt indtil nu",
+  "errProgress": "Indtast venligst en startvægt og en startdato (i dag eller tidligere).",
+  "hFood": "Kost",
+  "diet": "Kosttype",
+  "diets": {
+   "omnivore": "Alt",
+   "pescatarian": "Pescetar (fisk, ikke kød)",
+   "vegetarian": "Vegetar",
+   "vegan": "Veganer",
+   "halal": "Uden svinekød (halal-orienteret)"
+  },
+  "allergens": "Allergier (EU-allergener)",
+  "hintAllergens": "Jordnødder og trænødder er separate grupper. Sæt kryds ved begge, hvis du skal undgå begge.",
+  "lactose": "Laktoseintolerance",
+  "other": "Andre allergier / intolerancer (adskil med komma)",
+  "dislikes": "Mad jeg ikke kan lide (adskil med komma)",
+  "submit": "Opret plan",
+  "working": "Vent venligst …",
+  "daysLeft": "Dage til konkurrencen",
+  "toGo": "Forskel til målet",
+  "kgUnit": "kg",
+  "previewTitle": "Forhåndsvisning: eksempeldag",
+  "weekMenuTitle": "Ugemenuer frem til konkurrencen",
+  "weekMenuHint": "Der er en separat menu for hver uge frem til konkurrencen. Vælg ugen. Den fulde menu for alle uger står i PDF'en.",
+  "restSnack": "Hviledag – ingen ekstra mellemmåltid",
+  "trainDay": "Træning",
+  "restDay": "Hviledag",
+  "pdf": "Download PDF",
+  "contains": "Indeholder:",
+  "noOption": "Der findes ingen passende skabelon til dette måltid med dine valg. Søg venligst individuel rådgivning.",
+  "errAge": "Vælg venligst en aldersgruppe.",
+  "errNum": "Indtast venligst gyldige vægte (30–200 kg).",
+  "errDate": "Vælg venligst en gyldig dato.",
+  "errNet": "Forbindelsen mislykkedes. Prøv venligst igen.",
+  "privacyApp": "Dine oplysninger gemmes ikke på vores server. Gemte planer bliver på din enhed og ikke hos os.",
+  "save": "Gem plan på denne enhed",
+  "saved": "Gemt på denne enhed.",
+  "hHistory": "Gemte planer",
+  "hintHistory": "Gemmes på din enhed og ikke på vores server. Afhængigt af enhedens indstillinger kan sikkerhedskopier af enheden (fx iCloud) indeholde disse data. En gemt plan indeholder dine oplysninger (fx vægt, allergier, cyklus hvis indtastet). Når du åbner en plan, beregnes den igen (internet kræves). Hvis du ikke gemmer, bliver intet liggende på enheden.",
+  "noPlans": "Ingen gemte planer endnu.",
+  "open": "Åbn",
+  "del": "Slet",
+  "clearAll": "Slet alle gemte planer",
+  "confirmDel": "Vil du slette denne gemte plan?",
+  "confirmClear": "Vil du slette alle gemte planer på denne enhed?",
+  "savedOn": "Gemt den",
+  "toTarget": "Mål",
+  "foot": "Generel skabelon, ikke medicinsk eller individuel kostrådgivning. Hvis du har en sygdom, alvorlige allergier eller spørgsmål om din vægt, så spørg en læge eller en klinisk diætist. Allergenoplysningerne er generelle for ingrediensen; læs altid ingredienslisten på færdigpakkede produkter.",
+  "trainingTotal": "Træning i alt: {h} timer om ugen",
+  "rate": "op til ca. {max} kg",
+  "rateExtra": "op til ca. {max} kg (uden din træning: {base} kg)",
+  "weekLabel": "Uge {k} af {n} ({from} – {to})",
+  "dUnit": {
+   "one": " dag",
+   "other": " dage"
+  }
+ },
+ "msg": {
+  "invalid": "Tjek venligst dine oplysninger.",
+  "pastDate": "Konkurrencedatoen ligger i fortiden.",
+  "tooFar": "Konkurrencedatoen ligger for langt ude i fremtiden (højst 400 dage).",
+  "blockedTotal": "Der oprettes ingen plan for denne målvægt: det nødvendige vægttab er for stort til at kunne nås sikkert. Tal venligst med din træner om, om en anden vægtklasse passer bedre.",
+  "blockedTime": "Der oprettes ingen plan for denne målvægt: det nødvendige vægttab kan ikke nås sikkert i den tid, der er tilbage. Tal venligst med din træner om en anden vægtklasse eller en senere konkurrence.",
+  "maintain": "Din målvægt er lig med eller højere end din nuværende vægt. Du behøver ikke tabe dig – planen støtter dig med afbalanceret sportsernæring.",
+  "ok": "Dit mål ligger i et forsigtigt område. Planen er en generel skabelon uden faste og uden væskebegrænsning.",
+  "warn": {
+   "highLossHighLoad": "Pas på: meget træning sammen med et vægttab tæt på grænsen øger risikoen for at spise for lidt i forhold til dit energibehov. Spis nok omkring træning, og tal med din træner om, om målet er realistisk.",
+   "cycleWeighIn": "Cyklus: din vejning eller konkurrence falder sandsynligvis i en fase, hvor din vægt kan være lidt højere på grund af væskeophobning. Det er normalt og ingen grund til at spise eller drikke mindre. Tal med din træner i god tid (fx om vægtklasse og timing). Prognosen er kun et skøn.",
+   "cycleFar": "Cyklus: vejningen og konkurrencen ligger for langt væk til, at din cyklus kan forudsiges fornuftigt. Opret planen igen, når datoen er tættere på, og du har indtastet en nyere menstruation.",
+   "taper": "Konkurrenceugen: vi antager, at du trapper træningen ned, så dine indtastede træningstimer kun tæller delvist."
+  },
+  "progress": {
+   "tooEarly": "For tidligt til et fremskridtstjek. Vej dig igen mindst nogle dage efter startdatoen.",
+   "reached": "Du har nået din målvægt. Hold den med afbalanceret kost – tab dig ikke mere.",
+   "tooFast": "Du taber dig hurtigere, end det er sikkert. Spis mere, især omkring træning, og tab dig ikke mere, før du har talt med din træner.",
+   "notReachable": "Målvægten kan ikke længere nås sikkert i den tid, der er tilbage. Tal venligst med din træner om en anden vægtklasse eller en senere konkurrence.",
+   "cycleHigh": "Cyklus: vægten i dag er sandsynligvis lidt højere på grund af væskeophobning. Sammenlign med en værdi fra en lignende cyklusfase, før du ændrer noget – og spis ikke mindre på grund af det.",
+   "cycleLow": "Cyklus: din startvægt blev sandsynligvis målt i en fase med mere vand i kroppen. En del af tabet kan være vand, så de reelle fremskridt er sandsynligvis mindre.",
+   "behind": "Du er lidt bagud i forhold til planen. Det er helt fint: skær ikke ned på maden, hold dig til måltiderne, og tjek igen næste uge.",
+   "onTrack": "Du følger planen og er inden for det sikre område. Bliv ved."
+  },
+  "noOption": "Der findes ingen passende skabelon til dette måltid med dine valg. Søg venligst individuel rådgivning hos en ernæringsekspert."
+ },
+ "pdf": {
+  "title": "Kostplan til konkurrence",
+  "subtitle": "Generel skabelon til sportsernæring",
+  "summary": "Dine oplysninger",
+  "competition": "Konkurrence",
+  "weightToday": "Vægt i dag",
+  "targetWeight": "Målvægt",
+  "diet": "Kosttype",
+  "dietNames": {
+   "omnivore": "Alt",
+   "pescatarian": "Pescetar",
+   "vegetarian": "Vegetar",
+   "vegan": "Veganer",
+   "halal": "Uden svinekød (halal-orienteret)"
+  },
+  "allergies": "Allergier / intolerancer",
+  "lactose": "Laktoseintolerance",
+  "dislikes": "Kan ikke lide",
+  "none": "ingen angivet",
+  "howTitle": "Sådan fungerer planen",
+  "how": [
+   "Tallerkenmetoden: cirka halvdelen grøntsager eller frugt, en fjerdedel kulhydrater (fx fuldkorn, kartofler, ris, hirse), en fjerdedel protein.",
+   "3 hovedmåltider og 2 mellemmåltider. Spring ikke måltider over.",
+   "Drik vand eller usødet te hele dagen. Begræns ikke væske.",
+   "Omkring træning: et let, kulhydratrigt mellemmåltid (fx banan, riskager) cirka 1–2 timer før, derefter protein og kulhydrater bagefter.",
+   "Prøv ikke nye fødevarer i konkurrenceugen.",
+   "Mængderne er husholdningsmål og vejledende cirkatal, ikke individuelle mål."
+  ],
+  "dayPlan": "Dagsplan – eksempeldag",
+  "contains": "Indeholder:",
+  "weekPlan": "Ugeplan",
+  "pageWord": "Side",
+  "slotsShort": {
+   "breakfast": "Morgenmad",
+   "snack1": "Formiddagsmad",
+   "lunch": "Frokost",
+   "snack2": "Eftermiddagsmad",
+   "training": "Omkring træning",
+   "dinner": "Aftensmad"
+  },
+  "trainingDaysRow": "Træningsdage om ugen",
+  "weighInRow": "Vejning",
+  "weighIn": {
+   "dayBefore": "dagen før konkurrencen",
+   "sameDay": "på konkurrencedagen"
+  },
+  "warnTitle": "Bemærk",
+  "trainShort": "Træning",
+  "restShort": "Hviledag",
+  "restCell": "Hviledag – ingen ekstra mellemmåltid",
+  "checkTitle": "Ugentlige kontrolpunkter",
+  "checkIntro": "Vej dig én gang om ugen på samme tidspunkt (fx om morgenen efter du er stået op). Hvis du er under grænsen \"ikke under\", taber du dig for hurtigt: spis mere, og tal med din træner. Online kan du lave et fremskridtstjek med din startvægt og startdato.",
+  "checkCols": [
+   "Dato",
+   "Planvægt",
+   "Ikke under"
+  ],
+  "countTitle": "De sidste dage før vejning og konkurrence",
+  "countIntro": "Ingen nye fødevarer, ingen faste, ingen væskebegrænsning. Spis og drik, som du kender det fra træning.",
+  "countTexts": {
+   "normal": "Spis som sædvanligt: 3 måltider og mellemmåltider, vand eller usødet te efter tørst. Kun kendte fødevarer, prøv ikke noget nyt.",
+   "dayBefore": "Kendte, veltålte måltider rige på kulhydrater (fx ris, pasta, kartofler, brød), moderat protein, ikke for fedtet. Drik normalt. Spis ikke for sent eller for tungt om aftenen.",
+   "weighInDay": "Før vejningen: din sædvanlige morgenmad, drik normalt. Efter vejningen: spis og drik med det samme (kulhydrater, lidt protein, vand), og bliv ved at spise regelmæssigt hen over dagen.",
+   "competition": "Din sædvanlige morgenmad cirka 3–4 timer før den første kamp. Mellem kampene små, let fordøjelige kulhydratmellemmåltider (fx banan, riskager) og vand. Bagefter protein og kulhydrater.",
+   "weighInAndCompetition": "Din sædvanlige morgenmad i god tid, drik normalt – du behøver ikke udelade noget. Efter vejningen spis og drik (banan, riskager, vand). Mellem kampene små kulhydratmellemmåltider og vand, bagefter protein og kulhydrater."
+  },
+  "countNames": {
+   "normal": "Almindelig dag",
+   "dayBefore": "Dagen før vejning",
+   "weighInDay": "Vejningsdag",
+   "competition": "Konkurrencedag",
+   "weighInAndCompetition": "Vejnings- og konkurrencedag"
+  },
+  "fightWeekTitle": "Konkurrenceuge",
+  "trainingRow": "Træning pr. uge",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kondition",
+   "strength": "Styrke",
+   "other": "Andet"
+  },
+  "effortShort": "anstrengelse",
+  "hoursShort": "t",
+  "loadRow": "Træningsbelastning",
+  "tiers": {
+   "none": "ingen træning indtastet",
+   "light": "let",
+   "moderate": "moderat",
+   "high": "høj",
+   "veryHigh": "meget høj"
+  },
+  "rateRow": "Maks. vægttab pr. uge",
+  "trainingTitle": "Træning og kost",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Din træning er forholdsvis let. Planen holder sig til grundskabelonen."
+   ],
+   "moderate": [
+    "Ekstra mellemmåltid på træningsdage: let og kulhydratrigt, cirka 1–2 timer før træning eller bagefter. På hviledage kan du springe det over."
+   ],
+   "high": [
+    "Ekstra mellemmåltid på træningsdage: kulhydratrigt, før eller efter træning. På hviledage kan du springe det over.",
+    "Din træning bruger meget energi. På træningsdage skal du tilføje en ekstra portion kulhydrater (fx ris, kartofler, fuldkornsbrød) til frokost og aftensmad og ikke springe nogen måltider over."
+   ],
+   "veryHigh": [
+    "Ekstra mellemmåltid på træningsdage: kulhydratrigt, før eller efter træning. På hviledage kan du springe det over.",
+    "Din træning bruger meget store mængder energi. På træningsdage skal du tilføje en ekstra portion kulhydrater til frokost og aftensmad og ikke springe nogen måltider over. Ved dette omfang giver vægttab kun mening med støtte fra din træner og en klinisk diætist."
+   ]
+  },
+  "trainingPace": "En del af dit vægttab kommer fra træningen, og derfor er et lidt højere ugentligt tempo muligt. Det betyder ikke, at du skal spise mindre. Skær ikke ned på måltiderne omkring træning.",
+  "trainingWarn": "Tegn på for lidt energi: konstant træthed, nedgang i præstationen, hyppige infektioner eller skader, svimmelhed, kuldefølelse, koncentrationsbesvær, udeblevne menstruationer. Hvis du bemærker dem, så tal med din træner og en læge, og stop vægttabet.",
+  "limited": "Med dine valg er der færre varianter til rådighed, så retterne gentages.",
+  "notRecommendedTitle": "Anbefales ikke",
+  "notRecommended": "Faste, væskebegrænsning, sauna eller svededragter, afføringsmidler eller vanddrivende midler, slankepiller og ekstreme diæter. De er farlige og kan skade din præstation og dit helbred.",
+  "teenTitle": "For teenagere",
+  "teen": "Du er stadig i vækst og har brug for nok energi. Tal venligst om kost og vægtklasse med dine forældre eller værger og med din træner.",
+  "seasonTitle": "Sæsontips",
+  "season": {
+   "winter": "Om vinteren findes der ofte kål, gulerødder, rødbeder, knoldselleri, græskar og lagrede æbler.",
+   "spring": "Om foråret findes der ofte spinat, radiser og de første regionale salater.",
+   "summer": "Om sommeren findes der ofte tomater, peberfrugter, squash, agurker og bær.",
+   "autumn": "Om efteråret findes der ofte græskar, æbler, pærer, kål, rødbeder og svampe."
+  },
+  "seasonNote": "Hvad der er tilgængeligt, kan variere fra butik til butik eller marked til marked.",
+  "importantTitle": "Vigtige bemærkninger",
+  "important": [
+   "Denne plan er en generel skabelon og ikke medicinsk eller individuel kostrådgivning.",
+   "Hvis du har en sygdom, alvorlige allergiske reaktioner, en spiseforstyrrelse, tager medicin eller har spørgsmål om din vægt, så spørg en læge eller en klinisk diætist.",
+   "Allergenoplysningerne er generelle for ingrediensen. Færdigpakkede produkter kan afvige: læs altid ingredienslisten. Krydskontaminering er ikke taget i betragtning.",
+   "Jordnødder og trænødder er separate allergengrupper. Kun de grupper, du har sat kryds ved, er udelukket.",
+   "Allergier og ting, du ikke kan lide, som er indtastet som fri tekst, blev kun sammenholdt med ingrediensernes navne.",
+   "Appen gemmer ikke dine oplysninger."
+  ],
+  "cycleRow": "Cyklus (skøn)",
+  "cycleTitle": "Cyklus og vægt",
+  "cycleGeneral": [
+   "Din vægt kan ændre sig gennem cyklussen, især på grund af væskeophobning i dagene før og i begyndelsen af din menstruation. Det er normalt og har intet med kropsfedt at gøre.",
+   "Ved sammenligninger skal du om muligt veje dig i en lignende cyklusfase. Hvis din vægt stiger i en kort periode, så spis eller drik ikke mindre på grund af det.",
+   "Dit sikre vægttab pr. uge ændrer sig ikke på grund af din cyklus."
+  ],
+  "cycleActive": [
+   "Ugeplanen markerer forventede menstruationsdage (\"Forv. mens.\") og dage med mulig væskeophobning (\"Evt. vand\"). Det er skøn: stress, træning eller sygdom kan forskyde din cyklus. Ved hormonel prævention eller en meget uregelmæssig cyklus er det bedre at undlade at indtaste cyklussen.",
+   "På forventede menstruationsdage indeholder frokost og aftensmad jernrige retter, hvor dine valg tillader det (markeret \"(Fe)\" i ugeplanen), fx med linser, kikærter, bønner, tofu, spinat eller magert oksekød. Kombiner dem med en C-vitaminkilde som peberfrugt, tomater eller appelsiner: det hjælper kroppen med at optage jern fra plantekost.",
+   "Hvis din menstruation er kraftig eller meget uregelmæssig, eller du hele tiden er træt eller mistænker jernmangel, så spørg en læge. Begynd ikke på jerntilskud på egen hånd."
+  ],
+  "cyclePeriodShort": "Forv. mens.",
+  "cycleWaterShort": "Evt. vand",
+  "missing": "Der findes ingen passende skabelon til dette måltid med dine valg. Søg venligst individuel rådgivning.",
+  "adult": "Voksen",
+  "teenLabel": "Teenager",
+  "inDays0": "i dag",
+  "inDays": {
+   "one": "om {n} dag",
+   "other": "om {n} dage"
+  },
+  "day": "Dag {n}",
+  "weekTitle": "Ugeplan – uge {k} af {n} ({from} – {to})",
+  "rate": "op til ca. {max} kg",
+  "rateExtra": "op til ca. {max} kg (uden træning: {base} kg)",
+  "cycleRowText": {
+   "one": "Sidste menstruation fra {date}, cykluslængde {len} dag",
+   "other": "Sidste menstruation fra {date}, cykluslængde {len} dage"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Havregryn",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Fuldkornsbrød",
+    "amt": "2 skiver"
+   },
+   "noodles": {
+    "name": "Fuldkornspasta",
+    "amt": "80 g (tørvægt)"
+   },
+   "rice": {
+    "name": "Ris",
+    "amt": "70 g (tørvægt)"
+   },
+   "millet": {
+    "name": "Hirse",
+    "amt": "60 g (tørvægt)"
+   },
+   "buckwheat": {
+    "name": "Boghvede",
+    "amt": "60 g (tørvægt)"
+   },
+   "potato": {
+    "name": "Kartofler",
+    "amt": "3 mellemstore"
+   },
+   "polenta": {
+    "name": "Polenta (majsmel)",
+    "amt": "60 g (tørvægt)"
+   },
+   "riceCakes": {
+    "name": "Riskager",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (tørvægt)"
+   },
+   "couscous": {
+    "name": "Fuldkornscouscous",
+    "amt": "70 g (tørvægt)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (tørvægt)"
+   },
+   "sweetPotato": {
+    "name": "Sød kartoffel",
+    "amt": "1 mellemstor"
+   },
+   "wrap": {
+    "name": "Fuldkornswrap (tortilla)",
+    "amt": "1 stor"
+   },
+   "milk": {
+    "name": "Mælk",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Naturel yoghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Magert kvark (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Hård ost (fx Bergkäse)",
+    "amt": "2 skiver (ca. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Havredrik",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojayoghurt (usødet)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ kugle (ca. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Æg",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kyllingebryst",
+    "amt": "1 portion (på størrelse med en håndflade, ca. 120 g)"
+   },
+   "turkey": {
+    "name": "Kalkunbryst",
+    "amt": "1 portion (på størrelse med en håndflade, ca. 120 g)"
+   },
+   "beef": {
+    "name": "Magert oksekød",
+    "amt": "1 portion (på størrelse med en håndflade, ca. 120 g)"
+   },
+   "ham": {
+    "name": "Skinke",
+    "amt": "3 skiver"
+   },
+   "salmon": {
+    "name": "Laks",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "trout": {
+    "name": "Ørred",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "cod": {
+    "name": "Torsk",
+    "amt": "1 filet (ca. 120 g)"
+   },
+   "tuna": {
+    "name": "Tun (på dåse, i vand)",
+    "amt": "1 lille dåse (ca. 80 g)"
+   },
+   "lentils": {
+    "name": "Linser",
+    "amt": "70 g (tørvægt)"
+   },
+   "chickpeas": {
+    "name": "Kikærter",
+    "amt": "100 g (kogte)"
+   },
+   "kidney": {
+    "name": "Kidneybønner",
+    "amt": "80 g (kogte)"
+   },
+   "blackBeans": {
+    "name": "Sorte bønner",
+    "amt": "80 g (kogte)"
+   },
+   "peas": {
+    "name": "Grønne ærter",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 spsk."
+   },
+   "peanutButter": {
+    "name": "Jordnøddesmør",
+    "amt": "1 spsk."
+   },
+   "walnuts": {
+    "name": "Valnødder",
+    "amt": "1 lille håndfuld"
+   },
+   "almonds": {
+    "name": "Mandler",
+    "amt": "1 lille håndfuld"
+   },
+   "cashews": {
+    "name": "Cashewnødder",
+    "amt": "1 lille håndfuld"
+   },
+   "pumpkinSeeds": {
+    "name": "Græskarkerner",
+    "amt": "1 spsk."
+   },
+   "apple": {
+    "name": "Æble",
+    "amt": "1 helt"
+   },
+   "pear": {
+    "name": "Pære",
+    "amt": "1 hel"
+   },
+   "banana": {
+    "name": "Banan",
+    "amt": "1 hel"
+   },
+   "orange": {
+    "name": "Appelsin",
+    "amt": "1 hel"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dadler",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Bær (friske eller frosne)",
+    "amt": "1 stor håndfuld"
+   },
+   "carrot": {
+    "name": "Gulerødder",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido-græskar",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kål",
+    "amt": "2 næver"
+   },
+   "spinach": {
+    "name": "Spinat",
+    "amt": "1 stor håndfuld"
+   },
+   "broccoli": {
+    "name": "Broccoli",
+    "amt": "2 næver"
+   },
+   "tomato": {
+    "name": "Tomater",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avocado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Aubergine",
+    "amt": "1 lille"
+   },
+   "olives": {
+    "name": "Oliven",
+    "amt": "1 lille håndfuld"
+   },
+   "cucumber": {
+    "name": "Agurk",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Peberfrugt",
+    "amt": "1 hel"
+   },
+   "zucchini": {
+    "name": "Squash",
+    "amt": "1 lille"
+   },
+   "mushrooms": {
+    "name": "Champignon",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Rødbeder",
+    "amt": "2 små"
+   },
+   "salad": {
+    "name": "Bladsalat",
+    "amt": "1 stor portion"
+   },
+   "celeriac": {
+    "name": "Knoldselleri",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapsolie",
+    "amt": "1 spsk."
+   },
+   "oliveOil": {
+    "name": "Olivenolie",
+    "amt": "1 spsk."
+   },
+   "pumpkinOil": {
+    "name": "Steirisk græskarkerneolie",
+    "amt": "1 tsk."
+   },
+   "honey": {
+    "name": "Honning",
+    "amt": "1 tsk."
+   }
+  },
+  "dishes": {
+   "b1": "Havregrød med mælk, æble og valnødder",
+   "b2": "Havregrød med havredrik, banan og græskarkerner",
+   "b3": "Skyrskål med bær, græskarkerner og honning",
+   "b4": "Fuldkornsbrød med æg, tomat og agurk",
+   "b5": "Fuldkornsbrød med kvark, peberfrugt og agurk",
+   "b6": "Hirsegrød med pære og græskarkerner",
+   "b7": "Sojayoghurt med banan, bær og græskarkerner",
+   "b8": "Røræg med peberfrugt og stegte kartofler",
+   "b9": "Hirsegrød med mandler og æble",
+   "b10": "Skyr med mango, kiwi og havregryn",
+   "b11": "Fuldkornsbrød med avocado og æg",
+   "b12": "Havregrød med mango og cashewnødder",
+   "b13": "Quinoagrød med havredrik, kiwi og mandler",
+   "s1": "Æble med valnødder",
+   "s2": "Fuldkornsbrød med jordnøddesmør og banan",
+   "s3": "Naturel yoghurt med bær",
+   "s4": "Gulerods- og agurkestave med hummus",
+   "s5": "Pære med græskarkerner",
+   "s6": "Magert kvark med bær og honning",
+   "s7": "Riskager med banan",
+   "s8": "Hårdkogte æg med tomater",
+   "s9": "Appelsin med mandler",
+   "s10": "Sojayoghurt med banan",
+   "s11": "Æble med græskarkerner",
+   "s12": "Skyr med mango",
+   "s13": "Dadler med mandler",
+   "s14": "Mozzarella med tomater",
+   "s15": "Fuldkornsbrød med avocado",
+   "s16": "Mango med cashewnødder",
+   "s17": "Kiwi med naturel yoghurt",
+   "t1": "Riskager med honning og banan",
+   "t2": "Skyr med havregryn og bær",
+   "t3": "Fuldkornsbrød med kvark og banan",
+   "t4": "Riskager med jordnøddesmør og banan",
+   "t5": "Sojayoghurt med havregryn og banan",
+   "t6": "Hirsegrød med banan",
+   "t7": "Ris- og frugtskål med bær og banan",
+   "t8": "Naturel yoghurt med havregryn og æble",
+   "t9": "Dadler med banan og mandler",
+   "t10": "Fuldkornswrap med jordnøddesmør og banan",
+   "l1": "Kyllingebryst med ris og broccoli",
+   "l2": "Linsegryde med gulerødder, kartofler og knoldselleri",
+   "l3": "Laks med persillekartofler og spinat",
+   "l4": "Fuldkornspasta med tomatsauce og kalkunstrimler",
+   "l5": "Kikærte- og grøntsagspande med hirse",
+   "l6": "Tofu- og grøntsagswok med ris",
+   "l7": "Ørred med kartofler og kålsalat",
+   "l8": "Magert oksekød med boghvede og grøntsager",
+   "l9": "Grøntsagsomelet med salat og fuldkornsbrød",
+   "l10": "Tun- og bønnesalat med fuldkornsbrød",
+   "l11": "Quinoaskål med avocado, kikærter og tomater",
+   "l12": "Kyllingebryst med couscous og aubergine-peberfrugtgrøntsager",
+   "l13": "Torsk med sød kartoffel og broccoli",
+   "l14": "Fuldkornswrap med kalkunbryst, salat og avocado",
+   "l15": "Græsk salat med feta, oliven og fuldkornsbrød",
+   "l16": "Ris med sorte bønner, peberfrugt og avocado",
+   "d1": "Hokkaido-græskarsuppe med græskarkerneolie og fuldkornsbrød",
+   "d2": "Grøntsagspande med æg og kartofler",
+   "d3": "Kyllingebryst med ovnbagte grøntsager og kartofler",
+   "d4": "Fuldkornspasta med spinat og kvark",
+   "d5": "Laks-, grøntsags- og risret på pande",
+   "d6": "Tofu- og græskarcurry med ris",
+   "d7": "Kartoffelsalat med æg, agurk og bladsalat",
+   "d8": "Fuldkornsbrød med skinke, ost og salat",
+   "d9": "Kikærte- og spinatgryde med ris",
+   "d10": "Kalkunbryst med polenta og grøntsager",
+   "d11": "Sød kartoffel- og linsecurry med spinat",
+   "d12": "Fuldkornspasta med aubergine, tomater og mozzarella",
+   "d13": "Laks med quinoa og grønne ærter",
+   "d14": "Bulgur- og grøntsagspande med æg",
+   "d15": "Tofu- og riskål med avocado og gulerødder"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 skive",
+   "o3": "½",
+   "o4": "50 g (tørvægt)",
+   "o5": "1 lille",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (kornsorter)",
+   "crustaceans": "Krebsdyr",
+   "eggs": "Æg",
+   "fish": "Fisk",
+   "peanuts": "Jordnødder",
+   "soy": "Soja",
+   "milk": "Mælk",
+   "nuts": "Trænødder",
+   "celery": "Selleri",
+   "mustard": "Sennep",
+   "sesame": "Sesam",
+   "sulphites": "Sulfitter",
+   "lupin": "Lupin",
+   "molluscs": "Bløddyr"
+  },
+  "slots": {
+   "breakfast": "Morgenmad",
+   "snack1": "Formiddagsmad",
+   "lunch": "Frokost",
+   "snack2": "Eftermiddagsmad (omkring træning)",
+   "dinner": "Aftensmad",
+   "training": "Omkring træning (på træningsdage)"
+  }
+ }
+}

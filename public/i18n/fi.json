@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "fi",
+  "name": "Suomi",
+  "flag": "fi",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Su",
+  "Ma",
+  "Ti",
+  "Ke",
+  "To",
+  "Pe",
+  "La"
+ ],
+ "ui": {
+  "title": "Kilpailuruokavalion suunnittelija",
+  "intro": "Syötä painosi, kilpailun päivämäärä ja tavoitepainosi. Saat PDF-tiedostona yleisen, tasapainoisen ruokavaliomallin – ilman paastoa, ilman nesteiden rajoittamista ja ilman äärimmäisiä dieettejä.",
+  "privacy": "Syöttämiäsi tietoja ei tallenneta.",
+  "hBasics": "Tietosi",
+  "age": "Ikäryhmä",
+  "ageEmpty": "Valitse",
+  "teen": "Nuori (alle 18-vuotias)",
+  "adult": "Aikuinen (18 vuotta täyttänyt)",
+  "sex": "Sukupuoli",
+  "sexNone": "En halua kertoa",
+  "male": "Mies",
+  "female": "Nainen",
+  "hCycle": "Kuukautiskierto (valinnainen)",
+  "hintCycle": "Valinnainen. Syötä viimeisten kuukautistesi ensimmäinen päivä ja kiertosi pituus. Suunnitelmaan merkitään odotetut kuukautispäivät ja päivät, jolloin elimistöön voi kertyä nestettä, ja kuukautispäivinä käytetään runsasrautaisia aterioita. Turvallinen painonpudotuksesi ei muutu tämän vuoksi. Jos käytät hormonaalista ehkäisyä tai kiertosi on hyvin epäsäännöllinen, jätä kentät tyhjiksi. Mitään ei tallenneta.",
+  "lastPeriod": "Viimeisten kuukautisten ensimmäinen päivä",
+  "cycleLen": "Kierron pituus (päiviä)",
+  "tagPeriod": "Kuukaut. odot.",
+  "tagWater": "Nestettä mahd.",
+  "ironTag": "runsasrautainen",
+  "errCycle": "Tarkista kuukautiskierto: kuukautisten alku tänään tai enintään 120 päivää sitten, kierron pituus 21–40 päivää.",
+  "date": "Kilpailun päivämäärä",
+  "current": "Paino tänään (kg)",
+  "target": "Tavoitepaino / painoluokka (kg)",
+  "hTraining": "Harjoittelusi",
+  "hintTraining": "Kuinka monta tuntia viikossa harjoittelet ja kuinka rasittavaa se keskimäärin on? Mitä enemmän harjoittelet, sitä enemmän energiaa kuluu – suunnitelma mukautetaan siihen.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kestävyys / kardio",
+   "strength": "Voimaharjoittelu",
+   "other": "Muu (esim. pyöräily, venyttely)"
+  },
+  "classes": {
+   "high": "Kova teho",
+   "mid": "Keskiteho",
+   "low": "Matala teho"
+  },
+  "hours": "Tuntia / viikko",
+  "effort": "Rasitus",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "erittäin kevyt",
+   "erittäin kevyt",
+   "kevyt",
+   "kevyt",
+   "kohtalainen",
+   "kohtalainen",
+   "raskas",
+   "raskas",
+   "erittäin raskas",
+   "maksimaalinen"
+  ],
+  "tiers": {
+   "none": "harjoittelua ei syötetty",
+   "light": "kevyt",
+   "moderate": "kohtalainen",
+   "high": "korkea",
+   "veryHigh": "erittäin korkea"
+  },
+  "tierLabel": "Harjoituskuormitus",
+  "rateLabel": "Painonpudotus enintään viikossa",
+  "errTraining": "Tarkista harjoitustuntisi (enintään 40 tuntia viikossa yhteensä).",
+  "weighIn": "Punnitus",
+  "wiBefore": "Kilpailua edeltävänä päivänä",
+  "wiSame": "Kilpailupäivänä",
+  "trainingDays": "Harjoituspäiviä / viikko",
+  "hProgress": "Edistymisen tarkistus",
+  "hintProgress": "Noin viikon kuluttua: syötä lähtöpainosi ja aloituspäivä sekä täytä yllä tämän päivän paino, tavoitepaino, kilpailun päivämäärä ja harjoittelu. Mitään ei tallenneta.",
+  "startKg": "Lähtöpaino (kg)",
+  "startDate": "Suunnitelman aloituspäivä",
+  "progressBtn": "Tarkista edistyminen",
+  "progLost": "Pudotettu tähän mennessä",
+  "progRate": "Vauhti viikossa",
+  "progMax": "Turvallinen enimmäismäärä viikossa",
+  "progPlanned": "Suunniteltu tähän mennessä",
+  "errProgress": "Syötä lähtöpaino ja aloituspäivä (tänään tai aiemmin).",
+  "hFood": "Ruokavalio",
+  "diet": "Ruokavalio",
+  "diets": {
+   "omnivore": "Kaikki",
+   "pescatarian": "Pescovegetaristi (kalaa, ei lihaa)",
+   "vegetarian": "Kasvisruoka",
+   "vegan": "Vegaaninen",
+   "halal": "Ei sianlihaa (halal-suuntautunut)"
+  },
+  "allergens": "Allergiat (EU:n allergeenit)",
+  "hintAllergens": "Maapähkinät ja pähkinät ovat erillisiä ryhmiä. Valitse molemmat, jos sinun täytyy välttää molempia.",
+  "lactose": "Laktoosi-intoleranssi",
+  "other": "Muut allergiat / intoleranssit (erota pilkulla)",
+  "dislikes": "Ruoat, joista en pidä (erota pilkulla)",
+  "submit": "Luo suunnitelma",
+  "working": "Odota hetki …",
+  "daysLeft": "Päiviä kilpailuun",
+  "toGo": "Ero tavoitteeseen",
+  "kgUnit": "kg",
+  "previewTitle": "Esikatselu: esimerkkipäivä",
+  "weekMenuTitle": "Viikkokohtaiset ruokalistat kilpailuun asti",
+  "weekMenuHint": "Jokaiselle kilpailuun asti jäävälle viikolle on oma ruokalista. Valitse viikko. Kaikkien viikkojen täydellinen ruokalista on PDF-tiedostossa.",
+  "restSnack": "Lepopäivä – ei ylimääräistä välipalaa",
+  "trainDay": "Harjoitus",
+  "restDay": "Lepopäivä",
+  "pdf": "Lataa PDF",
+  "contains": "Sisältää:",
+  "noOption": "Valinnoillasi ei ole tälle aterialle sopivaa mallia. Hanki yksilöllistä neuvontaa.",
+  "errAge": "Valitse ikäryhmä.",
+  "errNum": "Syötä kelvolliset painot (30–200 kg).",
+  "errDate": "Valitse kelvollinen päivämäärä.",
+  "errNet": "Yhteys epäonnistui. Yritä uudelleen.",
+  "privacyApp": "Syöttämiäsi tietoja ei tallenneta palvelimellemme. Tallennetut suunnitelmat säilyvät laitteellasi, eivät meillä.",
+  "save": "Tallenna suunnitelma tälle laitteelle",
+  "saved": "Tallennettu tälle laitteelle.",
+  "hHistory": "Tallennetut suunnitelmat",
+  "hintHistory": "Tallennettu laitteellesi, ei palvelimellemme. Laitteen asetuksista riippuen laitteen varmuuskopiot (esim. iCloud) voivat sisältää nämä tiedot. Tallennettu suunnitelma sisältää syöttämäsi tiedot (esim. paino, allergiat, kuukautiskierto, jos syötit sen). Suunnitelman avaaminen laskee sen uudelleen (internetyhteys tarvitaan). Jos et tallenna, laitteelle ei jää mitään.",
+  "noPlans": "Tallennettuja suunnitelmia ei ole vielä.",
+  "open": "Avaa",
+  "del": "Poista",
+  "clearAll": "Poista kaikki tallennetut suunnitelmat",
+  "confirmDel": "Poistetaanko tämä tallennettu suunnitelma?",
+  "confirmClear": "Poistetaanko kaikki tälle laitteelle tallennetut suunnitelmat?",
+  "savedOn": "Tallennettu",
+  "toTarget": "Tavoite",
+  "foot": "Yleinen malli, ei lääketieteellistä eikä yksilöllistä ravitsemusneuvontaa. Jos sinulla on sairaus, vaikeita allergioita tai kysyttävää painostasi, kysy neuvoa lääkäriltä tai laillistetulta ravitsemusterapeutilta. Allergeenitiedot ovat yleisiä raaka-aineelle; lue pakattujen tuotteiden ainesosaluettelo aina.",
+  "trainingTotal": "Harjoittelu yhteensä: {h} tuntia viikossa",
+  "rate": "enintään noin {max} kg",
+  "rateExtra": "enintään noin {max} kg (ilman harjoitteluasi: {base} kg)",
+  "weekLabel": "Viikko {k} / {n} ({from} – {to})",
+  "dUnit": {
+   "one": " päivä",
+   "other": " päivää"
+  }
+ },
+ "msg": {
+  "invalid": "Tarkista syöttämäsi tiedot.",
+  "pastDate": "Kilpailun päivämäärä on menneisyydessä.",
+  "tooFar": "Kilpailun päivämäärä on liian kaukana (enintään 400 päivää).",
+  "blockedTotal": "Tälle tavoitepainolle ei luoda suunnitelmaa: tarvittava painonpudotus on liian suuri saavutettavaksi turvallisesti. Keskustele valmentajasi kanssa siitä, sopisiko jokin toinen painoluokka sinulle paremmin.",
+  "blockedTime": "Tälle tavoitepainolle ei luoda suunnitelmaa: tarvittavaa painonpudotusta ei voi saavuttaa turvallisesti jäljellä olevassa ajassa. Keskustele valmentajasi kanssa toisesta painoluokasta tai myöhemmästä kilpailusta.",
+  "maintain": "Tavoitepainosi on nykyisen painosi tasolla tai sitä suurempi. Sinun ei tarvitse pudottaa painoa – suunnitelma tukee sinua tasapainoisella urheiluravitsemuksella.",
+  "ok": "Tavoitteesi on varovaisella alueella. Suunnitelma on yleinen malli ilman paastoa tai nesteiden rajoittamista.",
+  "warn": {
+   "highLossHighLoad": "Varoitus: paljon harjoittelua yhdessä rajan lähellä olevan painonpudotuksen kanssa lisää riskiä syödä liian vähän energiatarpeeseesi nähden. Syö riittävästi harjoitusten ympärillä ja keskustele valmentajasi kanssa siitä, onko tavoite realistinen.",
+   "cycleWeighIn": "Kuukautiskierto: punnituksesi tai kilpailusi osuu todennäköisesti vaiheeseen, jossa painosi voi olla hieman korkeampi nesteen kertymisen vuoksi. Tämä on normaalia, eikä se ole syy syödä tai juoda vähemmän. Keskustele valmentajasi kanssa ajoissa (esim. painoluokasta ja ajoituksesta). Ennuste on vain arvio.",
+   "cycleFar": "Kuukautiskierto: punnitus ja kilpailu ovat liian kaukana, jotta kiertoa voisi ennustaa järkevästi. Luo suunnitelma uudelleen, kun päivämäärä on lähempänä ja olet syöttänyt tuoreemmat kuukautiset.",
+   "taper": "Kilpailuviikko: oletamme, että kevennät harjoittelua, joten ilmoittamasi harjoitustunnit lasketaan vain osittain."
+  },
+  "progress": {
+   "tooEarly": "Edistymisen tarkistukseen on liian aikaista. Punnitse itsesi uudelleen vähintään muutaman päivän kuluttua aloituspäivästä.",
+   "reached": "Olet saavuttanut tavoitepainosi. Pidä se tasapainoisella syömisellä – älä pudota enempää.",
+   "tooFast": "Pudotat painoa nopeammin kuin on turvallista. Syö enemmän, erityisesti harjoitusten ympärillä, äläkä pudota enempää, ennen kuin olet puhunut valmentajasi kanssa.",
+   "notReachable": "Tavoitepainoa ei enää voi saavuttaa turvallisesti jäljellä olevassa ajassa. Keskustele valmentajasi kanssa toisesta painoluokasta tai myöhemmästä kilpailusta.",
+   "cycleHigh": "Kuukautiskierto: tämän päivän paino on todennäköisesti hieman korkeampi nesteen kertymisen vuoksi. Vertaa arvoa samankaltaisen kiertovaiheen arvoon ennen kuin muutat mitään – äläkä syö sen vuoksi vähemmän.",
+   "cycleLow": "Kuukautiskierto: lähtöpainosi on todennäköisesti punnittu vaiheessa, jossa kehossa oli enemmän vettä. Osa pudotuksesta voi olla vettä, joten todellinen edistyminen on todennäköisesti pienempi.",
+   "behind": "Olet hieman jäljessä suunnitelmasta. Se on okei: älä vähennä ruokaa, pysy aterioissa ja tarkista uudelleen ensi viikolla.",
+   "onTrack": "Olet aikataulussa ja turvallisella alueella. Jatka samaan malliin."
+  },
+  "noOption": "Valinnoillasi ei ole tälle aterialle sopivaa mallia. Hanki yksilöllistä neuvontaa ravitsemusalan ammattilaiselta."
+ },
+ "pdf": {
+  "title": "Kilpailuruokavaliosuunnitelma",
+  "subtitle": "Yleinen urheiluravitsemuksen malli",
+  "summary": "Tietosi",
+  "competition": "Kilpailu",
+  "weightToday": "Paino tänään",
+  "targetWeight": "Tavoitepaino",
+  "diet": "Ruokavalio",
+  "dietNames": {
+   "omnivore": "Kaikki",
+   "pescatarian": "Pescovegetaristi",
+   "vegetarian": "Kasvisruoka",
+   "vegan": "Vegaaninen",
+   "halal": "Ei sianlihaa (halal-suuntautunut)"
+  },
+  "allergies": "Allergiat / intoleranssit",
+  "lactose": "Laktoosi-intoleranssi",
+  "dislikes": "Inhokit",
+  "none": "ei ilmoitettu",
+  "howTitle": "Näin suunnitelma toimii",
+  "how": [
+   "Lautasmalli: noin puolet kasviksia tai hedelmiä, neljännes hiilihydraatteja (esim. täysjyvätuotteet, peruna, riisi, hirssi), neljännes proteiinia.",
+   "3 pääateriaa ja 2 välipalaa. Älä jätä aterioita väliin.",
+   "Juo vettä tai sokeroimatonta teetä koko päivän ajan. Älä rajoita nesteitä.",
+   "Harjoituksen ympärillä: kevyt, hiilihydraattipitoinen välipala (esim. banaani, riisikakut) noin 1–2 tuntia ennen, sen jälkeen proteiinia ja hiilihydraatteja.",
+   "Älä kokeile uusia ruokia kilpailuviikolla.",
+   "Määrät ovat kotitaloudessa käytettäviä mittoja ja summittaisia ohjeita, eivät yksilöllisiä tavoitteita."
+  ],
+  "dayPlan": "Päiväsuunnitelma – esimerkkipäivä",
+  "contains": "Sisältää:",
+  "weekPlan": "Viikkosuunnitelma",
+  "pageWord": "Sivu",
+  "slotsShort": {
+   "breakfast": "Aamiainen",
+   "snack1": "Aamupäivän välipala",
+   "lunch": "Lounas",
+   "snack2": "Iltapäivän välipala",
+   "training": "Harjoituksen ympärillä",
+   "dinner": "Päivällinen"
+  },
+  "trainingDaysRow": "Harjoituspäiviä viikossa",
+  "weighInRow": "Punnitus",
+  "weighIn": {
+   "dayBefore": "kilpailua edeltävänä päivänä",
+   "sameDay": "kilpailupäivänä"
+  },
+  "warnTitle": "Huomio",
+  "trainShort": "Harjoitus",
+  "restShort": "Lepopäivä",
+  "restCell": "Lepopäivä – ei ylimääräistä välipalaa",
+  "checkTitle": "Viikoittaiset tarkistuspisteet",
+  "checkIntro": "Punnitse itsesi kerran viikossa samaan aikaan (esim. aamulla heräämisen jälkeen). Jos olet rajan ”ei alle” alapuolella, pudotat painoa liian nopeasti: syö enemmän ja puhu valmentajasi kanssa. Verkossa voit tehdä edistymisen tarkistuksen lähtöpainollasi ja aloituspäivällä.",
+  "checkCols": [
+   "Päivä",
+   "Suunnitelman paino",
+   "Ei alle"
+  ],
+  "countTitle": "Viimeiset päivät ennen punnitusta ja kilpailua",
+  "countIntro": "Ei uusia ruokia, ei paastoa, ei nesteiden rajoittamista. Syö ja juo niin kuin harjoituksista tiedät.",
+  "countTexts": {
+   "normal": "Syö kuten tavallisesti: 3 ateriaa ja välipalat, vettä tai sokeroimatonta teetä janon mukaan. Vain tuttuja ruokia, älä kokeile mitään uutta.",
+   "dayBefore": "Tutut, hyvin sulavat ateriat, jotka sisältävät runsaasti hiilihydraatteja (esim. riisi, pasta, peruna, leipä), kohtalaisesti proteiinia ja eivät ole liian rasvaisia. Juo normaalisti. Älä syö illalla liian myöhään tai liian raskaasti.",
+   "weighInDay": "Ennen punnitusta: tavallinen aamiaisesi, juo normaalisti. Punnituksen jälkeen: syö ja juo heti (hiilihydraatteja, hieman proteiinia, vettä) ja jatka syömistä säännöllisesti koko päivän.",
+   "competition": "Tavallinen aamiaisesi noin 3–4 tuntia ennen ensimmäistä ottelua. Otteluiden välillä pieniä, helposti sulavia hiilihydraattipitoisia välipaloja (esim. banaani, riisikakut) ja vettä. Sen jälkeen proteiinia ja hiilihydraatteja.",
+   "weighInAndCompetition": "Tavallinen aamiaisesi hyvissä ajoin, juo normaalisti – mistään ei tarvitse luopua. Punnituksen jälkeen syö ja juo (banaani, riisikakut, vettä). Otteluiden välillä pieniä hiilihydraattivälipaloja ja vettä, sen jälkeen proteiinia ja hiilihydraatteja."
+  },
+  "countNames": {
+   "normal": "Tavallinen päivä",
+   "dayBefore": "Punnitusta edeltävä päivä",
+   "weighInDay": "Punnituspäivä",
+   "competition": "Kilpailupäivä",
+   "weighInAndCompetition": "Punnitus- ja kilpailupäivä"
+  },
+  "fightWeekTitle": "Kilpailuviikko",
+  "trainingRow": "Harjoittelu viikossa",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Voima",
+   "other": "Muu"
+  },
+  "effortShort": "rasitus",
+  "hoursShort": "h",
+  "loadRow": "Harjoituskuormitus",
+  "tiers": {
+   "none": "harjoittelua ei syötetty",
+   "light": "kevyt",
+   "moderate": "kohtalainen",
+   "high": "korkea",
+   "veryHigh": "erittäin korkea"
+  },
+  "rateRow": "Painonpudotus enint. viikossa",
+  "trainingTitle": "Harjoittelu ja ruokavalio",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Harjoittelusi on melko kevyttä. Suunnitelma pysyy perusmallissa."
+   ],
+   "moderate": [
+    "Ylimääräinen välipala harjoituspäivinä: kevyt ja hiilihydraattipitoinen, noin 1–2 tuntia ennen harjoitusta tai sen jälkeen. Lepopäivinä voit jättää sen pois."
+   ],
+   "high": [
+    "Ylimääräinen välipala harjoituspäivinä: hiilihydraattipitoinen, ennen harjoitusta tai sen jälkeen. Lepopäivinä voit jättää sen pois.",
+    "Harjoittelusi kuluttaa paljon energiaa. Lisää harjoituspäivinä lounaalle ja päivälliselle yksi ylimääräinen annos hiilihydraatteja (esim. riisi, peruna, täysjyväleipä) äläkä jätä yhtään ateriaa väliin."
+   ],
+   "veryHigh": [
+    "Ylimääräinen välipala harjoituspäivinä: hiilihydraattipitoinen, ennen harjoitusta tai sen jälkeen. Lepopäivinä voit jättää sen pois.",
+    "Harjoittelusi kuluttaa erittäin paljon energiaa. Lisää harjoituspäivinä lounaalle ja päivälliselle yksi ylimääräinen annos hiilihydraatteja äläkä jätä yhtään ateriaa väliin. Näin suurella harjoitusmäärällä painonpudotus on järkevää vain valmentajan ja laillistetun ravitsemusterapeutin tuella."
+   ]
+  },
+  "trainingPace": "Osa painonpudotuksestasi tulee harjoittelusta, minkä vuoksi hieman nopeampi viikkovauhti on mahdollinen. Se ei tarkoita, että sinun pitäisi syödä vähemmän. Älä vähennä aterioita harjoitusten ympärillä.",
+  "trainingWarn": "Energiansaannin puutteen varoitusmerkkejä: jatkuva väsymys, suorituskyvyn lasku, usein toistuvat infektiot tai vammat, heitehuimaus, vilunväristykset, keskittymisvaikeudet, kuukautisten poisjääminen. Jos huomaat näitä, puhu valmentajasi ja lääkärin kanssa ja lopeta painonpudotus.",
+  "limited": "Valinnoillasi on tarjolla vähemmän vaihtoehtoja, joten ruokalajit toistuvat.",
+  "notRecommendedTitle": "Ei suositella",
+  "notRecommended": "Paastoaminen, nesteiden rajoittaminen, sauna tai hikoiluasut, laksatiivit tai nesteenpoistolääkkeet, laihdutuspillerit ja äärimmäiset dieetit. Ne ovat vaarallisia ja voivat heikentää suorituskykyäsi ja terveyttäsi.",
+  "teenTitle": "Nuorille",
+  "teen": "Olet vielä kasvamassa ja tarvitset riittävästi energiaa. Keskustele ruokavaliosta ja painoluokasta vanhempiesi tai huoltajiesi sekä valmentajasi kanssa.",
+  "seasonTitle": "Vuodenaikavinkit",
+  "season": {
+   "winter": "Talvella on usein tarjolla kaalia, porkkanaa, punajuurta, juuriselleriä, kurpitsaa ja varastoituja omenoita.",
+   "spring": "Keväällä on usein tarjolla pinaattia, retiisiä ja ensimmäisiä kotimaisia salaatteja.",
+   "summer": "Kesällä on usein tarjolla tomaatteja, paprikaa, kesäkurpitsaa, kurkkua ja marjoja.",
+   "autumn": "Syksyllä on usein tarjolla kurpitsaa, omenoita, päärynöitä, kaalia, punajuurta ja sieniä."
+  },
+  "seasonNote": "Saatavuus voi vaihdella kaupan tai torin mukaan.",
+  "importantTitle": "Tärkeitä huomautuksia",
+  "important": [
+   "Tämä suunnitelma on yleinen malli, ei lääketieteellistä eikä yksilöllistä ravitsemusneuvontaa.",
+   "Jos sinulla on sairaus, vaikeita allergisia reaktioita tai syömishäiriö, käytät lääkkeitä tai sinulla on kysyttävää painostasi, kysy neuvoa lääkäriltä tai laillistetulta ravitsemusterapeutilta.",
+   "Allergeenitiedot ovat yleisiä raaka-aineelle. Pakatut tuotteet voivat poiketa: lue aina ainesosaluettelo. Ristikontaminaatiota ei ole otettu huomioon.",
+   "Maapähkinät ja pähkinät ovat erillisiä allergeeniryhmiä. Vain valitsemasi ryhmät on jätetty pois.",
+   "Vapaana tekstinä syötettyjä allergioita ja inhokkeja verrattiin vain raaka-aineiden nimiin.",
+   "Sovellus ei tallenna syöttämiäsi tietoja."
+  ],
+  "cycleRow": "Kuukautiskierto (arvio)",
+  "cycleTitle": "Kuukautiskierto ja paino",
+  "cycleGeneral": [
+   "Painosi voi vaihdella kuukautiskierron aikana, pääasiassa nesteen kertymisen vuoksi ennen kuukautisia ja niiden alussa. Tämä on normaalia, eikä sillä ole mitään tekemistä kehon rasvan kanssa.",
+   "Punnitse itsesi vertailua varten mahdollisuuksien mukaan samankaltaisessa kiertovaiheessa. Jos painosi nousee hetkeksi, älä syö tai juo sen vuoksi vähemmän.",
+   "Turvallinen painonpudotuksesi viikossa ei muutu kuukautiskierron vuoksi."
+  ],
+  "cycleActive": [
+   "Viikkosuunnitelmaan on merkitty odotetut kuukautispäivät (”Kuukaut. odot.”) ja päivät, jolloin elimistöön voi kertyä nestettä (”Nestettä mahd.”). Nämä ovat arvioita: stressi, harjoittelu tai sairaus voivat siirtää kiertoasi. Hormonaalisen ehkäisyn tai hyvin epäsäännöllisen kierron kanssa on parempi jättää kuukautiskierto syöttämättä.",
+   "Odotettuina kuukautispäivinä lounas ja päivällinen sisältävät runsasrautaisia aterioita, jos valintasi sen sallivat (merkitty viikkosuunnitelmassa ”(Fe)”), esim. linsseillä, kikherneillä, pavuilla, tofulla, pinaatilla tai vähärasvaisella naudanlihalla. Yhdistä ne C-vitamiinin lähteeseen, kuten paprikaan, tomaattiin tai appelsiiniin: se auttaa kehoa imeyttämään rautaa kasviperäisistä ruoista.",
+   "Jos kuukautisesi ovat runsaat tai hyvin epäsäännölliset tai olet jatkuvasti väsynyt tai epäilet raudanpuutetta, kysy neuvoa lääkäriltä. Älä aloita rautavalmisteiden käyttöä omin päin."
+  ],
+  "cyclePeriodShort": "Kuukaut. odot.",
+  "cycleWaterShort": "Nestettä mahd.",
+  "missing": "Valinnoillasi ei ole tälle aterialle sopivaa mallia. Hanki yksilöllistä neuvontaa.",
+  "adult": "Aikuinen",
+  "teenLabel": "Nuori",
+  "inDays0": "tänään",
+  "inDays": {
+   "one": "{n} päivän päästä",
+   "other": "{n} päivän päästä"
+  },
+  "day": "Päivä {n}",
+  "weekTitle": "Viikkosuunnitelma – viikko {k} / {n} ({from} – {to})",
+  "rate": "enintään noin {max} kg",
+  "rateExtra": "enintään noin {max} kg (ilman harjoittelua: {base} kg)",
+  "cycleRowText": {
+   "one": "Viimeiset kuukautiset alkoivat {date}, kierron pituus {len} päivä",
+   "other": "Viimeiset kuukautiset alkoivat {date}, kierron pituus {len} päivää"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Kaurahiutaleet",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Täysjyväleipä",
+    "amt": "2 viipaletta"
+   },
+   "noodles": {
+    "name": "Täysjyväpasta",
+    "amt": "80 g (kuivapainona)"
+   },
+   "rice": {
+    "name": "Riisi",
+    "amt": "70 g (kuivapainona)"
+   },
+   "millet": {
+    "name": "Hirssi",
+    "amt": "60 g (kuivapainona)"
+   },
+   "buckwheat": {
+    "name": "Tattari",
+    "amt": "60 g (kuivapainona)"
+   },
+   "potato": {
+    "name": "Peruna",
+    "amt": "3 keskikokoista"
+   },
+   "polenta": {
+    "name": "Polenta (maissijauho)",
+    "amt": "60 g (kuivapainona)"
+   },
+   "riceCakes": {
+    "name": "Riisikakut",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kvinoa",
+    "amt": "60 g (kuivapainona)"
+   },
+   "couscous": {
+    "name": "Täysjyväkuskus",
+    "amt": "70 g (kuivapainona)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (kuivapainona)"
+   },
+   "sweetPotato": {
+    "name": "Bataatti",
+    "amt": "1 keskikokoinen"
+   },
+   "wrap": {
+    "name": "Täysjyvätortilla (wrap)",
+    "amt": "1 iso"
+   },
+   "milk": {
+    "name": "Maito",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Maustamaton jogurtti",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Vähärasvainen tuorejuusto (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Kovajuusto (esim. Bergkäse)",
+    "amt": "2 viipaletta (n. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Kaurajuoma",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Soijajogurtti (sokeroimaton)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ pallo (n. 60 g)"
+   },
+   "feta": {
+    "name": "Fetajuusto",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Kananmunat",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kananrintafilee",
+    "amt": "1 annos (kämmenen kokoinen, n. 120 g)"
+   },
+   "turkey": {
+    "name": "Kalkkunanrintafilee",
+    "amt": "1 annos (kämmenen kokoinen, n. 120 g)"
+   },
+   "beef": {
+    "name": "Vähärasvainen naudanliha",
+    "amt": "1 annos (kämmenen kokoinen, n. 120 g)"
+   },
+   "ham": {
+    "name": "Kinkku",
+    "amt": "3 viipaletta"
+   },
+   "salmon": {
+    "name": "Lohi",
+    "amt": "1 file (n. 120 g)"
+   },
+   "trout": {
+    "name": "Kirjolohi",
+    "amt": "1 file (n. 120 g)"
+   },
+   "cod": {
+    "name": "Turska",
+    "amt": "1 file (n. 120 g)"
+   },
+   "tuna": {
+    "name": "Tonnikala (säilyke, vedessä)",
+    "amt": "1 pieni purkki (n. 80 g)"
+   },
+   "lentils": {
+    "name": "Linssit",
+    "amt": "70 g (kuivapainona)"
+   },
+   "chickpeas": {
+    "name": "Kikherneet",
+    "amt": "100 g (keitettyinä)"
+   },
+   "kidney": {
+    "name": "Kidneypavut",
+    "amt": "80 g (keitettyinä)"
+   },
+   "blackBeans": {
+    "name": "Mustapavut",
+    "amt": "80 g (keitettyinä)"
+   },
+   "peas": {
+    "name": "Vihreät herneet",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 rkl"
+   },
+   "peanutButter": {
+    "name": "Maapähkinävoi",
+    "amt": "1 rkl"
+   },
+   "walnuts": {
+    "name": "Saksanpähkinät",
+    "amt": "1 pieni kourallinen"
+   },
+   "almonds": {
+    "name": "Manteli",
+    "amt": "1 pieni kourallinen"
+   },
+   "cashews": {
+    "name": "Cashewpähkinät",
+    "amt": "1 pieni kourallinen"
+   },
+   "pumpkinSeeds": {
+    "name": "Kurpitsansiemenet",
+    "amt": "1 rkl"
+   },
+   "apple": {
+    "name": "Omena",
+    "amt": "1 kokonainen"
+   },
+   "pear": {
+    "name": "Päärynä",
+    "amt": "1 kokonainen"
+   },
+   "banana": {
+    "name": "Banaani",
+    "amt": "1 kokonainen"
+   },
+   "orange": {
+    "name": "Appelsiini",
+    "amt": "1 kokonainen"
+   },
+   "kiwi": {
+    "name": "Kiivi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Taatelit",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Marjat (tuoreet tai pakastetut)",
+    "amt": "1 iso kourallinen"
+   },
+   "carrot": {
+    "name": "Porkkanat",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido-kurpitsa",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kaali",
+    "amt": "2 nyrkillistä"
+   },
+   "spinach": {
+    "name": "Pinaatti",
+    "amt": "1 iso kourallinen"
+   },
+   "broccoli": {
+    "name": "Parsakaali",
+    "amt": "2 nyrkillistä"
+   },
+   "tomato": {
+    "name": "Tomaatit",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Munakoiso",
+    "amt": "1 pieni"
+   },
+   "olives": {
+    "name": "Oliivit",
+    "amt": "1 pieni kourallinen"
+   },
+   "cucumber": {
+    "name": "Kurkku",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 kokonainen"
+   },
+   "zucchini": {
+    "name": "Kesäkurpitsa",
+    "amt": "1 pieni"
+   },
+   "mushrooms": {
+    "name": "Herkkusienet",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Punajuuri",
+    "amt": "2 pientä"
+   },
+   "salad": {
+    "name": "Lehtisalaatti",
+    "amt": "1 iso annos"
+   },
+   "celeriac": {
+    "name": "Juuriselleri",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rypsiöljy",
+    "amt": "1 rkl"
+   },
+   "oliveOil": {
+    "name": "Oliiviöljy",
+    "amt": "1 rkl"
+   },
+   "pumpkinOil": {
+    "name": "Steiermarkin kurpitsansiemenöljy",
+    "amt": "1 tl"
+   },
+   "honey": {
+    "name": "Hunaja",
+    "amt": "1 tl"
+   }
+  },
+  "dishes": {
+   "b1": "Puuro maidolla, omenalla ja saksanpähkinöillä",
+   "b2": "Kaurapuuro kaurajuomalla, banaanilla ja kurpitsansiemenillä",
+   "b3": "Skyrkulho marjoilla, kurpitsansiemenillä ja hunajalla",
+   "b4": "Täysjyväleipä kananmunalla, tomaatilla ja kurkulla",
+   "b5": "Täysjyväleipä tuorejuustolla, paprikalla ja kurkulla",
+   "b6": "Hirssipuuro päärynällä ja kurpitsansiemenillä",
+   "b7": "Soijajogurtti banaanilla, marjoilla ja kurpitsansiemenillä",
+   "b8": "Munakokkeli paprikalla ja paistetuilla perunoilla",
+   "b9": "Hirssipuuro manteleilla ja omenalla",
+   "b10": "Skyr mangolla, kiivillä ja kaurahiutaleilla",
+   "b11": "Täysjyväleipä avokadolla ja kananmunalla",
+   "b12": "Kaurapuuro mangolla ja cashewpähkinöillä",
+   "b13": "Kvinoapuuro kaurajuomalla, kiivillä ja manteleilla",
+   "s1": "Omena ja saksanpähkinät",
+   "s2": "Täysjyväleipä maapähkinävoilla ja banaanilla",
+   "s3": "Maustamaton jogurtti marjoilla",
+   "s4": "Porkkana- ja kurkkutikut hummuksella",
+   "s5": "Päärynä ja kurpitsansiemenet",
+   "s6": "Vähärasvainen tuorejuusto marjoilla ja hunajalla",
+   "s7": "Riisikakut banaanilla",
+   "s8": "Keitetyt kananmunat tomaateilla",
+   "s9": "Appelsiini ja manteli",
+   "s10": "Soijajogurtti banaanilla",
+   "s11": "Omena ja kurpitsansiemenet",
+   "s12": "Skyr mangolla",
+   "s13": "Taatelit ja manteli",
+   "s14": "Mozzarella tomaateilla",
+   "s15": "Täysjyväleipä avokadolla",
+   "s16": "Mango ja cashewpähkinät",
+   "s17": "Kiivi ja maustamaton jogurtti",
+   "t1": "Riisikakut hunajalla ja banaanilla",
+   "t2": "Skyr kaurahiutaleilla ja marjoilla",
+   "t3": "Täysjyväleipä tuorejuustolla ja banaanilla",
+   "t4": "Riisikakut maapähkinävoilla ja banaanilla",
+   "t5": "Soijajogurtti kaurahiutaleilla ja banaanilla",
+   "t6": "Hirssipuuro banaanilla",
+   "t7": "Riisi-hedelmäkulho marjoilla ja banaanilla",
+   "t8": "Maustamaton jogurtti kaurahiutaleilla ja omenalla",
+   "t9": "Taatelit banaanilla ja manteleilla",
+   "t10": "Täysjyvätortilla maapähkinävoilla ja banaanilla",
+   "l1": "Kananrintafilee riisillä ja parsakaalilla",
+   "l2": "Linssikeitto porkkanalla, perunalla ja juurisellerillä",
+   "l3": "Lohi persiljaperunoilla ja pinaatilla",
+   "l4": "Täysjyväpasta tomaattikastikkeella ja kalkkunasuikaleilla",
+   "l5": "Kikherne-kasvispannu hirssillä",
+   "l6": "Tofu-kasviswokki riisillä",
+   "l7": "Kirjolohi perunoilla ja kaalisalaatilla",
+   "l8": "Vähärasvainen naudanliha tattarilla ja kasviksilla",
+   "l9": "Kasvisomeletti salaatilla ja täysjyväleivällä",
+   "l10": "Tonnikala-papusalaatti täysjyväleivällä",
+   "l11": "Kvinoakulho avokadolla, kikherneillä ja tomaateilla",
+   "l12": "Kananrintafilee kuskusilla ja munakoiso-paprikakasviksilla",
+   "l13": "Turska bataatilla ja parsakaalilla",
+   "l14": "Täysjyvätortilla kalkkunanrintafileellä, salaatilla ja avokadolla",
+   "l15": "Kreikkalainen salaatti fetajuustolla, oliiveilla ja täysjyväleivällä",
+   "l16": "Riisi mustapavuilla, paprikalla ja avokadolla",
+   "d1": "Hokkaido-kurpitsakeitto kurpitsansiemenöljyllä ja täysjyväleivällä",
+   "d2": "Kasvispannu kananmunalla ja perunoilla",
+   "d3": "Kananrintafilee uunikasviksilla ja perunoilla",
+   "d4": "Täysjyväpasta pinaatilla ja tuorejuustolla",
+   "d5": "Lohi-kasvis-riisipannu",
+   "d6": "Tofu-kurpitsacurry riisillä",
+   "d7": "Perunasalaatti kananmunalla, kurkulla ja lehtisalaatilla",
+   "d8": "Täysjyväleipä kinkulla, juustolla ja salaatilla",
+   "d9": "Kikherne-pinaattipata riisillä",
+   "d10": "Kalkkunanrintafilee polentalla ja kasviksilla",
+   "d11": "Bataatti-linssicurry pinaatilla",
+   "d12": "Täysjyväpasta munakoisolla, tomaateilla ja mozzarellalla",
+   "d13": "Lohi kvinoalla ja vihreillä herneillä",
+   "d14": "Bulgur-kasvispannu kananmunalla",
+   "d15": "Tofu-riisikulho avokadolla ja porkkanoilla"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 viipale",
+   "o3": "½",
+   "o4": "50 g (kuivapainona)",
+   "o5": "1 pieni",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluteeni (viljat)",
+   "crustaceans": "Äyriäiset",
+   "eggs": "Munat",
+   "fish": "Kala",
+   "peanuts": "Maapähkinät",
+   "soy": "Soija",
+   "milk": "Maito",
+   "nuts": "Pähkinät",
+   "celery": "Selleri",
+   "mustard": "Sinappi",
+   "sesame": "Seesami",
+   "sulphites": "Sulfiitit",
+   "lupin": "Lupiini",
+   "molluscs": "Nilviäiset"
+  },
+  "slots": {
+   "breakfast": "Aamiainen",
+   "snack1": "Aamupäivän välipala",
+   "lunch": "Lounas",
+   "snack2": "Iltapäivän välipala (harjoituksen ympärillä)",
+   "dinner": "Päivällinen",
+   "training": "Harjoituksen ympärillä (harjoituspäivinä)"
+  }
+ }
+}

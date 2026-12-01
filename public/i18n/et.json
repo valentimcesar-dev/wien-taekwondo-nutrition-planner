@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "et",
+  "name": "Eesti",
+  "flag": "ee",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "P",
+  "E",
+  "T",
+  "K",
+  "N",
+  "R",
+  "L"
+ ],
+ "ui": {
+  "title": "Võistlustoitumise planeerija",
+  "intro": "Sisesta oma kaal, võistluse kuupäev ja sihtkaal. Saad PDF-ina üldise, tasakaalustatud toitumismalli – ilma paastumiseta, ilma vedeliku piiramiseta ja ilma äärmuslike dieetideta.",
+  "privacy": "Sinu sisestatud andmeid ei salvestata.",
+  "hBasics": "Sinu andmed",
+  "age": "Vanuserühm",
+  "ageEmpty": "Palun vali",
+  "teen": "Teismeline (alla 18)",
+  "adult": "Täiskasvanu (18 ja vanem)",
+  "sex": "Sugu",
+  "sexNone": "Ei soovi öelda",
+  "male": "Mees",
+  "female": "Naine",
+  "hCycle": "Tsükkel (valikuline)",
+  "hintCycle": "Valikuline. Sisesta oma viimase menstruatsiooni esimene päev ja tsükli pikkus. Plaan märgib eeldatavad menstruatsioonipäevad ja päevad, mil võib esineda vedelikupeetust, ning kasutab menstruatsioonipäevadel rauarikkaid roogasid. Sinu ohutu kaalulangus selle tõttu ei muutu. Hormonaalse rasestumisvastase vahendi kasutamisel või väga ebaregulaarse tsükli korral jäta väljad tühjaks. Midagi ei salvestata.",
+  "lastPeriod": "Viimase menstruatsiooni esimene päev",
+  "cycleLen": "Tsükli pikkus (päeva)",
+  "tagPeriod": "Mens. eeld.",
+  "tagWater": "Vesi võib",
+  "ironTag": "rauarikas",
+  "errCycle": "Palun kontrolli tsüklit: menstruatsiooni algus täna või kuni 120 päeva tagasi, tsükli pikkus 21–40 päeva.",
+  "date": "Võistluse kuupäev",
+  "current": "Kaal täna (kg)",
+  "target": "Sihtkaal / kaalukategooria (kg)",
+  "hTraining": "Sinu treening",
+  "hintTraining": "Mitu tundi nädalas sa treenid ja kui raske see keskmiselt on? Mida rohkem treenid, seda rohkem energiat kulub – plaani kohandatakse selle järgi.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Vastupidavus / kardio",
+   "strength": "Jõutreening",
+   "other": "Muu (nt jalgrattasõit, venitamine)"
+  },
+  "classes": {
+   "high": "Kõrge intensiivsus",
+   "mid": "Keskmine intensiivsus",
+   "low": "Madal intensiivsus"
+  },
+  "hours": "Tunde / nädal",
+  "effort": "Pingutus",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "väga kerge",
+   "väga kerge",
+   "kerge",
+   "kerge",
+   "mõõdukas",
+   "mõõdukas",
+   "raske",
+   "raske",
+   "väga raske",
+   "maksimaalne"
+  ],
+  "tiers": {
+   "none": "treeningut pole sisestatud",
+   "light": "kerge",
+   "moderate": "mõõdukas",
+   "high": "kõrge",
+   "veryHigh": "väga kõrge"
+  },
+  "tierLabel": "Treeningkoormus",
+  "rateLabel": "Suurim kaalulangus nädalas",
+  "errTraining": "Palun kontrolli oma treeningtunde (kokku kuni 40 tundi nädalas).",
+  "weighIn": "Kaalumine",
+  "wiBefore": "Võistluse eelsel päeval",
+  "wiSame": "Võistluspäeval",
+  "trainingDays": "Treeningpäevi / nädal",
+  "hProgress": "Edenemise kontroll",
+  "hintProgress": "Umbes nädala pärast: sisesta algkaal ja alguskuupäev ning täida ülal tänane kaal, sihtkaal, võistluse kuupäev ja treening. Midagi ei salvestata.",
+  "startKg": "Algkaal (kg)",
+  "startDate": "Plaani alguskuupäev",
+  "progressBtn": "Kontrolli edenemist",
+  "progLost": "Seni kaotatud",
+  "progRate": "Tempo nädalas",
+  "progMax": "Ohutu maksimum nädalas",
+  "progPlanned": "Seni planeeritud",
+  "errProgress": "Palun sisesta algkaal ja alguskuupäev (täna või varem).",
+  "hFood": "Toitumine",
+  "diet": "Toitumisviis",
+  "diets": {
+   "omnivore": "Kõik",
+   "pescatarian": "Peskatariaan (kala, ilma lihata)",
+   "vegetarian": "Taimetoitlane",
+   "vegan": "Vegan",
+   "halal": "Ilma sealihata (halal-suunitlusega)"
+  },
+  "allergens": "Allergiad (ELi allergeenid)",
+  "hintAllergens": "Maapähklid ja pähklid on eraldi rühmad. Märgi mõlemad, kui pead vältima mõlemat.",
+  "lactose": "Laktoositalumatus",
+  "other": "Muud allergiad / talumatused (eralda komadega)",
+  "dislikes": "Toidud, mis mulle ei meeldi (eralda komadega)",
+  "submit": "Koosta plaan",
+  "working": "Palun oota …",
+  "daysLeft": "Päevi võistluseni",
+  "toGo": "Vahe sihtkaaluga",
+  "kgUnit": "kg",
+  "previewTitle": "Eelvaade: näidispäev",
+  "weekMenuTitle": "Nädalamenüüd kuni võistluseni",
+  "weekMenuHint": "Iga võistluseni jääva nädala jaoks on eraldi menüü. Vali nädal. Kõigi nädalate täielik menüü on PDF-is.",
+  "restSnack": "Puhkepäev – lisasuupistet pole",
+  "trainDay": "Treening",
+  "restDay": "Puhkepäev",
+  "pdf": "Laadi PDF alla",
+  "contains": "Sisaldab:",
+  "noOption": "Sinu valikutega pole selle toidukorra jaoks sobivat malli. Palun küsi individuaalset nõu.",
+  "errAge": "Palun vali vanuserühm.",
+  "errNum": "Palun sisesta kehtivad kaalud (30–200 kg).",
+  "errDate": "Palun vali kehtiv kuupäev.",
+  "errNet": "Ühendus ebaõnnestus. Palun proovi uuesti.",
+  "privacyApp": "Sinu sisestatud andmeid ei salvestata meie serverisse. Salvestatud plaanid jäävad sinu seadmesse, mitte meile.",
+  "save": "Salvesta plaan sellesse seadmesse",
+  "saved": "Salvestatud sellesse seadmesse.",
+  "hHistory": "Salvestatud plaanid",
+  "hintHistory": "Salvestatud sinu seadmesse, mitte meie serverisse. Sõltuvalt seadme seadetest võivad seadme varukoopiad (nt iCloud) neid andmeid sisaldada. Salvestatud plaan sisaldab sinu sisestatud andmeid (nt kaal, allergiad, tsükkel, kui sisestasid). Plaani avamisel arvutatakse see uuesti (vaja on internetti). Kui sa ei salvesta, ei jää seadmesse midagi.",
+  "noPlans": "Salvestatud plaane veel pole.",
+  "open": "Ava",
+  "del": "Kustuta",
+  "clearAll": "Kustuta kõik salvestatud plaanid",
+  "confirmDel": "Kas kustutada see salvestatud plaan?",
+  "confirmClear": "Kas kustutada kõik sellesse seadmesse salvestatud plaanid?",
+  "savedOn": "Salvestatud",
+  "toTarget": "Siht",
+  "foot": "Üldine mall, mitte meditsiiniline ega individuaalne toitumisnõu. Kui sul on terviseprobleem, tõsised allergiad või küsimusi oma kaalu kohta, küsi nõu arstilt või registreeritud dietoloogilt. Allergeeniteave on koostisosa kohta üldine; loe pakendatud toodete puhul alati koostisosade loetelu.",
+  "trainingTotal": "Treening kokku: {h} tundi nädalas",
+  "rate": "kuni umbes {max} kg",
+  "rateExtra": "kuni umbes {max} kg (ilma sinu treeninguta: {base} kg)",
+  "weekLabel": "Nädal {k} / {n} ({from} – {to})",
+  "dUnit": {
+   "one": " päev",
+   "other": " päeva"
+  }
+ },
+ "msg": {
+  "invalid": "Palun kontrolli sisestatut.",
+  "pastDate": "Võistluse kuupäev on minevikus.",
+  "tooFar": "Võistluse kuupäev on liiga kaugel (maksimaalselt 400 päeva).",
+  "blockedTotal": "Selle sihtkaalu jaoks plaani ei koostata: vajalik kaalulangus on liiga suur, et seda ohutult saavutada. Räägi oma treeneriga, kas sulle sobiks paremini mõni teine kaalukategooria.",
+  "blockedTime": "Selle sihtkaalu jaoks plaani ei koostata: vajalikku kaalulangust ei saa järelejäänud ajaga ohutult saavutada. Räägi oma treeneriga teisest kaalukategooriast või hilisemast võistlusest.",
+  "maintain": "Sinu sihtkaal on praegusega võrdne või sellest suurem. Sul pole vaja kaalu langetada – plaan toetab sind tasakaalustatud sporditoitumisega.",
+  "ok": "Sinu eesmärk jääb ettevaatlikku vahemikku. Plaan on üldine mall, milles pole paastumist ega vedeliku piiramist.",
+  "warn": {
+   "highLossHighLoad": "Ettevaatust: palju treeningut koos piirilähedase kaalulangusega suurendab ohtu, et sööd oma energiavajadusest vähem. Söö treeningu ümber piisavalt ja räägi oma treeneriga, kas eesmärk on realistlik.",
+   "cycleWeighIn": "Tsükkel: sinu kaalumine või võistlus langeb tõenäoliselt faasi, mil su kaal võib vedelikupeetuse tõttu olla veidi suurem. See on normaalne ja pole põhjust vähem süüa ega juua. Räägi oma treeneriga varakult (nt kaalukategooriast ja ajastusest). Prognoos on vaid hinnang.",
+   "cycleFar": "Tsükkel: kaalumine ja võistlus on liiga kaugel, et tsüklit mõistlikult ennustada. Koosta plaan uuesti, kui kuupäev on lähemal ja oled sisestanud uuema menstruatsiooni.",
+   "taper": "Võistlusnädal: eeldame, et vähendad treeningut, seega arvestatakse sinu sisestatud treeningtunde ainult osaliselt."
+  },
+  "progress": {
+   "tooEarly": "Edenemise kontrolliks on veel vara. Kaalu end uuesti vähemalt mõni päev pärast alguskuupäeva.",
+   "reached": "Oled oma sihtkaalu saavutanud. Hoia seda tasakaalustatud toitumisega – ära langeta rohkem.",
+   "tooFast": "Sa kaotad kaalu kiiremini, kui on ohutu. Söö rohkem, eriti treeningu ümber, ja ära langeta kaalu enam, kuni oled oma treeneriga rääkinud.",
+   "notReachable": "Sihtkaalu ei saa järelejäänud ajaga enam ohutult saavutada. Räägi oma treeneriga teisest kaalukategooriast või hilisemast võistlusest.",
+   "cycleHigh": "Tsükkel: tänane kaal on tõenäoliselt vedelikupeetuse tõttu veidi suurem. Võrdle enne midagi muutmist sarnase tsükli faasi väärtusega – ja ära söö selle pärast vähem.",
+   "cycleLow": "Tsükkel: sinu algkaal mõõdeti tõenäoliselt faasis, mil kehas oli rohkem vett. Osa kaotatust võib olla vesi, seega on tegelik edasiminek tõenäoliselt väiksem.",
+   "behind": "Oled plaanist veidi maha jäänud. See on okei: ära vähenda toitu, hoia kinni toidukordadest ja kontrolli järgmisel nädalal uuesti.",
+   "onTrack": "Oled graafikus ja ohutus vahemikus. Jätka samas vaimus."
+  },
+  "noOption": "Sinu valikutega pole selle toidukorra jaoks sobivat malli. Palun küsi individuaalset nõu toitumisspetsialistilt."
+ },
+ "pdf": {
+  "title": "Võistlustoitumise plaan",
+  "subtitle": "Üldine sporditoitumise mall",
+  "summary": "Sinu andmed",
+  "competition": "Võistlus",
+  "weightToday": "Kaal täna",
+  "targetWeight": "Sihtkaal",
+  "diet": "Toitumisviis",
+  "dietNames": {
+   "omnivore": "Kõik",
+   "pescatarian": "Peskatariaan",
+   "vegetarian": "Taimetoitlane",
+   "vegan": "Vegan",
+   "halal": "Ilma sealihata (halal-suunitlusega)"
+  },
+  "allergies": "Allergiad / talumatused",
+  "lactose": "Laktoositalumatus",
+  "dislikes": "Mis ei meeldi",
+  "none": "pole märgitud",
+  "howTitle": "Kuidas plaan töötab",
+  "how": [
+   "Taldrikureegel: umbes pool taldrikust köögi- või puuviljad, veerand süsivesikud (nt täisteratooted, kartul, riis, hirss), veerand valk.",
+   "3 põhitoidukorda ja 2 vahepala. Ära jäta toidukordi vahele.",
+   "Joo terve päeva jooksul vett või magustamata teed. Ära piira vedelikku.",
+   "Treeningu ümber: kerge, süsivesikurikas vahepala (nt banaan, riisikoogid) umbes 1–2 tundi enne, pärast seda valku ja süsivesikuid.",
+   "Ära proovi võistlusnädalal uusi toite.",
+   "Kogused on majapidamismõõdud ja ligikaudsed juhised, mitte individuaalsed sihtväärtused."
+  ],
+  "dayPlan": "Päevaplaan – näidispäev",
+  "contains": "Sisaldab:",
+  "weekPlan": "Nädalaplaan",
+  "pageWord": "Lk",
+  "slotsShort": {
+   "breakfast": "Hommikusöök",
+   "snack1": "Hommikune vahepala",
+   "lunch": "Lõunasöök",
+   "snack2": "Pärastlõunane vahepala",
+   "training": "Treeningu ümber",
+   "dinner": "Õhtusöök"
+  },
+  "trainingDaysRow": "Treeningpäevi nädalas",
+  "weighInRow": "Kaalumine",
+  "weighIn": {
+   "dayBefore": "võistluse eelsel päeval",
+   "sameDay": "võistluspäeval"
+  },
+  "warnTitle": "Märkus",
+  "trainShort": "Treening",
+  "restShort": "Puhkepäev",
+  "restCell": "Puhkepäev – lisasuupistet pole",
+  "checkTitle": "Iganädalased kontrollpunktid",
+  "checkIntro": "Kaalu end kord nädalas samal ajal (nt hommikul pärast ärkamist). Kui oled alla piiri „mitte alla“, kaotad kaalu liiga kiiresti: söö rohkem ja räägi oma treeneriga. Veebis saad teha edenemise kontrolli algkaalu ja alguskuupäevaga.",
+  "checkCols": [
+   "Kuupäev",
+   "Plaani kaal",
+   "Mitte alla"
+  ],
+  "countTitle": "Viimased päevad enne kaalumist ja võistlust",
+  "countIntro": "Uusi toite ei proovi, paastumist ega vedeliku piiramist pole. Söö ja joo nii, nagu treeningutest tuttav.",
+  "countTexts": {
+   "normal": "Söö nagu tavaliselt: 3 toidukorda ja vahepalad, vett või magustamata teed janu järgi. Ainult tuttavad toidud, ära proovi midagi uut.",
+   "dayBefore": "Tuttavad, hästi talutavad toidud, mis on süsivesikurikkad (nt riis, pasta, kartul, leib), mõõduka valgusisaldusega ja mitte liiga rasvased. Joo tavapäraselt. Ära söö õhtul liiga hilja ega liiga raskelt.",
+   "weighInDay": "Enne kaalumist: sinu tavaline hommikusöök, joo tavapäraselt. Pärast kaalumist: söö ja joo kohe (süsivesikud, veidi valku, vesi) ning jätka söömist regulaarselt terve päeva.",
+   "competition": "Sinu tavaline hommikusöök umbes 3–4 tundi enne esimest matši. Matšide vahel väikesed kergesti seeduvad süsivesikuterikkad suupisted (nt banaan, riisikoogid) ja vesi. Pärast valku ja süsivesikuid.",
+   "weighInAndCompetition": "Sinu tavaline hommikusöök heas ajas, joo tavapäraselt – sul pole vaja midagi ära jätta. Pärast kaalumist söö ja joo (banaan, riisikoogid, vesi). Matšide vahel väikesed süsivesikusuupisted ja vesi, pärast valku ja süsivesikuid."
+  },
+  "countNames": {
+   "normal": "Tavaline päev",
+   "dayBefore": "Kaalumise eelne päev",
+   "weighInDay": "Kaalumispäev",
+   "competition": "Võistluspäev",
+   "weighInAndCompetition": "Kaalumise ja võistluse päev"
+  },
+  "fightWeekTitle": "Võistlusnädal",
+  "trainingRow": "Treening nädalas",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Jõud",
+   "other": "Muu"
+  },
+  "effortShort": "pingutus",
+  "hoursShort": "h",
+  "loadRow": "Treeningkoormus",
+  "tiers": {
+   "none": "treeningut pole sisestatud",
+   "light": "kerge",
+   "moderate": "mõõdukas",
+   "high": "kõrge",
+   "veryHigh": "väga kõrge"
+  },
+  "rateRow": "Maks. kaalulangus nädalas",
+  "trainingTitle": "Treening ja toitumine",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Sinu treening on üsna kerge. Plaan jääb põhimalli juurde."
+   ],
+   "moderate": [
+    "Lisavahepala treeningpäevadel: kerge ja süsivesikurikas, umbes 1–2 tundi enne treeningut või pärast seda. Puhkepäevadel võid selle ära jätta."
+   ],
+   "high": [
+    "Lisavahepala treeningpäevadel: süsivesikurikas, enne või pärast treeningut. Puhkepäevadel võid selle ära jätta.",
+    "Sinu treening kulutab palju energiat. Lisa treeningpäevadel lõuna- ja õhtusöögile üks lisaportsjon süsivesikuid (nt riis, kartul, täisteraleib) ja ära jäta ühtegi toidukorda vahele."
+   ],
+   "veryHigh": [
+    "Lisavahepala treeningpäevadel: süsivesikurikas, enne või pärast treeningut. Puhkepäevadel võid selle ära jätta.",
+    "Sinu treening kulutab väga palju energiat. Lisa treeningpäevadel lõuna- ja õhtusöögile üks lisaportsjon süsivesikuid ja ära jäta ühtegi toidukorda vahele. Sellise mahu juures on kaalu langetamisel mõtet ainult treeneri ja registreeritud dietoloogi toel."
+   ]
+  },
+  "trainingPace": "Osa sinu kaalulangusest tuleb treeningust, mistõttu on veidi kiirem nädalatempo võimalik. See ei tähenda, et peaksid vähem sööma. Ära vähenda toidukordi treeningu ümber.",
+  "trainingWarn": "Energiapuuduse hoiatusmärgid: pidev väsimus, sooritusvõime langus, sagedased infektsioonid või vigastused, peapööritus, külmatunne, keskendumisraskused, menstruatsiooni ärajäämine. Kui märkad neid, räägi oma treeneri ja arstiga ning lõpeta kaalu langetamine.",
+  "limited": "Sinu valikutega on vähem variante, mistõttu roogasid korratakse.",
+  "notRecommendedTitle": "Ei soovitata",
+  "notRecommended": "Paastumine, vedeliku piiramine, saun või higistamisülikonnad, lahtistid või diureetikumid, kaalulangetuspillid ja äärmuslikud dieedid. Need on ohtlikud ning võivad kahjustada sinu sooritust ja tervist.",
+  "teenTitle": "Teismelistele",
+  "teen": "Sa oled veel kasvamas ja vajad piisavalt energiat. Palun arutage toitumist ja kaalukategooriat oma vanemate või eestkostjate ja treeneriga.",
+  "seasonTitle": "Hooajavihjed",
+  "season": {
+   "winter": "Talvel on sageli saadaval kapsast, porgandit, peeti, juurselleri, kõrvitsat ja säilitatud õunu.",
+   "spring": "Kevadel on sageli saadaval spinatit, redist ja esimesi kohalikke salateid.",
+   "summer": "Suvel on sageli saadaval tomateid, paprikat, suvikõrvitsat, kurke ja marju.",
+   "autumn": "Sügisel on sageli saadaval kõrvitsat, õunu, pirne, kapsast, peeti ja seeni."
+  },
+  "seasonNote": "Saadavus võib poest või turust olenevalt erineda.",
+  "importantTitle": "Olulised märkused",
+  "important": [
+   "See plaan on üldine mall, mitte meditsiiniline ega individuaalne toitumisnõu.",
+   "Kui sul on terviseprobleem, tõsised allergilised reaktsioonid, söömishäire, tarvitad ravimeid või on küsimusi oma kaalu kohta, küsi nõu arstilt või registreeritud dietoloogilt.",
+   "Allergeeniteave on koostisosa kohta üldine. Pakendatud tooted võivad erineda: loe alati koostisosade loetelu. Ristsaastumisega ei arvestata.",
+   "Maapähklid ja pähklid on eraldi allergeenirühmad. Välja jäeti ainult need rühmad, mille märkisid.",
+   "Vabatekstina sisestatud allergiaid ja mittemeeldivaid toite võrreldi ainult koostisosade nimedega.",
+   "Rakendus ei salvesta sinu sisestatud andmeid."
+  ],
+  "cycleRow": "Tsükkel (hinnang)",
+  "cycleTitle": "Tsükkel ja kaal",
+  "cycleGeneral": [
+   "Sinu kaal võib tsükli jooksul muutuda, peamiselt vedelikupeetuse tõttu päevadel enne menstruatsiooni ja selle alguses. See on normaalne ega ole seotud keharasvaga.",
+   "Võrdluseks kaalu end võimalusel sarnases tsükli faasis. Kui su kaal tõuseb korraks, ära söö ega joo selle pärast vähem.",
+   "Sinu ohutu kaalulangus nädalas ei muutu tsükli tõttu."
+  ],
+  "cycleActive": [
+   "Nädalaplaanis on märgitud eeldatavad menstruatsioonipäevad („Mens. eeld.“) ja päevad, mil võib esineda vedelikupeetust („Vesi võib“). Need on hinnangud: stress, treening või haigus võivad su tsüklit nihutada. Hormonaalse rasestumisvastase vahendi kasutamisel või väga ebaregulaarse tsükli korral on parem tsükli sisestus ära jätta.",
+   "Eeldatavatel menstruatsioonipäevadel sisaldavad lõuna- ja õhtusöök rauarikkaid roogasid, kui sinu valikud seda võimaldavad (märgitud nädalaplaanis „(Fe)“), nt läätsede, kikerherneste, ubade, tofu, spinati või lahja veiselihaga. Kombineeri neid C-vitamiini allikaga, nagu paprika, tomatid või apelsinid: see aitab kehal taimsest toidust rauda omastada.",
+   "Kui sinu menstruatsioon on rohke või väga ebaregulaarne või oled pidevalt väsinud või kahtlustad rauapuudust, küsi nõu arstilt. Ära alusta raualisandite võtmist omal käel."
+  ],
+  "cyclePeriodShort": "Mens. eeld.",
+  "cycleWaterShort": "Vesi võib",
+  "missing": "Sinu valikutega pole selle toidukorra jaoks sobivat malli. Palun küsi individuaalset nõu.",
+  "adult": "Täiskasvanu",
+  "teenLabel": "Teismeline",
+  "inDays0": "täna",
+  "inDays": {
+   "one": "{n} päeva pärast",
+   "other": "{n} päeva pärast"
+  },
+  "day": "Päev {n}",
+  "weekTitle": "Nädalaplaan – nädal {k} / {n} ({from} – {to})",
+  "rate": "kuni umbes {max} kg",
+  "rateExtra": "kuni umbes {max} kg (ilma treeninguta: {base} kg)",
+  "cycleRowText": {
+   "one": "Viimane menstruatsioon alates {date}, tsükli pikkus {len} päev",
+   "other": "Viimane menstruatsioon alates {date}, tsükli pikkus {len} päeva"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Kaerahelbed",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Täisteraleib",
+    "amt": "2 viilu"
+   },
+   "noodles": {
+    "name": "Täisteramakaronid",
+    "amt": "80 g (kuivalt)"
+   },
+   "rice": {
+    "name": "Riis",
+    "amt": "70 g (kuivalt)"
+   },
+   "millet": {
+    "name": "Hirss",
+    "amt": "60 g (kuivalt)"
+   },
+   "buckwheat": {
+    "name": "Tatar",
+    "amt": "60 g (kuivalt)"
+   },
+   "potato": {
+    "name": "Kartul",
+    "amt": "3 keskmist"
+   },
+   "polenta": {
+    "name": "Polenta (maisitangud)",
+    "amt": "60 g (kuivalt)"
+   },
+   "riceCakes": {
+    "name": "Riisikoogid",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kinoa",
+    "amt": "60 g (kuivalt)"
+   },
+   "couscous": {
+    "name": "Täisterakuskuss",
+    "amt": "70 g (kuivalt)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (kuivalt)"
+   },
+   "sweetPotato": {
+    "name": "Bataat",
+    "amt": "1 keskmine"
+   },
+   "wrap": {
+    "name": "Täisteratortilla (wrap)",
+    "amt": "1 suur"
+   },
+   "milk": {
+    "name": "Piim",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Naturaalne jogurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Rasvavaene kohupiim (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Kõva juust (nt Bergkäse)",
+    "amt": "2 viilu (umbes 30 g)"
+   },
+   "oatMilk": {
+    "name": "Kaerajook",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojajogurt (magustamata)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ kera (umbes 60 g)"
+   },
+   "feta": {
+    "name": "Fetajuust",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Munad",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kanafilee",
+    "amt": "1 portsjon (peopesuurune, umbes 120 g)"
+   },
+   "turkey": {
+    "name": "Kalkunifilee",
+    "amt": "1 portsjon (peopesuurune, umbes 120 g)"
+   },
+   "beef": {
+    "name": "Lahja veiseliha",
+    "amt": "1 portsjon (peopesuurune, umbes 120 g)"
+   },
+   "ham": {
+    "name": "Sink",
+    "amt": "3 viilu"
+   },
+   "salmon": {
+    "name": "Lõhe",
+    "amt": "1 filee (umbes 120 g)"
+   },
+   "trout": {
+    "name": "Forell",
+    "amt": "1 filee (umbes 120 g)"
+   },
+   "cod": {
+    "name": "Tursk",
+    "amt": "1 filee (umbes 120 g)"
+   },
+   "tuna": {
+    "name": "Tuunikala (konserv, omas mahlas)",
+    "amt": "1 väike purk (umbes 80 g)"
+   },
+   "lentils": {
+    "name": "Läätsed",
+    "amt": "70 g (kuivalt)"
+   },
+   "chickpeas": {
+    "name": "Kikerherned",
+    "amt": "100 g (keedetud)"
+   },
+   "kidney": {
+    "name": "Punased oad",
+    "amt": "80 g (keedetud)"
+   },
+   "blackBeans": {
+    "name": "Mustad oad",
+    "amt": "80 g (keedetud)"
+   },
+   "peas": {
+    "name": "Rohelised herned",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 spl"
+   },
+   "peanutButter": {
+    "name": "Maapähklivõi",
+    "amt": "1 spl"
+   },
+   "walnuts": {
+    "name": "Kreeka pähklid",
+    "amt": "1 väike peotäis"
+   },
+   "almonds": {
+    "name": "Mandlid",
+    "amt": "1 väike peotäis"
+   },
+   "cashews": {
+    "name": "Kašupähklid",
+    "amt": "1 väike peotäis"
+   },
+   "pumpkinSeeds": {
+    "name": "Kõrvitsaseemned",
+    "amt": "1 spl"
+   },
+   "apple": {
+    "name": "Õun",
+    "amt": "1 terve"
+   },
+   "pear": {
+    "name": "Pirn",
+    "amt": "1 terve"
+   },
+   "banana": {
+    "name": "Banaan",
+    "amt": "1 terve"
+   },
+   "orange": {
+    "name": "Apelsin",
+    "amt": "1 terve"
+   },
+   "kiwi": {
+    "name": "Kiivi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datlid",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Marjad (värsked või külmutatud)",
+    "amt": "1 suur peotäis"
+   },
+   "carrot": {
+    "name": "Porgandid",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido kõrvits",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kapsas",
+    "amt": "2 rusikatäit"
+   },
+   "spinach": {
+    "name": "Spinat",
+    "amt": "1 suur peotäis"
+   },
+   "broccoli": {
+    "name": "Brokoli",
+    "amt": "2 rusikatäit"
+   },
+   "tomato": {
+    "name": "Tomatid",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokaado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Baklažaan",
+    "amt": "1 väike"
+   },
+   "olives": {
+    "name": "Oliivid",
+    "amt": "1 väike peotäis"
+   },
+   "cucumber": {
+    "name": "Kurk",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 terve"
+   },
+   "zucchini": {
+    "name": "Suvikõrvits",
+    "amt": "1 väike"
+   },
+   "mushrooms": {
+    "name": "Šampinjonid",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Peet",
+    "amt": "2 väikest"
+   },
+   "salad": {
+    "name": "Lehtsalat",
+    "amt": "1 suur portsjon"
+   },
+   "celeriac": {
+    "name": "Juurseller",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapsiõli",
+    "amt": "1 spl"
+   },
+   "oliveOil": {
+    "name": "Oliiviõli",
+    "amt": "1 spl"
+   },
+   "pumpkinOil": {
+    "name": "Steiermargi kõrvitsaseemneõli",
+    "amt": "1 tl"
+   },
+   "honey": {
+    "name": "Mesi",
+    "amt": "1 tl"
+   }
+  },
+  "dishes": {
+   "b1": "Kaerapuder piimaga, õuna ja kreeka pähklitega",
+   "b2": "Kaerapuder kaerajoogiga, banaani ja kõrvitsaseemnetega",
+   "b3": "Skyrikauss marjade, kõrvitsaseemnete ja meega",
+   "b4": "Täisteraleib munaga, tomati ja kurgiga",
+   "b5": "Täisteraleib kohupiimaga, paprika ja kurgiga",
+   "b6": "Hirsipuder pirni ja kõrvitsaseemnetega",
+   "b7": "Sojajogurt banaani, marjade ja kõrvitsaseemnetega",
+   "b8": "Munapuder paprikaga ja pannil praetud kartulitega",
+   "b9": "Hirsipuder mandlite ja õunaga",
+   "b10": "Skyr mango, kiivi ja kaerahelvestega",
+   "b11": "Täisteraleib avokaado ja munaga",
+   "b12": "Kaerapuder mango ja kašupähklitega",
+   "b13": "Kinoapuder kaerajoogi, kiivi ja mandlitega",
+   "s1": "Õun kreeka pähklitega",
+   "s2": "Täisteraleib maapähklivõi ja banaaniga",
+   "s3": "Naturaalne jogurt marjadega",
+   "s4": "Porgandi- ja kurgipulgad hummusega",
+   "s5": "Pirn kõrvitsaseemnetega",
+   "s6": "Rasvavaene kohupiim marjade ja meega",
+   "s7": "Riisikoogid banaaniga",
+   "s8": "Keedetud munad tomatitega",
+   "s9": "Apelsin mandlitega",
+   "s10": "Sojajogurt banaaniga",
+   "s11": "Õun kõrvitsaseemnetega",
+   "s12": "Skyr mangoga",
+   "s13": "Datlid mandlitega",
+   "s14": "Mozzarella tomatitega",
+   "s15": "Täisteraleib avokaadoga",
+   "s16": "Mango kašupähklitega",
+   "s17": "Kiivi naturaalse jogurtiga",
+   "t1": "Riisikoogid mee ja banaaniga",
+   "t2": "Skyr kaerahelveste ja marjadega",
+   "t3": "Täisteraleib kohupiima ja banaaniga",
+   "t4": "Riisikoogid maapähklivõi ja banaaniga",
+   "t5": "Sojajogurt kaerahelveste ja banaaniga",
+   "t6": "Hirsipuder banaaniga",
+   "t7": "Riisi-puuviljakauss marjade ja banaaniga",
+   "t8": "Naturaalne jogurt kaerahelveste ja õunaga",
+   "t9": "Datlid banaani ja mandlitega",
+   "t10": "Täisteratortilla maapähklivõi ja banaaniga",
+   "l1": "Kanafilee riisi ja brokoliga",
+   "l2": "Läätsehautis porgandi, kartuli ja juursellerliga",
+   "l3": "Lõhe peterselli-kartulite ja spinatiga",
+   "l4": "Täisteramakaronid tomatikastme ja kalkuniribadega",
+   "l5": "Kikerherne-köögiviljapann hirsiga",
+   "l6": "Tofu-köögiviljawokk riisiga",
+   "l7": "Forell kartuli ja kapsasalatiga",
+   "l8": "Lahja veiseliha tatra ja köögiviljadega",
+   "l9": "Köögiviljaomlett salati ja täisteraleivaga",
+   "l10": "Tuunikala-oasalat täisteraleivaga",
+   "l11": "Kinoakauss avokaado, kikerherneste ja tomatitega",
+   "l12": "Kanafilee kuskussi ning baklažaani-paprikaköögiviljadega",
+   "l13": "Tursk bataadi ja brokoliga",
+   "l14": "Täisteratortilla kalkunifilee, salati ja avokaadoga",
+   "l15": "Kreeka salat fetajuustu, oliivide ja täisteraleivaga",
+   "l16": "Riis mustade ubade, paprika ja avokaadoga",
+   "d1": "Hokkaido kõrvitsasupp kõrvitsaseemneõli ja täisteraleivaga",
+   "d2": "Köögiviljapann munaga ja kartulitega",
+   "d3": "Kanafilee ahjuköögiviljade ja kartulitega",
+   "d4": "Täisteramakaronid spinati ja kohupiimaga",
+   "d5": "Lõhe-köögivilja-riisipann",
+   "d6": "Tofu-kõrvitsakarri riisiga",
+   "d7": "Kartulisalat munaga, kurgi ja lehtsalatiga",
+   "d8": "Täisteraleib singi, juustu ja salatiga",
+   "d9": "Kikerherne-spinatihautis riisiga",
+   "d10": "Kalkunifilee polenta ja köögiviljadega",
+   "d11": "Bataadi-läätsekarri spinatiga",
+   "d12": "Täisteramakaronid baklažaani, tomatite ja mozzarellaga",
+   "d13": "Lõhe kinoa ja rohelise hernega",
+   "d14": "Bulguri-köögiviljapann munaga",
+   "d15": "Tofu-riisikauss avokaado ja porgandiga"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 viil",
+   "o3": "½",
+   "o4": "50 g (kuivalt)",
+   "o5": "1 väike",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluteen (teravili)",
+   "crustaceans": "Koorikloomad",
+   "eggs": "Munad",
+   "fish": "Kala",
+   "peanuts": "Maapähklid",
+   "soy": "Soja",
+   "milk": "Piim",
+   "nuts": "Pähklid",
+   "celery": "Seller",
+   "mustard": "Sinep",
+   "sesame": "Seesam",
+   "sulphites": "Sulfitid",
+   "lupin": "Lupiin",
+   "molluscs": "Molluskid"
+  },
+  "slots": {
+   "breakfast": "Hommikusöök",
+   "snack1": "Hommikune vahepala",
+   "lunch": "Lõunasöök",
+   "snack2": "Pärastlõunane vahepala (treeningu ümber)",
+   "dinner": "Õhtusöök",
+   "training": "Treeningu ümber (treeningpäevadel)"
+  }
+ }
+}

@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "sv",
+  "name": "Svenska",
+  "flag": "se",
+  "decimal": ",",
+  "date": "YYYY-MM-DD",
+  "short": "MM-DD"
+ },
+ "weekdays": [
+  "Sön",
+  "Mån",
+  "Tis",
+  "Ons",
+  "Tor",
+  "Fre",
+  "Lör"
+ ],
+ "ui": {
+  "title": "Tävlingskostplanerare",
+  "intro": "Ange din vikt, tävlingsdatum och målvikt. Du får en allmän, balanserad kostmall som PDF – ingen fasta, ingen vätskerestriktion och inga extrema dieter.",
+  "privacy": "Dina uppgifter sparas inte.",
+  "hBasics": "Dina uppgifter",
+  "age": "Åldersgrupp",
+  "ageEmpty": "Välj",
+  "teen": "Tonåring (under 18)",
+  "adult": "Vuxen (18 och äldre)",
+  "sex": "Kön",
+  "sexNone": "Vill inte ange",
+  "male": "Man",
+  "female": "Kvinna",
+  "hCycle": "Menscykel (valfritt)",
+  "hintCycle": "Valfritt. Ange första dagen i din senaste mens och cykelns längd. Planen markerar då väntade mensdagar och dagar med möjlig vätskeretention och använder järnrika rätter på mensdagar. Din säkra viktminskning ändras inte av detta. Vid hormonella preventivmedel eller mycket oregelbunden cykel, lämna fälten tomma. Inget sparas.",
+  "lastPeriod": "Första dagen i senaste mens",
+  "cycleLen": "Cykelns längd (dagar)",
+  "tagPeriod": "Mens vänt.",
+  "tagWater": "Vatten möjl.",
+  "ironTag": "järnrik",
+  "errCycle": "Kontrollera cykeln: mensstart idag eller högst 120 dagar sedan, cykellängd 21–40 dagar.",
+  "date": "Tävlingsdatum",
+  "current": "Vikt idag (kg)",
+  "target": "Målvikt / viktklass (kg)",
+  "hTraining": "Din träning",
+  "hintTraining": "Hur många timmar tränar du per vecka och hur hård är träningen i genomsnitt? Mer träning använder mer energi – din plan anpassas efter det.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Uthållighet / kondition",
+   "strength": "Styrketräning",
+   "other": "Annat (t.ex. cykling, stretching)"
+  },
+  "classes": {
+   "high": "Hög intensitet",
+   "mid": "Medelhög intensitet",
+   "low": "Låg intensitet"
+  },
+  "hours": "Timmar / vecka",
+  "effort": "Ansträngning",
+  "hUnit": " h",
+  "efforts": [
+   "–",
+   "mycket lätt",
+   "mycket lätt",
+   "lätt",
+   "lätt",
+   "måttlig",
+   "måttlig",
+   "hård",
+   "hård",
+   "mycket hård",
+   "maximal"
+  ],
+  "tiers": {
+   "none": "ingen träning angiven",
+   "light": "låg",
+   "moderate": "måttlig",
+   "high": "hög",
+   "veryHigh": "mycket hög"
+  },
+  "tierLabel": "Träningsbelastning",
+  "rateLabel": "Max viktminskning per vecka",
+  "errTraining": "Kontrollera dina träningstimmar (högst 40 timmar per vecka totalt).",
+  "weighIn": "Invägning",
+  "wiBefore": "Dagen före tävlingen",
+  "wiSame": "På tävlingsdagen",
+  "trainingDays": "Träningsdagar / vecka",
+  "hProgress": "Kontrollera framsteg",
+  "hintProgress": "Efter ungefär en vecka: ange din startvikt och startdatum, och fyll i dagens vikt, målvikt, tävlingsdatum och träning ovan. Inget sparas.",
+  "startKg": "Startvikt (kg)",
+  "startDate": "Planens startdatum",
+  "progressBtn": "Kontrollera framsteg",
+  "progLost": "Hittills nedgång",
+  "progRate": "Takt per vecka",
+  "progMax": "Säkert max per vecka",
+  "progPlanned": "Hittills planerat",
+  "errProgress": "Ange en startvikt och ett startdatum (idag eller tidigare).",
+  "hFood": "Kost",
+  "diet": "Kosthållning",
+  "diets": {
+   "omnivore": "Allt",
+   "pescatarian": "Pescetarian (fisk, inget kött)",
+   "vegetarian": "Vegetarisk",
+   "vegan": "Vegansk",
+   "halal": "Utan fläskkött (halal-inriktad)"
+  },
+  "allergens": "Allergier (EU-allergener)",
+  "hintAllergens": "Jordnötter och trädnötter är separata grupper. Kryssa i båda om du behöver undvika båda.",
+  "lactose": "Laktosintolerans",
+  "other": "Andra allergier / intoleranser (separera med kommatecken)",
+  "dislikes": "Mat jag inte gillar (separera med kommatecken)",
+  "submit": "Skapa plan",
+  "working": "Vänta …",
+  "daysLeft": "Dagar till tävlingen",
+  "toGo": "Skillnad till målet",
+  "kgUnit": "kg",
+  "previewTitle": "Förhandsvisning: exempeldag",
+  "weekMenuTitle": "Veckomenyer fram till tävlingen",
+  "weekMenuHint": "Det finns en egen meny för varje vecka fram till tävlingen. Välj vecka. Hela menyn för alla veckor finns i PDF:en.",
+  "restSnack": "Vilodag – inget extra mellanmål",
+  "trainDay": "Träning",
+  "restDay": "Vilodag",
+  "pdf": "Ladda ner PDF",
+  "contains": "Innehåller:",
+  "noOption": "Det finns ingen lämplig mall för den här måltiden med dina val. Be om individuell rådgivning.",
+  "errAge": "Välj en åldersgrupp.",
+  "errNum": "Ange giltiga vikter (30–200 kg).",
+  "errDate": "Välj ett giltigt datum.",
+  "errNet": "Anslutningen misslyckades. Försök igen.",
+  "privacyApp": "Dina uppgifter sparas inte på vår server. Sparade planer finns på din enhet, inte hos oss.",
+  "save": "Spara planen på den här enheten",
+  "saved": "Sparad på den här enheten.",
+  "hHistory": "Sparade planer",
+  "hintHistory": "Lagras på din enhet, inte på vår server. Beroende på enhetens inställningar kan säkerhetskopior av enheten (t.ex. iCloud) innehålla dessa uppgifter. En sparad plan innehåller dina uppgifter (t.ex. vikt, allergier, menscykel om den angetts). När du öppnar en plan räknas den om (internet krävs). Om du inte sparar finns inget kvar på enheten.",
+  "noPlans": "Inga sparade planer ännu.",
+  "open": "Öppna",
+  "del": "Ta bort",
+  "clearAll": "Ta bort alla sparade planer",
+  "confirmDel": "Ta bort den här sparade planen?",
+  "confirmClear": "Ta bort alla sparade planer på den här enheten?",
+  "savedOn": "Sparad",
+  "toTarget": "Mål",
+  "foot": "Allmän mall, inte medicinsk eller individuell kostrådgivning. Om du har en sjukdom, svåra allergier eller frågor om din vikt, fråga en läkare eller en legitimerad dietist. Allergeninformationen är generell för ingrediensen; läs alltid ingredienslistan på förpackade produkter.",
+  "trainingTotal": "Total träning: {h} timmar per vecka",
+  "rate": "upp till ca {max} kg",
+  "rateExtra": "upp till ca {max} kg (utan din träning: {base} kg)",
+  "weekLabel": "Vecka {k} av {n} ({from} – {to})",
+  "dUnit": {
+   "one": " dag",
+   "other": " dagar"
+  }
+ },
+ "msg": {
+  "invalid": "Kontrollera dina uppgifter.",
+  "pastDate": "Tävlingsdatumet har redan passerat.",
+  "tooFar": "Tävlingsdatumet ligger för långt fram (högst 400 dagar).",
+  "blockedTotal": "Ingen plan skapas för den här målvikten: den viktminskning som krävs är för stor för att nås säkert. Prata med din tränare om en annan viktklass passar dig bättre.",
+  "blockedTime": "Ingen plan skapas för den här målvikten: den viktminskning som krävs kan inte nås säkert på den tid som återstår. Prata med din tränare om en annan viktklass eller en senare tävling.",
+  "maintain": "Din målvikt är lika med eller högre än din nuvarande vikt. Du behöver inte gå ner i vikt – planen stöttar dig med balanserad idrottskost.",
+  "ok": "Ditt mål ligger inom ett försiktigt intervall. Planen är en allmän mall utan fasta och utan vätskerestriktion.",
+  "warn": {
+   "highLossHighLoad": "Observera: mycket träning tillsammans med en viktminskning nära gränsen ökar risken att äta för lite i förhållande till ditt energibehov. Ät tillräckligt kring träningen och prata med din tränare om målet är realistiskt.",
+   "cycleWeighIn": "Menscykel: din invägning eller tävling infaller sannolikt i en fas då vikten kan vara lite högre på grund av vätskeretention. Det är normalt och ingen anledning att äta eller dricka mindre. Prata med din tränare i god tid (t.ex. om viktklass och tidpunkt). Prognosen är bara en uppskattning.",
+   "cycleFar": "Menscykel: invägningen och tävlingen ligger för långt fram för att din cykel ska kunna förutsägas på ett rimligt sätt. Skapa planen igen när datumet är närmare och du har angett en senare mens.",
+   "taper": "Tävlingsveckan: vi utgår från att du trappar ner träningen, så dina angivna träningstimmar räknas bara delvis."
+  },
+  "progress": {
+   "tooEarly": "För tidigt för en kontroll av framstegen. Väg dig igen minst några dagar efter startdatumet.",
+   "reached": "Du har nått din målvikt. Behåll den med balanserad kost – gå inte ner mer.",
+   "tooFast": "Du går ner i vikt snabbare än vad som är säkert. Ät mer, särskilt kring träningen, och gå inte ner mer förrän du har pratat med din tränare.",
+   "notReachable": "Målvikten kan inte längre nås säkert på den tid som återstår. Prata med din tränare om en annan viktklass eller en senare tävling.",
+   "cycleHigh": "Menscykel: dagens vikt är sannolikt lite högre på grund av vätskeretention. Jämför med ett värde från en liknande cykelfas innan du ändrar något – och ät inte mindre på grund av det.",
+   "cycleLow": "Menscykel: din startvikt togs sannolikt i en fas med mer vatten i kroppen. En del av nedgången kan vara vatten, så de verkliga framstegen är sannolikt mindre.",
+   "behind": "Du ligger lite efter planen. Det är okej: skär inte ner på maten, håll dig till måltiderna och kontrollera igen nästa vecka.",
+   "onTrack": "Du ligger rätt och inom det säkra intervallet. Fortsätt så."
+  },
+  "noOption": "Det finns ingen lämplig mall för den här måltiden med dina val. Be om individuell rådgivning från en kostexpert."
+ },
+ "pdf": {
+  "title": "Kostplan inför tävling",
+  "subtitle": "Allmän mall för idrottskost",
+  "summary": "Dina uppgifter",
+  "competition": "Tävling",
+  "weightToday": "Vikt idag",
+  "targetWeight": "Målvikt",
+  "diet": "Kosthållning",
+  "dietNames": {
+   "omnivore": "Allt",
+   "pescatarian": "Pescetarian",
+   "vegetarian": "Vegetarisk",
+   "vegan": "Vegansk",
+   "halal": "Utan fläskkött (halal-inriktad)"
+  },
+  "allergies": "Allergier / intoleranser",
+  "lactose": "Laktosintolerans",
+  "dislikes": "Ogillar",
+  "none": "inget angivet",
+  "howTitle": "Så fungerar planen",
+  "how": [
+   "Tallriksmodellen: ungefär hälften grönsaker eller frukt, en fjärdedel kolhydrater (t.ex. fullkorn, potatis, ris, hirs), en fjärdedel protein.",
+   "3 huvudmål och 2 mellanmål. Hoppa inte över måltider.",
+   "Drick vatten eller osötat te under hela dagen. Begränsa inte vätskan.",
+   "Kring träning: ett lätt, kolhydratrikt mellanmål (t.ex. banan, riskakor) cirka 1–2 timmar före, därefter protein och kolhydrater.",
+   "Prova inte nya livsmedel under tävlingsveckan.",
+   "Mängderna är hushållsmått och ungefärliga riktlinjer, inte individuella mål."
+  ],
+  "dayPlan": "Dagsplan – exempeldag",
+  "contains": "Innehåller:",
+  "weekPlan": "Veckoplan",
+  "pageWord": "Sida",
+  "slotsShort": {
+   "breakfast": "Frukost",
+   "snack1": "Förmiddagsfika",
+   "lunch": "Lunch",
+   "snack2": "Eftermiddagsfika",
+   "training": "Kring träning",
+   "dinner": "Middag"
+  },
+  "trainingDaysRow": "Träningsdagar per vecka",
+  "weighInRow": "Invägning",
+  "weighIn": {
+   "dayBefore": "dagen före tävlingen",
+   "sameDay": "på tävlingsdagen"
+  },
+  "warnTitle": "Observera",
+  "trainShort": "Träning",
+  "restShort": "Vilodag",
+  "restCell": "Vilodag – inget extra mellanmål",
+  "checkTitle": "Kontrollpunkter varje vecka",
+  "checkIntro": "Väg dig en gång i veckan vid samma tidpunkt (t.ex. på morgonen efter att du gått upp). Om du ligger under gränsen ”Inte under” går du ner för snabbt: ät mer och prata med din tränare. Online kan du göra en kontroll av framstegen med din startvikt och ditt startdatum.",
+  "checkCols": [
+   "Datum",
+   "Planvikt",
+   "Inte under"
+  ],
+  "countTitle": "De sista dagarna före invägning och tävling",
+  "countIntro": "Inga nya livsmedel, ingen fasta, ingen vätskerestriktion. Ät och drick som du är van vid från träningen.",
+  "countTexts": {
+   "normal": "Ät som vanligt: 3 måltider och mellanmål, vatten eller osötat te efter törst. Bara bekant mat, prova inget nytt.",
+   "dayBefore": "Välkända, väl tolererade måltider rika på kolhydrater (t.ex. ris, pasta, potatis, bröd), måttligt med protein, inte för fettrikt. Drick normalt. Ät inte för sent eller för tungt på kvällen.",
+   "weighInDay": "Före invägningen: din vanliga frukost, drick normalt. Efter invägningen: ät och drick direkt (kolhydrater, lite protein, vatten) och fortsätt regelbundet under dagen.",
+   "competition": "Din vanliga frukost cirka 3–4 timmar före första matchen. Mellan matcherna små, lättsmälta kolhydratmellanmål (t.ex. banan, riskakor) och vatten. Efteråt protein och kolhydrater.",
+   "weighInAndCompetition": "Din vanliga frukost i god tid, drick normalt – du behöver inte utesluta något. Efter invägningen: ät och drick (banan, riskakor, vatten). Mellan matcherna små kolhydratmellanmål och vatten, efteråt protein och kolhydrater."
+  },
+  "countNames": {
+   "normal": "Vanlig dag",
+   "dayBefore": "Dagen före invägning",
+   "weighInDay": "Invägningsdag",
+   "competition": "Tävlingsdag",
+   "weighInAndCompetition": "Invägnings- och tävlingsdag"
+  },
+  "fightWeekTitle": "Tävlingsveckan",
+  "trainingRow": "Träning per vecka",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kondition",
+   "strength": "Styrka",
+   "other": "Annat"
+  },
+  "effortShort": "ansträngning",
+  "hoursShort": "h",
+  "loadRow": "Träningsbelastning",
+  "tiers": {
+   "none": "ingen träning angiven",
+   "light": "låg",
+   "moderate": "måttlig",
+   "high": "hög",
+   "veryHigh": "mycket hög"
+  },
+  "rateRow": "Max viktminskning per vecka",
+  "trainingTitle": "Träning och kost",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Din träning är ganska lätt. Planen håller sig till grundmallen."
+   ],
+   "moderate": [
+    "Extra mellanmål på träningsdagar: lätt och kolhydratrikt, cirka 1–2 timmar före träningen eller efteråt. På vilodagar kan du hoppa över det."
+   ],
+   "high": [
+    "Extra mellanmål på träningsdagar: kolhydratrikt, före eller efter träningen. På vilodagar kan du hoppa över det.",
+    "Din träning förbrukar mycket energi. På träningsdagar, lägg till en extra portion kolhydrater (t.ex. ris, potatis, fullkornsbröd) till lunch och middag och hoppa inte över någon måltid."
+   ],
+   "veryHigh": [
+    "Extra mellanmål på träningsdagar: kolhydratrikt, före eller efter träningen. På vilodagar kan du hoppa över det.",
+    "Din träning förbrukar mycket stora mängder energi. På träningsdagar, lägg till en extra portion kolhydrater till lunch och middag och hoppa inte över någon måltid. Vid den här mängden är det bara meningsfullt att gå ner i vikt med stöd av din tränare och en legitimerad dietist."
+   ]
+  },
+  "trainingPace": "En del av din viktminskning kommer från träningen, och därför är en något högre veckotakt möjlig. Det betyder inte att du ska äta mindre. Dra inte ner på måltiderna kring träningen.",
+  "trainingWarn": "Varningstecken på för lite energi: ständig trötthet, sämre prestation, täta infektioner eller skador, yrsel, att frysa, koncentrationssvårigheter, utebliven mens. Om du märker något av detta, prata med din tränare och en läkare och sluta gå ner i vikt.",
+  "limited": "Med dina val finns färre varianter tillgängliga, så rätter upprepas.",
+  "notRecommendedTitle": "Rekommenderas inte",
+  "notRecommended": "Fasta, vätskerestriktion, bastu eller svettkläder, laxermedel eller vätskedrivande medel, bantningspiller och extrema dieter. De är farliga och kan skada både din prestation och din hälsa.",
+  "teenTitle": "För tonåringar",
+  "teen": "Du växer fortfarande och behöver tillräckligt med energi. Prata om kost och viktklass med dina föräldrar eller vårdnadshavare och med din tränare.",
+  "seasonTitle": "Säsongstips",
+  "season": {
+   "winter": "På vintern finns ofta kål, morötter, rödbetor, rotselleri, pumpa och lagrade äpplen.",
+   "spring": "På våren finns ofta spenat, rädisor och de första regionala salladerna.",
+   "summer": "På sommaren finns ofta tomater, paprika, zucchini, gurka och bär.",
+   "autumn": "På hösten finns ofta pumpa, äpplen, päron, kål, rödbetor och svamp."
+  },
+  "seasonNote": "Vad som finns kan variera mellan butiker och marknader.",
+  "importantTitle": "Viktig information",
+  "important": [
+   "Den här planen är en allmän mall och inte medicinsk eller individuell kostrådgivning.",
+   "Om du har en sjukdom, svåra allergiska reaktioner, en ätstörning, tar läkemedel eller har frågor om din vikt, fråga en läkare eller en legitimerad dietist.",
+   "Allergeninformationen är generell för ingrediensen. Förpackade produkter kan skilja sig åt: läs alltid ingredienslistan. Korskontaminering beaktas inte.",
+   "Jordnötter och trädnötter är separata allergengrupper. Endast de grupper du kryssade i har uteslutits.",
+   "Allergier och ogillade livsmedel som angetts som fri text har bara jämförts med ingrediensnamn.",
+   "Appen sparar inte dina uppgifter."
+  ],
+  "cycleRow": "Menscykel (uppskattning)",
+  "cycleTitle": "Menscykel och vikt",
+  "cycleGeneral": [
+   "Din vikt kan förändras under menscykeln, främst på grund av vätskeretention dagarna före och i början av mensen. Det är normalt och har inget med kroppsfett att göra.",
+   "Väg dig helst i en liknande cykelfas när du jämför. Om din vikt går upp en kort stund, ät eller drick inte mindre på grund av det.",
+   "Din säkra viktminskning per vecka ändras inte av din menscykel."
+  ],
+  "cycleActive": [
+   "Veckoplanen markerar väntade mensdagar (”Mens vänt.”) och dagar med möjlig vätskeretention (”Vatten möjl.”). Det är uppskattningar: stress, träning eller sjukdom kan förskjuta cykeln. Vid hormonella preventivmedel eller mycket oregelbunden cykel är det bättre att utelämna cykeluppgifterna.",
+   "På väntade mensdagar innehåller lunch och middag järnrika rätter när dina val tillåter det (markerade ”(Fe)” i veckoplanen), t.ex. med linser, kikärter, bönor, tofu, spenat eller magert nötkött. Kombinera dem med en C-vitaminkälla som paprika, tomater eller apelsiner: det hjälper kroppen att ta upp järn från växtbaserad mat.",
+   "Om din mens är kraftig eller mycket oregelbunden, eller om du ständigt är trött eller misstänker järnbrist, fråga en läkare. Börja inte ta järntillskott på egen hand."
+  ],
+  "cyclePeriodShort": "Mens vänt.",
+  "cycleWaterShort": "Vatten möjl.",
+  "missing": "Det finns ingen lämplig mall för den här måltiden med dina val. Be om individuell rådgivning.",
+  "adult": "Vuxen",
+  "teenLabel": "Tonåring",
+  "inDays0": "idag",
+  "inDays": {
+   "one": "om {n} dag",
+   "other": "om {n} dagar"
+  },
+  "day": "Dag {n}",
+  "weekTitle": "Veckoplan – vecka {k} av {n} ({from} – {to})",
+  "rate": "upp till ca {max} kg",
+  "rateExtra": "upp till ca {max} kg (utan träning: {base} kg)",
+  "cycleRowText": {
+   "one": "Senaste mens från {date}, cykellängd {len} dag",
+   "other": "Senaste mens från {date}, cykellängd {len} dagar"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Havregryn",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Fullkornsbröd",
+    "amt": "2 skivor"
+   },
+   "noodles": {
+    "name": "Fullkornspasta",
+    "amt": "80 g (torrvikt)"
+   },
+   "rice": {
+    "name": "Ris",
+    "amt": "70 g (torrvikt)"
+   },
+   "millet": {
+    "name": "Hirs",
+    "amt": "60 g (torrvikt)"
+   },
+   "buckwheat": {
+    "name": "Bovete",
+    "amt": "60 g (torrvikt)"
+   },
+   "potato": {
+    "name": "Potatis",
+    "amt": "3 medelstora"
+   },
+   "polenta": {
+    "name": "Polenta (majsmjöl)",
+    "amt": "60 g (torrvikt)"
+   },
+   "riceCakes": {
+    "name": "Riskakor",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (torrvikt)"
+   },
+   "couscous": {
+    "name": "Fullkornscouscous",
+    "amt": "70 g (torrvikt)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (torrvikt)"
+   },
+   "sweetPotato": {
+    "name": "Sötpotatis",
+    "amt": "1 medelstor"
+   },
+   "wrap": {
+    "name": "Fullkornstortilla",
+    "amt": "1 stor"
+   },
+   "milk": {
+    "name": "Mjölk",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Naturell yoghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Magert kvarg (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Hårdost (t.ex. Bergkäse)",
+    "amt": "2 skivor (ca 30 g)"
+   },
+   "oatMilk": {
+    "name": "Havredryck",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojayoghurt (osötad)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ boll (ca 60 g)"
+   },
+   "feta": {
+    "name": "Fetaost",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Ägg",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kycklingbröst",
+    "amt": "1 portion (handflatestor, ca 120 g)"
+   },
+   "turkey": {
+    "name": "Kalkonbröst",
+    "amt": "1 portion (handflatestor, ca 120 g)"
+   },
+   "beef": {
+    "name": "Magert nötkött",
+    "amt": "1 portion (handflatestor, ca 120 g)"
+   },
+   "ham": {
+    "name": "Skinka",
+    "amt": "3 skivor"
+   },
+   "salmon": {
+    "name": "Lax",
+    "amt": "1 filé (ca 120 g)"
+   },
+   "trout": {
+    "name": "Öring",
+    "amt": "1 filé (ca 120 g)"
+   },
+   "cod": {
+    "name": "Torsk",
+    "amt": "1 filé (ca 120 g)"
+   },
+   "tuna": {
+    "name": "Tonfisk (konserv, i vatten)",
+    "amt": "1 liten burk (ca 80 g)"
+   },
+   "lentils": {
+    "name": "Linser",
+    "amt": "70 g (torrvikt)"
+   },
+   "chickpeas": {
+    "name": "Kikärter",
+    "amt": "100 g (kokta)"
+   },
+   "kidney": {
+    "name": "Kidneybönor",
+    "amt": "80 g (kokta)"
+   },
+   "blackBeans": {
+    "name": "Svarta bönor",
+    "amt": "80 g (kokta)"
+   },
+   "peas": {
+    "name": "Gröna ärtor",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 msk"
+   },
+   "peanutButter": {
+    "name": "Jordnötssmör",
+    "amt": "1 msk"
+   },
+   "walnuts": {
+    "name": "Valnötter",
+    "amt": "1 liten handfull"
+   },
+   "almonds": {
+    "name": "Mandlar",
+    "amt": "1 liten handfull"
+   },
+   "cashews": {
+    "name": "Cashewnötter",
+    "amt": "1 liten handfull"
+   },
+   "pumpkinSeeds": {
+    "name": "Pumpafrön",
+    "amt": "1 msk"
+   },
+   "apple": {
+    "name": "Äpple",
+    "amt": "1 helt"
+   },
+   "pear": {
+    "name": "Päron",
+    "amt": "1 helt"
+   },
+   "banana": {
+    "name": "Banan",
+    "amt": "1 hel"
+   },
+   "orange": {
+    "name": "Apelsin",
+    "amt": "1 hel"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Dadlar",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Bär (färska eller frysta)",
+    "amt": "1 stor handfull"
+   },
+   "carrot": {
+    "name": "Morötter",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaidopumpa",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kål",
+    "amt": "2 nävar"
+   },
+   "spinach": {
+    "name": "Spenat",
+    "amt": "1 stor handfull"
+   },
+   "broccoli": {
+    "name": "Broccoli",
+    "amt": "2 nävar"
+   },
+   "tomato": {
+    "name": "Tomater",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Aubergine",
+    "amt": "1 liten"
+   },
+   "olives": {
+    "name": "Oliver",
+    "amt": "1 liten handfull"
+   },
+   "cucumber": {
+    "name": "Gurka",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 hel"
+   },
+   "zucchini": {
+    "name": "Zucchini",
+    "amt": "1 liten"
+   },
+   "mushrooms": {
+    "name": "Svamp",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Rödbetor",
+    "amt": "2 små"
+   },
+   "salad": {
+    "name": "Bladsallad",
+    "amt": "1 stor portion"
+   },
+   "celeriac": {
+    "name": "Rotselleri",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapsolja",
+    "amt": "1 msk"
+   },
+   "oliveOil": {
+    "name": "Olivolja",
+    "amt": "1 msk"
+   },
+   "pumpkinOil": {
+    "name": "Steiermarkisk pumpafröolja",
+    "amt": "1 tsk"
+   },
+   "honey": {
+    "name": "Honung",
+    "amt": "1 tsk"
+   }
+  },
+  "dishes": {
+   "b1": "Havregrynsgröt med mjölk, äpple och valnötter",
+   "b2": "Havregrynsgröt med havredryck, banan och pumpafrön",
+   "b3": "Skyrskål med bär, pumpafrön och honung",
+   "b4": "Fullkornsbröd med ägg, tomat och gurka",
+   "b5": "Fullkornsbröd med kvarg, paprika och gurka",
+   "b6": "Hirsgröt med päron och pumpafrön",
+   "b7": "Sojayoghurt med banan, bär och pumpafrön",
+   "b8": "Äggröra med paprika och stekt potatis",
+   "b9": "Hirsgröt med mandlar och äpple",
+   "b10": "Skyr med mango, kiwi och havregryn",
+   "b11": "Fullkornsbröd med avokado och ägg",
+   "b12": "Havregrynsgröt med mango och cashewnötter",
+   "b13": "Quinoagröt med havredryck, kiwi och mandlar",
+   "s1": "Äpple med valnötter",
+   "s2": "Fullkornsbröd med jordnötssmör och banan",
+   "s3": "Naturell yoghurt med bär",
+   "s4": "Morots- och gurkstavar med hummus",
+   "s5": "Päron med pumpafrön",
+   "s6": "Magert kvarg med bär och honung",
+   "s7": "Riskakor med banan",
+   "s8": "Hårdkokta ägg med tomater",
+   "s9": "Apelsin med mandlar",
+   "s10": "Sojayoghurt med banan",
+   "s11": "Äpple med pumpafrön",
+   "s12": "Skyr med mango",
+   "s13": "Dadlar med mandlar",
+   "s14": "Mozzarella med tomater",
+   "s15": "Fullkornsbröd med avokado",
+   "s16": "Mango med cashewnötter",
+   "s17": "Kiwi med naturell yoghurt",
+   "t1": "Riskakor med honung och banan",
+   "t2": "Skyr med havregryn och bär",
+   "t3": "Fullkornsbröd med kvarg och banan",
+   "t4": "Riskakor med jordnötssmör och banan",
+   "t5": "Sojayoghurt med havregryn och banan",
+   "t6": "Hirsgröt med banan",
+   "t7": "Risskål med frukt, bär och banan",
+   "t8": "Naturell yoghurt med havregryn och äpple",
+   "t9": "Dadlar med banan och mandlar",
+   "t10": "Fullkornstortilla med jordnötssmör och banan",
+   "l1": "Kycklingbröst med ris och broccoli",
+   "l2": "Linsgryta med morötter, potatis och rotselleri",
+   "l3": "Lax med persiljepotatis och spenat",
+   "l4": "Fullkornspasta med tomatsås och kalkonstrimlor",
+   "l5": "Kikärts- och grönsakspanna med hirs",
+   "l6": "Tofu- och grönsakswok med ris",
+   "l7": "Öring med potatis och kålsallad",
+   "l8": "Magert nötkött med bovete och grönsaker",
+   "l9": "Grönsaksomelett med sallad och fullkornsbröd",
+   "l10": "Tonfisk- och bönsallad med fullkornsbröd",
+   "l11": "Quinoaskål med avokado, kikärter och tomater",
+   "l12": "Kycklingbröst med couscous och aubergine- och paprikagrönsaker",
+   "l13": "Torsk med sötpotatis och broccoli",
+   "l14": "Fullkornstortilla med kalkonbröst, sallad och avokado",
+   "l15": "Grekisk sallad med fetaost, oliver och fullkornsbröd",
+   "l16": "Ris med svarta bönor, paprika och avokado",
+   "d1": "Hokkaidopumpasoppa med pumpafröolja och fullkornsbröd",
+   "d2": "Grönsakspanna med ägg och potatis",
+   "d3": "Kycklingbröst med ugnsgrönsaker och potatis",
+   "d4": "Fullkornspasta med spenat och kvarg",
+   "d5": "Panna med lax, grönsaker och ris",
+   "d6": "Tofu- och pumpacurry med ris",
+   "d7": "Potatissallad med ägg, gurka och bladsallad",
+   "d8": "Fullkornsbröd med skinka, ost och sallad",
+   "d9": "Kikärts- och spenatgryta med ris",
+   "d10": "Kalkonbröst med polenta och grönsaker",
+   "d11": "Sötpotatis- och linscurry med spenat",
+   "d12": "Fullkornspasta med aubergine, tomater och mozzarella",
+   "d13": "Lax med quinoa och gröna ärtor",
+   "d14": "Bulgur- och grönsakspanna med ägg",
+   "d15": "Tofu- och risskål med avokado och morötter"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 skiva",
+   "o3": "½",
+   "o4": "50 g (torrvikt)",
+   "o5": "1 liten",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (spannmål)",
+   "crustaceans": "Kräftdjur",
+   "eggs": "Ägg",
+   "fish": "Fisk",
+   "peanuts": "Jordnötter",
+   "soy": "Soja",
+   "milk": "Mjölk",
+   "nuts": "Trädnötter",
+   "celery": "Selleri",
+   "mustard": "Senap",
+   "sesame": "Sesamfrön",
+   "sulphites": "Sulfiter",
+   "lupin": "Lupin",
+   "molluscs": "Blötdjur"
+  },
+  "slots": {
+   "breakfast": "Frukost",
+   "snack1": "Förmiddagsfika",
+   "lunch": "Lunch",
+   "snack2": "Eftermiddagsfika (kring träning)",
+   "dinner": "Middag",
+   "training": "Kring träning (på träningsdagar)"
+  }
+ }
+}

@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "hu",
+  "name": "Magyar",
+  "flag": "hu",
+  "decimal": ",",
+  "date": "YYYY.MM.DD.",
+  "short": "MM.DD."
+ },
+ "weekdays": [
+  "Vas",
+  "Hét",
+  "Ked",
+  "Sze",
+  "Csü",
+  "Pén",
+  "Szo"
+ ],
+ "ui": {
+  "title": "Versenytáplálkozási tervező",
+  "intro": "Add meg a testsúlyodat, a verseny dátumát és a célsúlyodat. Egy általános, kiegyensúlyozott étkezési sablont kapsz PDF-ben – éhezés, folyadékkorlátozás és szélsőséges diéták nélkül.",
+  "privacy": "A megadott adatokat nem tároljuk.",
+  "hBasics": "Az adataid",
+  "age": "Korcsoport",
+  "ageEmpty": "Válassz",
+  "teen": "Tinédzser (18 év alatt)",
+  "adult": "Felnőtt (18 évtől)",
+  "sex": "Nem",
+  "sexNone": "Nem szeretném megadni",
+  "male": "Férfi",
+  "female": "Nő",
+  "hCycle": "Ciklus (nem kötelező)",
+  "hintCycle": "Nem kötelező. Add meg az utolsó menstruáció első napját és a ciklusod hosszát. A terv ekkor megjelöli a várható menstruációs napokat és a lehetséges vízvisszatartású napokat, a menstruációs napokon pedig vasban gazdag ételeket használ. A biztonságos fogyásod emiatt nem változik. Hormonális fogamzásgátlás vagy nagyon szabálytalan ciklus esetén hagyd üresen a mezőket. Semmi nem kerül tárolásra.",
+  "lastPeriod": "Az utolsó menstruáció első napja",
+  "cycleLen": "A ciklus hossza (nap)",
+  "tagPeriod": "Mensz. várh.",
+  "tagWater": "Víz lehets.",
+  "ironTag": "vasban gazdag",
+  "errCycle": "Ellenőrizd a ciklust: a menstruáció kezdete ma vagy legfeljebb 120 nappal ezelőtt, a ciklus hossza 21–40 nap.",
+  "date": "A verseny dátuma",
+  "current": "A mai testsúlyod (kg)",
+  "target": "Célsúly / súlycsoport (kg)",
+  "hTraining": "Az edzéseid",
+  "hintTraining": "Hány órát edzel hetente, és átlagosan mennyire megterhelő az edzés? Minél több az edzés, annál több energiát használ fel a szervezeted – a terv ehhez igazodik.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Állóképesség / kardió",
+   "strength": "Erősítő edzés",
+   "other": "Egyéb (pl. kerékpározás, nyújtás)"
+  },
+  "classes": {
+   "high": "Nagy intenzitás",
+   "mid": "Közepes intenzitás",
+   "low": "Alacsony intenzitás"
+  },
+  "hours": "Óra / hét",
+  "effort": "Erőfeszítés",
+  "hUnit": " ó",
+  "efforts": [
+   "",
+   "nagyon könnyű",
+   "nagyon könnyű",
+   "könnyű",
+   "könnyű",
+   "mérsékelt",
+   "mérsékelt",
+   "nehéz",
+   "nehéz",
+   "nagyon nehéz",
+   "maximális"
+  ],
+  "tiers": {
+   "none": "nincs megadott edzés",
+   "light": "könnyű",
+   "moderate": "mérsékelt",
+   "high": "magas",
+   "veryHigh": "nagyon magas"
+  },
+  "tierLabel": "Edzésterhelés",
+  "rateLabel": "Maximális fogyás hetente",
+  "errTraining": "Ellenőrizd az edzésórákat (összesen legfeljebb heti 40 óra).",
+  "weighIn": "Mérlegelés",
+  "wiBefore": "A verseny előtti napon",
+  "wiSame": "A verseny napján",
+  "trainingDays": "Edzésnapok / hét",
+  "hProgress": "Haladás ellenőrzése",
+  "hintProgress": "Körülbelül egy hét után: add meg a kezdősúlyt és a kezdés dátumát, fent pedig töltsd ki a mai testsúlyt, a célsúlyt, a verseny dátumát és az edzéseket. Semmi nem kerül tárolásra.",
+  "startKg": "Kezdősúly (kg)",
+  "startDate": "A terv kezdési dátuma",
+  "progressBtn": "Haladás ellenőrzése",
+  "progLost": "Eddig leadott",
+  "progRate": "Heti ütem",
+  "progMax": "Biztonságos heti maximum",
+  "progPlanned": "Eddig tervezett",
+  "errProgress": "Add meg a kezdősúlyt és a kezdés dátumát (ma vagy korábban).",
+  "hFood": "Táplálkozás",
+  "diet": "Étrend",
+  "diets": {
+   "omnivore": "Mindent eszem",
+   "pescatarian": "Pescetáriánus (hal, hús nélkül)",
+   "vegetarian": "Vegetáriánus",
+   "vegan": "Vegán",
+   "halal": "Sertéshús nélkül (halal-orientált)"
+  },
+  "allergens": "Allergiák (EU-s allergének)",
+  "hintAllergens": "A földimogyoró és a diófélék külön csoportok. Jelöld be mindkettőt, ha mindkettőt kerülnöd kell.",
+  "lactose": "Laktózintolerancia",
+  "other": "Egyéb allergiák / intoleranciák (vesszővel elválasztva)",
+  "dislikes": "Ételek, amiket nem szeretek (vesszővel elválasztva)",
+  "submit": "Terv készítése",
+  "working": "Kérlek, várj …",
+  "daysLeft": "Napok a versenyig",
+  "toGo": "Eltérés a céltól",
+  "kgUnit": "kg",
+  "previewTitle": "Előnézet: példanap",
+  "weekMenuTitle": "Heti étlapok a versenyig",
+  "weekMenuHint": "A versenyig minden hétre külön étlap készül. Válaszd ki a hetet. Az összes hét teljes étlapja a PDF-ben található.",
+  "restSnack": "Pihenőnap – nincs extra nasi",
+  "trainDay": "Edzés",
+  "restDay": "Pihenőnap",
+  "pdf": "PDF letöltése",
+  "contains": "Tartalmaz:",
+  "noOption": "A választásaid mellett nincs megfelelő sablon ehhez az étkezéshez. Kérj egyéni tanácsot.",
+  "errAge": "Válassz korcsoportot.",
+  "errNum": "Adj meg érvényes testsúlyokat (30–200 kg).",
+  "errDate": "Válassz érvényes dátumot.",
+  "errNet": "A kapcsolat nem sikerült. Próbáld újra.",
+  "privacyApp": "A megadott adatokat nem tároljuk a szerverünkön. A mentett tervek az eszközödön maradnak, nem nálunk.",
+  "save": "Terv mentése erre az eszközre",
+  "saved": "Elmentve erre az eszközre.",
+  "hHistory": "Mentett tervek",
+  "hintHistory": "Az eszközödön tároljuk, nem a szerverünkön. Az eszköz beállításaitól függően az eszközmentések (pl. iCloud) tartalmazhatják ezeket az adatokat. A mentett terv tartalmazza a megadott adataidat (pl. testsúly, allergiák, ciklus, ha megadtad). A terv megnyitásakor újraszámoljuk (internet szükséges). Ha nem mentesz, semmi nem marad az eszközön.",
+  "noPlans": "Még nincs mentett terv.",
+  "open": "Megnyitás",
+  "del": "Törlés",
+  "clearAll": "Az összes mentett terv törlése",
+  "confirmDel": "Törlöd ezt a mentett tervet?",
+  "confirmClear": "Törlöd az összes mentett tervet ezen az eszközön?",
+  "savedOn": "Mentve",
+  "toTarget": "Cél",
+  "foot": "Általános sablon, nem orvosi vagy egyéni táplálkozási tanács. Ha egészségügyi problémád, súlyos allergiád vagy a testsúlyoddal kapcsolatos kérdésed van, fordulj orvoshoz vagy regisztrált dietetikushoz. Az allergénekre vonatkozó információ az alapanyagra általánosan érvényes; csomagolt termékeknél mindig olvasd el az összetevők listáját.",
+  "trainingTotal": "Összes edzés: heti {h} óra",
+  "rate": "legfeljebb kb. {max} kg",
+  "rateExtra": "legfeljebb kb. {max} kg (az edzéseid nélkül: {base} kg)",
+  "weekLabel": "{k}. hét / {n} ({from} – {to})",
+  "dUnit": {
+   "one": " nap",
+   "other": " nap"
+  }
+ },
+ "msg": {
+  "invalid": "Ellenőrizd a megadott adatokat.",
+  "pastDate": "A verseny dátuma a múltban van.",
+  "tooFar": "A verseny dátuma túl messze van (legfeljebb 400 nap).",
+  "blockedTotal": "Ehhez a célsúlyhoz nem készül terv: a szükséges fogyás túl nagy ahhoz, hogy biztonságosan elérhető legyen. Beszélj az edződdel arról, hogy egy másik súlycsoport nem lenne-e jobb számodra.",
+  "blockedTime": "Ehhez a célsúlyhoz nem készül terv: a szükséges fogyás a hátralévő időben nem érhető el biztonságosan. Beszélj az edződdel egy másik súlycsoportról vagy egy későbbi versenyről.",
+  "maintain": "A célsúlyod megegyezik a jelenlegi testsúlyoddal vagy annál magasabb. Nem kell fogynod – a terv kiegyensúlyozott sporttáplálkozással támogat.",
+  "ok": "A célod óvatos tartományon belül van. A terv általános sablon, éhezés és folyadékkorlátozás nélkül.",
+  "warn": {
+   "highLossHighLoad": "Vigyázat: sok edzés a határhoz közeli fogyással együtt növeli annak kockázatát, hogy az energiaszükségletedhez képest túl keveset eszel. Edzés körül egyél eleget, és beszélj az edződdel arról, hogy reális-e a cél.",
+   "cycleWeighIn": "Ciklus: a mérlegelésed vagy a versenyed valószínűleg olyan szakaszra esik, amikor a testsúlyod a vízvisszatartás miatt kicsit magasabb lehet. Ez normális, és nem ok arra, hogy kevesebbet egyél vagy igyál. Beszélj időben az edződdel (pl. a súlycsoportról és az időzítésről). Az előrejelzés csak becslés.",
+   "cycleFar": "Ciklus: a mérlegelés és a verseny túl messze van ahhoz, hogy a ciklusodat értelmesen előre lehessen jelezni. Készítsd el újra a tervet, ha közelebb lesz a dátum, és újabb menstruációt adtál meg.",
+   "taper": "Versenyhét: feltételezzük, hogy csökkented az edzést, ezért a megadott edzésórák csak részben számítanak."
+  },
+  "progress": {
+   "tooEarly": "Még korai a haladás ellenőrzése. Legalább néhány nappal a kezdési dátum után mérd meg újra a testsúlyodat.",
+   "reached": "Elérted a célsúlyodat. Tartsd meg kiegyensúlyozott étkezéssel – ne fogyj tovább.",
+   "tooFast": "A biztonságosnál gyorsabban fogysz. Egyél többet, különösen edzés körül, és ne fogyj tovább, amíg nem beszéltél az edződdel.",
+   "notReachable": "A célsúly a hátralévő időben már nem érhető el biztonságosan. Beszélj az edződdel egy másik súlycsoportról vagy egy későbbi versenyről.",
+   "cycleHigh": "Ciklus: a mai testsúlyod valószínűleg a vízvisszatartás miatt kicsit magasabb. Mielőtt bármit megváltoztatnál, hasonlítsd össze egy hasonló ciklusszakaszból származó értékkel – és ne egyél emiatt kevesebbet.",
+   "cycleLow": "Ciklus: a kezdősúlyodat valószínűleg olyan szakaszban mérted, amikor több víz volt a szervezetedben. A leadott súly egy része víz lehet, így a valódi haladás valószínűleg kisebb.",
+   "behind": "Kicsit le vagy maradva a tervtől. Ez rendben van: ne csökkentsd az ételadagokat, tartsd magad az étkezésekhez, és a jövő héten ellenőrizd újra.",
+   "onTrack": "Jó úton haladsz, és a biztonságos tartományon belül vagy. Csak így tovább."
+  },
+  "noOption": "A választásaid mellett nincs megfelelő sablon ehhez az étkezéshez. Kérj egyéni tanácsot táplálkozási szakembertől."
+ },
+ "pdf": {
+  "title": "Versenytáplálkozási terv",
+  "subtitle": "Általános sablon sporttáplálkozáshoz",
+  "summary": "Az adataid",
+  "competition": "Verseny",
+  "weightToday": "Mai testsúly",
+  "targetWeight": "Célsúly",
+  "diet": "Étrend",
+  "dietNames": {
+   "omnivore": "Mindent eszem",
+   "pescatarian": "Pescetáriánus",
+   "vegetarian": "Vegetáriánus",
+   "vegan": "Vegán",
+   "halal": "Sertéshús nélkül (halal-orientált)"
+  },
+  "allergies": "Allergiák / intoleranciák",
+  "lactose": "Laktózintolerancia",
+  "dislikes": "Nem szeretett ételek",
+  "none": "nincs megadva",
+  "howTitle": "Hogyan működik a terv",
+  "how": [
+   "Tányérmódszer: nagyjából a fele zöldség vagy gyümölcs, negyede szénhidrát (pl. teljes kiőrlésű gabona, burgonya, rizs, köles), negyede fehérje.",
+   "3 főétkezés és 2 nasi. Ne hagyj ki étkezést.",
+   "Egész nap igyál vizet vagy cukrozatlan teát. Ne korlátozd a folyadékot.",
+   "Edzés körül: könnyű, szénhidrátban gazdag nasi (pl. banán, puffasztott rizskorong) kb. 1–2 órával előtte, utána pedig fehérje és szénhidrát.",
+   "A versenyhéten ne próbálj ki új ételeket.",
+   "A mennyiségek háztartási mértékek és hozzávetőleges irányadó értékek, nem egyéni célok."
+  ],
+  "dayPlan": "Napi terv – példanap",
+  "contains": "Tartalmaz:",
+  "weekPlan": "Heti terv",
+  "pageWord": "Oldal",
+  "slotsShort": {
+   "breakfast": "Reggeli",
+   "snack1": "Tízórai",
+   "lunch": "Ebéd",
+   "snack2": "Uzsonna",
+   "training": "Edzés körül",
+   "dinner": "Vacsora"
+  },
+  "trainingDaysRow": "Edzésnapok hetente",
+  "weighInRow": "Mérlegelés",
+  "weighIn": {
+   "dayBefore": "a verseny előtti napon",
+   "sameDay": "a verseny napján"
+  },
+  "warnTitle": "Megjegyzés",
+  "trainShort": "Edzés",
+  "restShort": "Pihenő",
+  "restCell": "Pihenőnap – nincs extra nasi",
+  "checkTitle": "Heti ellenőrzőpontok",
+  "checkIntro": "Hetente egyszer, mindig ugyanabban az időpontban mérd meg magad (pl. reggel, felkelés után). Ha a \"nem alatta\" határ alatt vagy, túl gyorsan fogysz: egyél többet, és beszélj az edződdel. Online elvégezheted a haladás ellenőrzését a kezdősúllyal és a kezdési dátummal.",
+  "checkCols": [
+   "Dátum",
+   "Tervezett súly",
+   "Nem alatta"
+  ],
+  "countTitle": "Az utolsó napok a mérlegelés és a verseny előtt",
+  "countIntro": "Semmi új étel, semmi éhezés, semmi folyadékkorlátozás. Úgy egyél és igyál, ahogy az edzéseken megszoktad.",
+  "countTexts": {
+   "normal": "Egyél a megszokott módon: 3 étkezés és nasik, víz vagy cukrozatlan tea szomjúság szerint. Csak ismert ételek, ne próbálj ki semmi újat.",
+   "dayBefore": "Ismert, jól tolerált, szénhidrátban gazdag ételek (pl. rizs, tészta, burgonya, kenyér), mérsékelt fehérje, nem túl zsíros. Igyál a megszokott módon. Este ne egyél túl későn vagy túl nehezen.",
+   "weighInDay": "A mérlegelés előtt: a szokásos reggelid, igyál a megszokott módon. A mérlegelés után: azonnal egyél és igyál (szénhidrát, kevés fehérje, víz), és napközben is folytasd rendszeresen.",
+   "competition": "A szokásos reggelid kb. 3–4 órával az első mérkőzés előtt. A mérkőzések között kis, könnyen emészthető szénhidrátos nasik (pl. banán, puffasztott rizskorong) és víz. Utána fehérje és szénhidrát.",
+   "weighInAndCompetition": "A szokásos reggelid jó időben, igyál a megszokott módon – semmit nem kell kihagynod. A mérlegelés után egyél és igyál (banán, puffasztott rizskorong, víz). A mérkőzések között kis szénhidrátos nasik és víz, utána fehérje és szénhidrát."
+  },
+  "countNames": {
+   "normal": "Normál nap",
+   "dayBefore": "A mérlegelés előtti nap",
+   "weighInDay": "Mérlegelés napja",
+   "competition": "Verseny napja",
+   "weighInAndCompetition": "Mérlegelés és verseny napja"
+  },
+  "fightWeekTitle": "Versenyhét",
+  "trainingRow": "Edzés hetente",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardió",
+   "strength": "Erő",
+   "other": "Egyéb"
+  },
+  "effortShort": "erőfesz.",
+  "hoursShort": "ó",
+  "loadRow": "Edzésterhelés",
+  "tiers": {
+   "none": "nincs megadott edzés",
+   "light": "könnyű",
+   "moderate": "mérsékelt",
+   "high": "magas",
+   "veryHigh": "nagyon magas"
+  },
+  "rateRow": "Max. fogyás hetente",
+  "trainingTitle": "Edzés és táplálkozás",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Az edzésed meglehetősen könnyű. A terv az alapsablonnál marad."
+   ],
+   "moderate": [
+    "Extra nasi az edzésnapokon: könnyű és szénhidrátban gazdag, kb. 1–2 órával az edzés előtt vagy utána. Pihenőnapokon kihagyhatod."
+   ],
+   "high": [
+    "Extra nasi az edzésnapokon: szénhidrátban gazdag, edzés előtt vagy után. Pihenőnapokon kihagyhatod.",
+    "Az edzésed sok energiát használ fel. Edzésnapokon az ebédhez és a vacsorához adj hozzá egy extra adag szénhidrátot (pl. rizs, burgonya, teljes kiőrlésű kenyér), és ne hagyj ki egyetlen étkezést sem."
+   ],
+   "veryHigh": [
+    "Extra nasi az edzésnapokon: szénhidrátban gazdag, edzés előtt vagy után. Pihenőnapokon kihagyhatod.",
+    "Az edzésed nagyon sok energiát használ fel. Edzésnapokon az ebédhez és a vacsorához adj hozzá egy extra adag szénhidrátot, és ne hagyj ki egyetlen étkezést sem. Ekkora terhelésnél a fogyásnak csak az edződ és egy regisztrált dietetikus támogatásával van értelme."
+   ]
+  },
+  "trainingPace": "A fogyásod egy része az edzésből származik, ezért kicsit magasabb heti ütem is lehetséges. Ez nem jelenti azt, hogy kevesebbet kellene enned. Ne csökkentsd az edzés körüli étkezéseket.",
+  "trainingWarn": "Az energiahiány figyelmeztető jelei: állandó fáradtság, teljesítménycsökkenés, gyakori fertőzések vagy sérülések, szédülés, fázékonyság, koncentrációs nehézségek, kimaradó menstruáció. Ha ezeket észleled, beszélj az edződdel és egy orvossal, és hagyd abba a fogyást.",
+  "limited": "A választásaiddal kevesebb változat érhető el, ezért az ételek ismétlődnek.",
+  "notRecommendedTitle": "Nem ajánlott",
+  "notRecommended": "Éhezés, folyadékkorlátozás, szauna vagy izzadós ruha, hashajtók vagy vízhajtók, fogyasztótabletták és szélsőséges diéták. Veszélyesek, és árthatnak a teljesítményednek és az egészségednek.",
+  "teenTitle": "Tinédzsereknek",
+  "teen": "Még növekedésben vagy, és elegendő energiára van szükséged. Beszéld meg a táplálkozást és a súlycsoportot a szüleiddel vagy gondviselőiddel és az edződdel.",
+  "seasonTitle": "Szezonális tippek",
+  "season": {
+   "winter": "Télen gyakran kapható káposzta, sárgarépa, cékla, zellergumó, tök és tárolt alma.",
+   "spring": "Tavasszal gyakran kapható spenót, retek és az első helyi saláták.",
+   "summer": "Nyáron gyakran kapható paradicsom, paprika, cukkini, uborka és bogyós gyümölcsök.",
+   "autumn": "Ősszel gyakran kapható tök, alma, körte, káposzta, cékla és gomba."
+  },
+  "seasonNote": "A kínálat boltonként vagy piaconként eltérhet.",
+  "importantTitle": "Fontos megjegyzések",
+  "important": [
+   "Ez a terv általános sablon, nem orvosi vagy egyéni táplálkozási tanács.",
+   "Ha egészségügyi problémád, súlyos allergiás reakcióid vannak, evészavarod van, gyógyszert szedsz, vagy kérdésed van a testsúlyoddal kapcsolatban, fordulj orvoshoz vagy regisztrált dietetikushoz.",
+   "Az allergénekre vonatkozó információ az alapanyagra általánosan érvényes. A csomagolt termékek eltérhetnek: mindig olvasd el az összetevők listáját. A keresztszennyeződést nem vettük figyelembe.",
+   "A földimogyoró és a diófélék külön allergéncsoportok. Csak a bejelölt csoportokat zártuk ki.",
+   "A szabad szövegként megadott allergiákat és nem szeretett ételeket csak az alapanyagok nevével vetettük össze.",
+   "Az alkalmazás nem tárolja a megadott adataidat."
+  ],
+  "cycleRow": "Ciklus (becslés)",
+  "cycleTitle": "Ciklus és testsúly",
+  "cycleGeneral": [
+   "A testsúlyod a ciklusod során változhat, főként a menstruáció előtti napokban és az elején fellépő vízvisszatartás miatt. Ez normális, és semmi köze a testzsírhoz.",
+   "Összehasonlításhoz, ha lehetséges, a ciklus hasonló szakaszában mérd meg magad. Ha a testsúlyod rövid időre megemelkedik, ne egyél vagy igyál emiatt kevesebbet.",
+   "A biztonságos heti fogyásod a ciklusod miatt nem változik."
+  ],
+  "cycleActive": [
+   "A heti terv megjelöli a várható menstruációs napokat (\"Mensz. várh.\") és a lehetséges vízvisszatartású napokat (\"Víz lehets.\"). Ezek becslések: a stressz, az edzés vagy a betegség eltolhatja a ciklusodat. Hormonális fogamzásgátlás vagy nagyon szabálytalan ciklus esetén jobb, ha nem adod meg a ciklust.",
+   "A várható menstruációs napokon az ebéd és a vacsora vasban gazdag ételeket tartalmaz, ha a választásaid ezt lehetővé teszik (a heti tervben \"(Fe)\" jelöli), pl. lencsével, csicseriborsóval, babbal, tofuval, spenóttal vagy sovány marhahússal. Kombináld C-vitamin-forrással, például paprikával, paradicsommal vagy narancsal: ez segít a szervezetednek felszívni a növényi ételekből származó vasat.",
+   "Ha a menstruációd erős vagy nagyon szabálytalan, állandóan fáradt vagy, vagy vashiányra gyanakszol, fordulj orvoshoz. Ne kezdj el magadtól vaspótlót szedni."
+  ],
+  "cyclePeriodShort": "Mensz. várh.",
+  "cycleWaterShort": "Víz lehets.",
+  "missing": "A választásaid mellett nincs megfelelő sablon ehhez az étkezéshez. Kérj egyéni tanácsot.",
+  "adult": "Felnőtt",
+  "teenLabel": "Tinédzser",
+  "inDays0": "ma",
+  "inDays": {
+   "one": "{n} nap múlva",
+   "other": "{n} nap múlva"
+  },
+  "day": "{n}. nap",
+  "weekTitle": "Heti terv – {k}. hét / {n} ({from} – {to})",
+  "rate": "legfeljebb kb. {max} kg",
+  "rateExtra": "legfeljebb kb. {max} kg (edzés nélkül: {base} kg)",
+  "cycleRowText": {
+   "one": "Utolsó menstruáció: {date}, a ciklus hossza {len} nap",
+   "other": "Utolsó menstruáció: {date}, a ciklus hossza {len} nap"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Zabpehely",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Teljes kiőrlésű kenyér",
+    "amt": "2 szelet"
+   },
+   "noodles": {
+    "name": "Teljes kiőrlésű tészta",
+    "amt": "80 g (szárazon mérve)"
+   },
+   "rice": {
+    "name": "Rizs",
+    "amt": "70 g (szárazon mérve)"
+   },
+   "millet": {
+    "name": "Köles",
+    "amt": "60 g (szárazon mérve)"
+   },
+   "buckwheat": {
+    "name": "Hajdina",
+    "amt": "60 g (szárazon mérve)"
+   },
+   "potato": {
+    "name": "Burgonya",
+    "amt": "3 közepes"
+   },
+   "polenta": {
+    "name": "Puliszka (kukoricadara)",
+    "amt": "60 g (szárazon mérve)"
+   },
+   "riceCakes": {
+    "name": "Puffasztott rizskorong",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (szárazon mérve)"
+   },
+   "couscous": {
+    "name": "Teljes kiőrlésű kuszkusz",
+    "amt": "70 g (szárazon mérve)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (szárazon mérve)"
+   },
+   "sweetPotato": {
+    "name": "Édesburgonya",
+    "amt": "1 közepes"
+   },
+   "wrap": {
+    "name": "Teljes kiőrlésű tortilla (wrap)",
+    "amt": "1 nagy"
+   },
+   "milk": {
+    "name": "Tej",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Natúr joghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Sovány túró (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Kemény sajt (pl. Bergkäse)",
+    "amt": "2 szelet (kb. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Zabital",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Szójajoghurt (cukrozatlan)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ gomolya (kb. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Tojás",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Csirkemell",
+    "amt": "1 adag (tenyérnyi, kb. 120 g)"
+   },
+   "turkey": {
+    "name": "Pulykamell",
+    "amt": "1 adag (tenyérnyi, kb. 120 g)"
+   },
+   "beef": {
+    "name": "Sovány marhahús",
+    "amt": "1 adag (tenyérnyi, kb. 120 g)"
+   },
+   "ham": {
+    "name": "Sonka",
+    "amt": "3 szelet"
+   },
+   "salmon": {
+    "name": "Lazac",
+    "amt": "1 filé (kb. 120 g)"
+   },
+   "trout": {
+    "name": "Pisztráng",
+    "amt": "1 filé (kb. 120 g)"
+   },
+   "cod": {
+    "name": "Tőkehal",
+    "amt": "1 filé (kb. 120 g)"
+   },
+   "tuna": {
+    "name": "Tonhal (konzerv, vizes)",
+    "amt": "1 kis doboz (kb. 80 g)"
+   },
+   "lentils": {
+    "name": "Lencse",
+    "amt": "70 g (szárazon mérve)"
+   },
+   "chickpeas": {
+    "name": "Csicseriborsó",
+    "amt": "100 g (főzve)"
+   },
+   "kidney": {
+    "name": "Vörös bab",
+    "amt": "80 g (főzve)"
+   },
+   "blackBeans": {
+    "name": "Fekete bab",
+    "amt": "80 g (főzve)"
+   },
+   "peas": {
+    "name": "Zöldborsó",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Humusz",
+    "amt": "3 evőkanál"
+   },
+   "peanutButter": {
+    "name": "Mogyoróvaj",
+    "amt": "1 evőkanál"
+   },
+   "walnuts": {
+    "name": "Dió",
+    "amt": "1 kis marék"
+   },
+   "almonds": {
+    "name": "Mandula",
+    "amt": "1 kis marék"
+   },
+   "cashews": {
+    "name": "Kesudió",
+    "amt": "1 kis marék"
+   },
+   "pumpkinSeeds": {
+    "name": "Tökmag",
+    "amt": "1 evőkanál"
+   },
+   "apple": {
+    "name": "Alma",
+    "amt": "1 egész"
+   },
+   "pear": {
+    "name": "Körte",
+    "amt": "1 egész"
+   },
+   "banana": {
+    "name": "Banán",
+    "amt": "1 egész"
+   },
+   "orange": {
+    "name": "Narancs",
+    "amt": "1 egész"
+   },
+   "kiwi": {
+    "name": "Kivi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mangó",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datolya",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Bogyós gyümölcsök (frissen vagy fagyasztva)",
+    "amt": "1 nagy marék"
+   },
+   "carrot": {
+    "name": "Sárgarépa",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaidó tök",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Káposzta",
+    "amt": "2 ökölnyi"
+   },
+   "spinach": {
+    "name": "Spenót",
+    "amt": "1 nagy marék"
+   },
+   "broccoli": {
+    "name": "Brokkoli",
+    "amt": "2 ökölnyi"
+   },
+   "tomato": {
+    "name": "Paradicsom",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokádó",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Padlizsán",
+    "amt": "1 kicsi"
+   },
+   "olives": {
+    "name": "Olajbogyó",
+    "amt": "1 kis marék"
+   },
+   "cucumber": {
+    "name": "Uborka",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 egész"
+   },
+   "zucchini": {
+    "name": "Cukkini",
+    "amt": "1 kicsi"
+   },
+   "mushrooms": {
+    "name": "Gomba",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Cékla",
+    "amt": "2 kicsi"
+   },
+   "salad": {
+    "name": "Fejes saláta",
+    "amt": "1 nagy adag"
+   },
+   "celeriac": {
+    "name": "Zellergumó",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Repceolaj",
+    "amt": "1 evőkanál"
+   },
+   "oliveOil": {
+    "name": "Olívaolaj",
+    "amt": "1 evőkanál"
+   },
+   "pumpkinOil": {
+    "name": "Stájer tökmagolaj",
+    "amt": "1 teáskanál"
+   },
+   "honey": {
+    "name": "Méz",
+    "amt": "1 teáskanál"
+   }
+  },
+  "dishes": {
+   "b1": "Zabkása tejjel, almával és dióval",
+   "b2": "Zabkása zabitallal, banánnal és tökmaggal",
+   "b3": "Skyr tál bogyós gyümölcsökkel, tökmaggal és mézzel",
+   "b4": "Teljes kiőrlésű kenyér tojással, paradicsommal és uborkával",
+   "b5": "Teljes kiőrlésű kenyér túróval, paprikával és uborkával",
+   "b6": "Köleskása körtével és tökmaggal",
+   "b7": "Szójajoghurt banánnal, bogyós gyümölcsökkel és tökmaggal",
+   "b8": "Rántotta paprikával és serpenyős burgonyával",
+   "b9": "Köleskása mandulával és almával",
+   "b10": "Skyr mangóval, kivivel és zabpehellyel",
+   "b11": "Teljes kiőrlésű kenyér avokádóval és tojással",
+   "b12": "Zabkása mangóval és kesudióval",
+   "b13": "Quinoakása zabitallal, kivivel és mandulával",
+   "s1": "Alma dióval",
+   "s2": "Teljes kiőrlésű kenyér mogyoróvajjal és banánnal",
+   "s3": "Natúr joghurt bogyós gyümölcsökkel",
+   "s4": "Sárgarépa- és uborkapálcikák humusszal",
+   "s5": "Körte tökmaggal",
+   "s6": "Sovány túró bogyós gyümölcsökkel és mézzel",
+   "s7": "Puffasztott rizskorong banánnal",
+   "s8": "Főtt tojás paradicsommal",
+   "s9": "Narancs mandulával",
+   "s10": "Szójajoghurt banánnal",
+   "s11": "Alma tökmaggal",
+   "s12": "Skyr mangóval",
+   "s13": "Datolya mandulával",
+   "s14": "Mozzarella paradicsommal",
+   "s15": "Teljes kiőrlésű kenyér avokádóval",
+   "s16": "Mangó kesudióval",
+   "s17": "Kivi natúr joghurttal",
+   "t1": "Puffasztott rizskorong mézzel és banánnal",
+   "t2": "Skyr zabpehellyel és bogyós gyümölcsökkel",
+   "t3": "Teljes kiőrlésű kenyér túróval és banánnal",
+   "t4": "Puffasztott rizskorong mogyoróvajjal és banánnal",
+   "t5": "Szójajoghurt zabpehellyel és banánnal",
+   "t6": "Köleskása banánnal",
+   "t7": "Rizses gyümölcstál bogyós gyümölcsökkel és banánnal",
+   "t8": "Natúr joghurt zabpehellyel és almával",
+   "t9": "Datolya banánnal és mandulával",
+   "t10": "Teljes kiőrlésű tortilla mogyoróvajjal és banánnal",
+   "l1": "Csirkemell rizzsel és brokkolival",
+   "l2": "Lencsefőzelék sárgarépával, burgonyával és zellergumóval",
+   "l3": "Lazac petrezselymes burgonyával és spenóttal",
+   "l4": "Teljes kiőrlésű tészta paradicsomszósszal és pulykacsíkokkal",
+   "l5": "Csicseriborsós zöldségserpenyő kölessel",
+   "l6": "Tofus zöldségwok rizzsel",
+   "l7": "Pisztráng burgonyával és káposztasalátával",
+   "l8": "Sovány marhahús hajdinával és zöldségekkel",
+   "l9": "Zöldséges omlett salátával és teljes kiőrlésű kenyérrel",
+   "l10": "Tonhal-bab saláta teljes kiőrlésű kenyérrel",
+   "l11": "Quinoa tál avokádóval, csicseriborsóval és paradicsommal",
+   "l12": "Csirkemell teljes kiőrlésű kuszkusszal és padlizsános-paprikás zöldséggel",
+   "l13": "Tőkehal édesburgonyával és brokkolival",
+   "l14": "Teljes kiőrlésű tortilla pulykamellel, salátával és avokádóval",
+   "l15": "Görög saláta fetával, olajbogyóval és teljes kiőrlésű kenyérrel",
+   "l16": "Rizs fekete babbal, paprikával és avokádóval",
+   "d1": "Hokkaidó tökleves tökmagolajjal és teljes kiőrlésű kenyérrel",
+   "d2": "Zöldségserpenyő tojással és burgonyával",
+   "d3": "Csirkemell sült zöldségekkel és burgonyával",
+   "d4": "Teljes kiőrlésű tészta spenóttal és túróval",
+   "d5": "Lazacos zöldséges rizsserpenyő",
+   "d6": "Tofus tökcurry rizzsel",
+   "d7": "Burgonyasaláta tojással, uborkával és fejes salátával",
+   "d8": "Teljes kiőrlésű kenyér sonkával, sajttal és salátával",
+   "d9": "Csicseriborsós-spenótos főzelék rizzsel",
+   "d10": "Pulykamell puliszkával és zöldségekkel",
+   "d11": "Édesburgonyás-lencsés curry spenóttal",
+   "d12": "Teljes kiőrlésű tészta padlizsánnal, paradicsommal és mozzarellával",
+   "d13": "Lazac quinoával és zöldborsóval",
+   "d14": "Bulgurosz zöldségserpenyő tojással",
+   "d15": "Tofus-rizses tál avokádóval és sárgarépával"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 szelet",
+   "o3": "½",
+   "o4": "50 g (szárazon mérve)",
+   "o5": "1 kicsi",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Glutén (gabonafélék)",
+   "crustaceans": "Rákfélék",
+   "eggs": "Tojás",
+   "fish": "Hal",
+   "peanuts": "Földimogyoró",
+   "soy": "Szója",
+   "milk": "Tej",
+   "nuts": "Diófélék",
+   "celery": "Zeller",
+   "mustard": "Mustár",
+   "sesame": "Szezámmag",
+   "sulphites": "Szulfitok",
+   "lupin": "Csillagfürt",
+   "molluscs": "Puhatestűek"
+  },
+  "slots": {
+   "breakfast": "Reggeli",
+   "snack1": "Tízórai",
+   "lunch": "Ebéd",
+   "snack2": "Uzsonna (edzés körül)",
+   "dinner": "Vacsora",
+   "training": "Edzés körül (edzésnapokon)"
+  }
+ }
+}

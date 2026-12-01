@@ -1,0 +1,742 @@
+{
+ "meta": {
+  "code": "ro",
+  "name": "Română",
+  "flag": "ro",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Dum",
+  "Lun",
+  "Mar",
+  "Mie",
+  "Joi",
+  "Vin",
+  "Sâm"
+ ],
+ "ui": {
+  "title": "Planificator de alimentație pentru competiție",
+  "intro": "Introdu greutatea ta, data competiției și greutatea țintă. Primești în PDF un model de alimentație general și echilibrat – fără post, fără restricționarea lichidelor și fără diete extreme.",
+  "privacy": "Datele tale nu sunt salvate.",
+  "hBasics": "Datele tale",
+  "age": "Grupa de vârstă",
+  "ageEmpty": "Alege",
+  "teen": "Adolescent/ă (sub 18 ani)",
+  "adult": "Adult/ă (18 ani și peste)",
+  "sex": "Sex",
+  "sexNone": "Prefer să nu spun",
+  "male": "Masculin",
+  "female": "Feminin",
+  "hCycle": "Ciclu (opțional)",
+  "hintCycle": "Opțional. Introdu prima zi a ultimei menstruații și durata ciclului. Planul marchează apoi zilele așteptate de menstruație și zilele cu posibilă retenție de apă și folosește preparate bogate în fier în zilele de menstruație. Scăderea ta în greutate în siguranță nu se schimbă din acest motiv. Dacă folosești contracepție hormonală sau ai un ciclu foarte neregulat, lasă câmpurile goale. Nimic nu este salvat.",
+  "lastPeriod": "Prima zi a ultimei menstruații",
+  "cycleLen": "Durata ciclului (zile)",
+  "tagPeriod": "Mens. estim.",
+  "tagWater": "Apă posibil",
+  "ironTag": "bogat în fier",
+  "errCycle": "Verifică ciclul: începutul menstruației azi sau cu cel mult 120 de zile în urmă, durata ciclului între 21 și 40 de zile.",
+  "date": "Data competiției",
+  "current": "Greutatea de azi (kg)",
+  "target": "Greutatea țintă / categoria de greutate (kg)",
+  "hTraining": "Antrenamentul tău",
+  "hintTraining": "Câte ore pe săptămână te antrenezi și cât de intens este, în medie? Mai mult antrenament consumă mai multă energie – planul tău este adaptat în consecință.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Rezistență / cardio",
+   "strength": "Antrenament de forță",
+   "other": "Altele (de ex. ciclism, stretching)"
+  },
+  "classes": {
+   "high": "Intensitate mare",
+   "mid": "Intensitate medie",
+   "low": "Intensitate mică"
+  },
+  "hours": "Ore / săptămână",
+  "effort": "Efort",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "foarte ușor",
+   "foarte ușor",
+   "ușor",
+   "ușor",
+   "moderat",
+   "moderat",
+   "greu",
+   "greu",
+   "foarte greu",
+   "maxim"
+  ],
+  "tiers": {
+   "none": "niciun antrenament introdus",
+   "light": "ușoară",
+   "moderate": "moderată",
+   "high": "mare",
+   "veryHigh": "foarte mare"
+  },
+  "tierLabel": "Încărcare de antrenament",
+  "rateLabel": "Scădere maximă în greutate pe săptămână",
+  "errTraining": "Verifică orele de antrenament (maximum 40 de ore pe săptămână în total).",
+  "weighIn": "Cântărire",
+  "wiBefore": "Cu o zi înaintea competiției",
+  "wiSame": "În ziua competiției",
+  "trainingDays": "Zile de antrenament / săptămână",
+  "hProgress": "Verificarea progresului",
+  "hintProgress": "După aproximativ o săptămână: introdu greutatea inițială și data de start și completează mai sus greutatea de azi, greutatea țintă, data competiției și antrenamentul. Nimic nu este salvat.",
+  "startKg": "Greutatea inițială (kg)",
+  "startDate": "Data de începere a planului",
+  "progressBtn": "Verifică progresul",
+  "progLost": "Pierdut până acum",
+  "progRate": "Ritm pe săptămână",
+  "progMax": "Maximum sigur pe săptămână",
+  "progPlanned": "Planificat până acum",
+  "errProgress": "Introdu o greutate inițială și o dată de start (azi sau mai devreme).",
+  "hFood": "Alimentație",
+  "diet": "Dietă",
+  "diets": {
+   "omnivore": "Orice",
+   "pescatarian": "Pescetariană (pește, fără carne)",
+   "vegetarian": "Vegetariană",
+   "vegan": "Vegană",
+   "halal": "Fără porc (orientată spre halal)"
+  },
+  "allergens": "Alergii (alergeni UE)",
+  "hintAllergens": "Arahidele și fructele cu coajă sunt grupe separate. Bifează-le pe amândouă dacă trebuie să eviți ambele grupe.",
+  "lactose": "Intoleranță la lactoză",
+  "other": "Alte alergii / intoleranțe (separă prin virgule)",
+  "dislikes": "Alimente care nu-mi plac (separă prin virgule)",
+  "submit": "Creează planul",
+  "working": "Te rugăm să aștepți …",
+  "daysLeft": "Zile până la competiție",
+  "toGo": "Diferență față de țintă",
+  "kgUnit": "kg",
+  "previewTitle": "Previzualizare: zi exemplu",
+  "weekMenuTitle": "Meniuri săptămânale până la competiție",
+  "weekMenuHint": "Pentru fiecare săptămână până la competiție există un meniu separat. Alege săptămâna. Meniul complet pentru toate săptămânile este în PDF.",
+  "restSnack": "Zi de odihnă – fără gustare suplimentară",
+  "trainDay": "Antrenament",
+  "restDay": "Zi de odihnă",
+  "pdf": "Descarcă PDF",
+  "contains": "Conține:",
+  "noOption": "Nu există un model potrivit pentru această masă cu selecțiile tale. Te rugăm să soliciți o consultație individuală.",
+  "errAge": "Alege o grupă de vârstă.",
+  "errNum": "Introdu greutăți valide (30–200 kg).",
+  "errDate": "Alege o dată validă.",
+  "errNet": "Conexiunea a eșuat. Încearcă din nou.",
+  "privacyApp": "Datele tale nu sunt salvate pe serverul nostru. Planurile salvate rămân pe dispozitivul tău, nu la noi.",
+  "save": "Salvează planul pe acest dispozitiv",
+  "saved": "Salvat pe acest dispozitiv.",
+  "hHistory": "Planuri salvate",
+  "hintHistory": "Stocate pe dispozitivul tău, nu pe serverul nostru. În funcție de setările dispozitivului, copiile de rezervă (de ex. iCloud) pot include aceste date. Un plan salvat conține datele tale (de ex. greutate, alergii, ciclu dacă a fost introdus). Deschiderea unui plan îl recalculează (este nevoie de internet). Dacă nu salvezi, nu rămâne nimic pe dispozitiv.",
+  "noPlans": "Încă nu există planuri salvate.",
+  "open": "Deschide",
+  "del": "Șterge",
+  "clearAll": "Șterge toate planurile salvate",
+  "confirmDel": "Ștergi acest plan salvat?",
+  "confirmClear": "Ștergi toate planurile salvate pe acest dispozitiv?",
+  "savedOn": "Salvat la",
+  "toTarget": "Țintă",
+  "foot": "Model general, nu reprezintă sfat medical sau nutrițional individual. Dacă ai o afecțiune medicală, alergii severe sau întrebări despre greutatea ta, adresează-te unui medic sau unui dietetician. Informațiile despre alergeni sunt generale pentru ingredient; la produsele ambalate citește întotdeauna lista de ingrediente.",
+  "trainingTotal": "Antrenament total: {h} ore pe săptămână",
+  "rate": "până la aprox. {max} kg",
+  "rateExtra": "până la aprox. {max} kg (fără antrenamentul tău: {base} kg)",
+  "weekLabel": "Săptămâna {k} din {n} ({from} – {to})",
+  "dUnit": {
+   "one": " zi",
+   "few": " zile",
+   "other": " de zile"
+  }
+ },
+ "msg": {
+  "invalid": "Verifică datele introduse.",
+  "pastDate": "Data competiției este în trecut.",
+  "tooFar": "Data competiției este prea îndepărtată (maximum 400 de zile).",
+  "blockedTotal": "Pentru această greutate țintă nu se creează niciun plan: scăderea în greutate necesară este prea mare pentru a fi atinsă în siguranță. Vorbește cu antrenorul tău dacă nu ți se potrivește mai bine o altă categorie de greutate.",
+  "blockedTime": "Pentru această greutate țintă nu se creează niciun plan: scăderea în greutate necesară nu poate fi atinsă în siguranță în timpul rămas. Vorbește cu antrenorul tău despre o altă categorie de greutate sau o competiție mai târzie.",
+  "maintain": "Greutatea ta țintă este egală cu cea actuală sau mai mare. Nu trebuie să slăbești – planul te sprijină cu o alimentație sportivă echilibrată.",
+  "ok": "Obiectivul tău se încadrează într-un interval prudent. Planul este un model general, fără post și fără restricționarea lichidelor.",
+  "warn": {
+   "highLossHighLoad": "Atenție: mult antrenament împreună cu o scădere în greutate aproape de limită crește riscul să mănânci prea puțin față de nevoia ta de energie. Mănâncă suficient în jurul antrenamentelor și vorbește cu antrenorul tău dacă obiectivul este realist.",
+   "cycleWeighIn": "Ciclu: cântărirea sau competiția ta cade probabil într-o fază în care greutatea poate fi puțin mai mare din cauza retenției de apă. Este normal și nu este un motiv să mănânci sau să bei mai puțin. Vorbește din timp cu antrenorul tău (de ex. despre categoria de greutate și program). Predicția este doar o estimare.",
+   "cycleFar": "Ciclu: cântărirea și competiția sunt prea departe pentru a prezice rezonabil ciclul tău. Creează planul din nou când data este mai aproape și ai introdus o menstruație mai recentă.",
+   "taper": "Săptămâna competiției: presupunem că reduci antrenamentele, așa că orele de antrenament introduse contează doar parțial."
+  },
+  "progress": {
+   "tooEarly": "Este prea devreme pentru verificarea progresului. Cântărește-te din nou la cel puțin câteva zile după data de start.",
+   "reached": "Ai atins greutatea țintă. Menține-o printr-o alimentație echilibrată – nu mai slăbi.",
+   "tooFast": "Slăbești mai repede decât este sigur. Mănâncă mai mult, mai ales în jurul antrenamentelor, și nu mai slăbi până nu vorbești cu antrenorul tău.",
+   "notReachable": "Greutatea țintă nu mai poate fi atinsă în siguranță în timpul rămas. Vorbește cu antrenorul tău despre o altă categorie de greutate sau o competiție mai târzie.",
+   "cycleHigh": "Ciclu: greutatea de azi este probabil puțin mai mare din cauza retenției de apă. Compar-o cu o valoare dintr-o fază similară a ciclului înainte de a schimba ceva – și nu mânca mai puțin din acest motiv.",
+   "cycleLow": "Ciclu: greutatea ta inițială a fost probabil măsurată într-o fază cu mai multă apă în organism. O parte din scădere poate fi apă, deci progresul real este probabil mai mic.",
+   "behind": "Ești puțin în urma planului. Nu e nicio problemă: nu reduce mâncarea, respectă mesele și verifică din nou săptămâna viitoare.",
+   "onTrack": "Ești pe drumul cel bun și în intervalul sigur. Continuă așa."
+  },
+  "noOption": "Nu există un model potrivit pentru această masă cu selecțiile tale. Te rugăm să soliciți o consultație individuală de la un specialist în nutriție."
+ },
+ "pdf": {
+  "title": "Plan de alimentație pentru competiție",
+  "subtitle": "Model general de alimentație sportivă",
+  "summary": "Datele tale",
+  "competition": "Competiție",
+  "weightToday": "Greutatea de azi",
+  "targetWeight": "Greutatea țintă",
+  "diet": "Dietă",
+  "dietNames": {
+   "omnivore": "Orice",
+   "pescatarian": "Pescetariană",
+   "vegetarian": "Vegetariană",
+   "vegan": "Vegană",
+   "halal": "Fără porc (orientată spre halal)"
+  },
+  "allergies": "Alergii / intoleranțe",
+  "lactose": "Intoleranță la lactoză",
+  "dislikes": "Nu-mi plac",
+  "none": "nespecificat",
+  "howTitle": "Cum funcționează planul",
+  "how": [
+   "Metoda farfuriei: aproximativ jumătate legume sau fructe, un sfert carbohidrați (de ex. integrale, cartofi, orez, mei), un sfert proteine.",
+   "3 mese principale și 2 gustări. Nu sări peste mese.",
+   "Bea apă sau ceai neîndulcit pe tot parcursul zilei. Nu restricționa lichidele.",
+   "În jurul antrenamentului: o gustare ușoară, bogată în carbohidrați (de ex. banană, turte de orez) cu aproximativ 1–2 ore înainte, apoi proteine și carbohidrați după.",
+   "Nu încerca alimente noi în săptămâna competiției.",
+   "Cantitățile sunt măsuri casnice și repere orientative, nu obiective individuale."
+  ],
+  "dayPlan": "Plan zilnic – zi exemplu",
+  "contains": "Conține:",
+  "weekPlan": "Plan săptămânal",
+  "pageWord": "Pagina",
+  "slotsShort": {
+   "breakfast": "Mic dejun",
+   "snack1": "Gustare de dimineață",
+   "lunch": "Prânz",
+   "snack2": "Gustare de după-amiază",
+   "training": "În jurul antrenamentului",
+   "dinner": "Cină"
+  },
+  "trainingDaysRow": "Zile de antrenament pe săptămână",
+  "weighInRow": "Cântărire",
+  "weighIn": {
+   "dayBefore": "cu o zi înaintea competiției",
+   "sameDay": "în ziua competiției"
+  },
+  "warnTitle": "Notă",
+  "trainShort": "Antrenament",
+  "restShort": "Zi de odihnă",
+  "restCell": "Zi de odihnă – fără gustare suplimentară",
+  "checkTitle": "Repere săptămânale",
+  "checkIntro": "Cântărește-te o dată pe săptămână, la aceeași oră (de ex. dimineața, după ce te trezești). Dacă ești sub limita „Nu sub”, slăbești prea repede: mănâncă mai mult și vorbește cu antrenorul tău. Online poți face o verificare a progresului cu greutatea inițială și data de start.",
+  "checkCols": [
+   "Data",
+   "Greutate plan",
+   "Nu sub"
+  ],
+  "countTitle": "Ultimele zile înainte de cântărire și competiție",
+  "countIntro": "Fără alimente noi, fără post, fără restricționarea lichidelor. Mănâncă și bea așa cum ești obișnuit de la antrenamente.",
+  "countTexts": {
+   "normal": "Mănâncă ca de obicei: 3 mese și gustări, apă sau ceai neîndulcit atunci când ți-e sete. Doar alimente cunoscute, nu încerca nimic nou.",
+   "dayBefore": "Mese cunoscute și bine tolerate, bogate în carbohidrați (de ex. orez, paste, cartofi, pâine), proteine moderate, nu prea grase. Bea normal. Nu mânca prea târziu și nici prea greu seara.",
+   "weighInDay": "Înainte de cântărire: micul dejun obișnuit, bea normal. După cântărire: mănâncă și bea imediat (carbohidrați, ceva proteine, apă) și continuă să mănânci regulat pe parcursul zilei.",
+   "competition": "Micul dejun obișnuit cu aproximativ 3–4 ore înaintea primului meci. Între meciuri gustări mici de carbohidrați ușor de digerat (de ex. banană, turte de orez) și apă. După aceea proteine și carbohidrați.",
+   "weighInAndCompetition": "Micul dejun obișnuit din timp, bea normal – nu trebuie să renunți la nimic. După cântărire mănâncă și bea (banană, turte de orez, apă). Între meciuri gustări mici de carbohidrați și apă, apoi proteine și carbohidrați."
+  },
+  "countNames": {
+   "normal": "Zi obișnuită",
+   "dayBefore": "Ziua dinaintea cântăririi",
+   "weighInDay": "Ziua cântăririi",
+   "competition": "Ziua competiției",
+   "weighInAndCompetition": "Ziua cântăririi și a competiției"
+  },
+  "fightWeekTitle": "Săptămâna competiției",
+  "trainingRow": "Antrenament pe săptămână",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Cardio",
+   "strength": "Forță",
+   "other": "Altele"
+  },
+  "effortShort": "efort",
+  "hoursShort": "h",
+  "loadRow": "Încărcare de antrenament",
+  "tiers": {
+   "none": "niciun antrenament introdus",
+   "light": "ușoară",
+   "moderate": "moderată",
+   "high": "mare",
+   "veryHigh": "foarte mare"
+  },
+  "rateRow": "Scădere max. în greutate pe săptămână",
+  "trainingTitle": "Antrenament și alimentație",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Antrenamentul tău este destul de ușor. Planul rămâne la modelul de bază."
+   ],
+   "moderate": [
+    "Gustare suplimentară în zilele de antrenament: ușoară și bogată în carbohidrați, cu aproximativ 1–2 ore înainte de antrenament sau după. În zilele de odihnă o poți omite."
+   ],
+   "high": [
+    "Gustare suplimentară în zilele de antrenament: bogată în carbohidrați, înainte sau după antrenament. În zilele de odihnă o poți omite.",
+    "Antrenamentul tău consumă multă energie. În zilele de antrenament adaugă o porție suplimentară de carbohidrați (de ex. orez, cartofi, pâine integrală) la prânz și la cină și nu sări peste nicio masă."
+   ],
+   "veryHigh": [
+    "Gustare suplimentară în zilele de antrenament: bogată în carbohidrați, înainte sau după antrenament. În zilele de odihnă o poți omite.",
+    "Antrenamentul tău consumă o cantitate foarte mare de energie. În zilele de antrenament adaugă o porție suplimentară de carbohidrați la prânz și la cină și nu sări peste nicio masă. La acest volum, slăbitul are sens doar cu sprijinul antrenorului tău și al unui dietetician."
+   ]
+  },
+  "trainingPace": "O parte din scăderea ta în greutate vine din antrenament, de aceea este posibil un ritm săptămânal puțin mai mare. Asta nu înseamnă că trebuie să mănânci mai puțin. Nu reduce mesele din jurul antrenamentului.",
+  "trainingWarn": "Semne de avertizare pentru prea puțină energie: oboseală constantă, scăderea performanței, infecții sau accidentări frecvente, amețeli, senzație de frig, probleme de concentrare, lipsa menstruației. Dacă observi aceste semne, vorbește cu antrenorul tău și cu un medic și nu mai slăbi.",
+  "limited": "Cu selecțiile tale sunt disponibile mai puține variante, așa că preparatele se repetă.",
+  "notRecommendedTitle": "Nerecomandat",
+  "notRecommended": "Postul, restricționarea lichidelor, sauna sau costumele pentru transpirație, laxativele sau diureticele, pastilele de slăbit și dietele extreme. Sunt periculoase și îți pot afecta performanța și sănătatea.",
+  "teenTitle": "Pentru adolescenți",
+  "teen": "Încă crești și ai nevoie de suficientă energie. Discută despre alimentație și categoria de greutate cu părinții sau tutorii tăi și cu antrenorul tău.",
+  "seasonTitle": "Sfaturi sezoniere",
+  "season": {
+   "winter": "Iarna se găsesc adesea varză, morcovi, sfeclă roșie, țelină, dovleac și mere păstrate.",
+   "spring": "Primăvara se găsesc adesea spanac, ridichi și primele salate locale.",
+   "summer": "Vara se găsesc adesea roșii, ardei, dovlecei, castraveți și fructe de pădure.",
+   "autumn": "Toamna se găsesc adesea dovleac, mere, pere, varză, sfeclă roșie și ciuperci."
+  },
+  "seasonNote": "Ce este disponibil poate varia în funcție de magazin sau piață.",
+  "importantTitle": "Note importante",
+  "important": [
+   "Acest plan este un model general și nu reprezintă sfat medical sau nutrițional individual.",
+   "Dacă ai o afecțiune medicală, reacții alergice severe, o tulburare de alimentație, iei medicamente sau ai întrebări despre greutatea ta, adresează-te unui medic sau unui dietetician.",
+   "Informațiile despre alergeni sunt generale pentru ingredient. Produsele ambalate pot diferi: citește întotdeauna lista de ingrediente. Contaminarea încrucișată nu este luată în considerare.",
+   "Arahidele și fructele cu coajă sunt grupe de alergeni separate. Au fost excluse doar grupele pe care le-ai bifat.",
+   "Alergiile și alimentele care nu-ți plac, introduse ca text liber, au fost comparate doar cu numele ingredientelor.",
+   "Aplicația nu salvează datele tale."
+  ],
+  "cycleRow": "Ciclu (estimare)",
+  "cycleTitle": "Ciclul și greutatea",
+  "cycleGeneral": [
+   "Greutatea ta se poate schimba pe parcursul ciclului, mai ales din cauza retenției de apă în zilele dinaintea menstruației și la începutul ei. Este normal și nu are legătură cu grăsimea corporală.",
+   "Pentru comparații, cântărește-te într-o fază similară a ciclului, dacă poți. Dacă greutatea crește pentru scurt timp, nu mânca și nu bea mai puțin din acest motiv.",
+   "Scăderea ta în greutate în siguranță pe săptămână nu se schimbă din cauza ciclului."
+  ],
+  "cycleActive": [
+   "Planul săptămânal marchează zilele așteptate de menstruație („Mens. estim.”) și zilele cu posibilă retenție de apă („Apă posibil”). Sunt estimări: stresul, antrenamentul sau boala îți pot deplasa ciclul. Dacă folosești contracepție hormonală sau ai un ciclu foarte neregulat, este mai bine să nu introduci datele despre ciclu.",
+   "În zilele așteptate de menstruație, prânzul și cina conțin preparate bogate în fier, atunci când selecțiile tale permit (marcate cu „(Fe)” în planul săptămânal), de ex. cu linte, năut, fasole, tofu, spanac sau carne de vită slabă. Asociază-le cu o sursă de vitamina C, cum ar fi ardeiul, roșiile sau portocalele: ajută organismul să absoarbă fierul din alimentele vegetale.",
+   "Dacă menstruația este abundentă sau foarte neregulată, sau ești constant obosită sau bănuiești un nivel scăzut de fier, adresează-te unui medic. Nu începe să iei suplimente de fier pe cont propriu."
+  ],
+  "cyclePeriodShort": "Mens. estim.",
+  "cycleWaterShort": "Apă posibil",
+  "missing": "Nu există un model potrivit pentru această masă cu selecțiile tale. Te rugăm să soliciți o consultație individuală.",
+  "adult": "Adult/ă",
+  "teenLabel": "Adolescent/ă",
+  "inDays0": "azi",
+  "inDays": {
+   "one": "peste {n} zi",
+   "few": "peste {n} zile",
+   "other": "peste {n} de zile"
+  },
+  "day": "Ziua {n}",
+  "weekTitle": "Plan săptămânal – săptămâna {k} din {n} ({from} – {to})",
+  "rate": "până la aprox. {max} kg",
+  "rateExtra": "până la aprox. {max} kg (fără antrenament: {base} kg)",
+  "cycleRowText": {
+   "one": "Ultima menstruație din {date}, durata ciclului {len} zi",
+   "few": "Ultima menstruație din {date}, durata ciclului {len} zile",
+   "other": "Ultima menstruație din {date}, durata ciclului {len} de zile"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Fulgi de ovăz",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Pâine integrală",
+    "amt": "2 felii"
+   },
+   "noodles": {
+    "name": "Paste integrale",
+    "amt": "80 g (greutate uscată)"
+   },
+   "rice": {
+    "name": "Orez",
+    "amt": "70 g (greutate uscată)"
+   },
+   "millet": {
+    "name": "Mei",
+    "amt": "60 g (greutate uscată)"
+   },
+   "buckwheat": {
+    "name": "Hrișcă",
+    "amt": "60 g (greutate uscată)"
+   },
+   "potato": {
+    "name": "Cartofi",
+    "amt": "3 medii"
+   },
+   "polenta": {
+    "name": "Mămăligă (făină de porumb)",
+    "amt": "60 g (greutate uscată)"
+   },
+   "riceCakes": {
+    "name": "Turte de orez",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (greutate uscată)"
+   },
+   "couscous": {
+    "name": "Cuscus integral",
+    "amt": "70 g (greutate uscată)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (greutate uscată)"
+   },
+   "sweetPotato": {
+    "name": "Cartof dulce",
+    "amt": "1 mediu"
+   },
+   "wrap": {
+    "name": "Tortilla integrală",
+    "amt": "1 mare"
+   },
+   "milk": {
+    "name": "Lapte",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Iaurt natural",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Brânză proaspătă slabă (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Brânză tare (de ex. Bergkäse)",
+    "amt": "2 felii (aprox. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Băutură de ovăz",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Iaurt de soia (neîndulcit)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ bilă (aprox. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Ouă",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Piept de pui",
+    "amt": "1 porție (cât palma, aprox. 120 g)"
+   },
+   "turkey": {
+    "name": "Piept de curcan",
+    "amt": "1 porție (cât palma, aprox. 120 g)"
+   },
+   "beef": {
+    "name": "Carne de vită slabă",
+    "amt": "1 porție (cât palma, aprox. 120 g)"
+   },
+   "ham": {
+    "name": "Șuncă",
+    "amt": "3 felii"
+   },
+   "salmon": {
+    "name": "Somon",
+    "amt": "1 file (aprox. 120 g)"
+   },
+   "trout": {
+    "name": "Păstrăv",
+    "amt": "1 file (aprox. 120 g)"
+   },
+   "cod": {
+    "name": "Cod",
+    "amt": "1 file (aprox. 120 g)"
+   },
+   "tuna": {
+    "name": "Ton (la conservă, în apă)",
+    "amt": "1 conservă mică (aprox. 80 g)"
+   },
+   "lentils": {
+    "name": "Linte",
+    "amt": "70 g (greutate uscată)"
+   },
+   "chickpeas": {
+    "name": "Năut",
+    "amt": "100 g (fiert)"
+   },
+   "kidney": {
+    "name": "Fasole roșie",
+    "amt": "80 g (fiartă)"
+   },
+   "blackBeans": {
+    "name": "Fasole neagră",
+    "amt": "80 g (fiartă)"
+   },
+   "peas": {
+    "name": "Mazăre verde",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 linguri"
+   },
+   "peanutButter": {
+    "name": "Unt de arahide",
+    "amt": "1 lingură"
+   },
+   "walnuts": {
+    "name": "Nuci",
+    "amt": "1 mână mică"
+   },
+   "almonds": {
+    "name": "Migdale",
+    "amt": "1 mână mică"
+   },
+   "cashews": {
+    "name": "Caju",
+    "amt": "1 mână mică"
+   },
+   "pumpkinSeeds": {
+    "name": "Semințe de dovleac",
+    "amt": "1 lingură"
+   },
+   "apple": {
+    "name": "Măr",
+    "amt": "1 întreg"
+   },
+   "pear": {
+    "name": "Pară",
+    "amt": "1 întreagă"
+   },
+   "banana": {
+    "name": "Banană",
+    "amt": "1 întreagă"
+   },
+   "orange": {
+    "name": "Portocală",
+    "amt": "1 întreagă"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Curmale",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Fructe de pădure (proaspete sau congelate)",
+    "amt": "1 mână mare"
+   },
+   "carrot": {
+    "name": "Morcovi",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Dovleac Hokkaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Varză",
+    "amt": "2 pumni"
+   },
+   "spinach": {
+    "name": "Spanac",
+    "amt": "1 mână mare"
+   },
+   "broccoli": {
+    "name": "Broccoli",
+    "amt": "2 pumni"
+   },
+   "tomato": {
+    "name": "Roșii",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avocado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Vânătă",
+    "amt": "1 mică"
+   },
+   "olives": {
+    "name": "Măsline",
+    "amt": "1 mână mică"
+   },
+   "cucumber": {
+    "name": "Castravete",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Ardei gras",
+    "amt": "1 întreg"
+   },
+   "zucchini": {
+    "name": "Dovlecel",
+    "amt": "1 mic"
+   },
+   "mushrooms": {
+    "name": "Ciuperci",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Sfeclă roșie",
+    "amt": "2 mici"
+   },
+   "salad": {
+    "name": "Salată verde",
+    "amt": "1 porție mare"
+   },
+   "celeriac": {
+    "name": "Țelină",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Ulei de rapiță",
+    "amt": "1 lingură"
+   },
+   "oliveOil": {
+    "name": "Ulei de măsline",
+    "amt": "1 lingură"
+   },
+   "pumpkinOil": {
+    "name": "Ulei de semințe de dovleac din Stiria",
+    "amt": "1 linguriță"
+   },
+   "honey": {
+    "name": "Miere",
+    "amt": "1 linguriță"
+   }
+  },
+  "dishes": {
+   "b1": "Terci de ovăz cu lapte, măr și nuci",
+   "b2": "Terci de ovăz cu băutură de ovăz, banană și semințe de dovleac",
+   "b3": "Bol cu skyr, fructe de pădure, semințe de dovleac și miere",
+   "b4": "Pâine integrală cu ou, roșie și castravete",
+   "b5": "Pâine integrală cu brânză proaspătă, ardei gras și castravete",
+   "b6": "Terci de mei cu pară și semințe de dovleac",
+   "b7": "Iaurt de soia cu banană, fructe de pădure și semințe de dovleac",
+   "b8": "Omletă cu ardei gras și cartofi prăjiți la tigaie",
+   "b9": "Terci de mei cu migdale și măr",
+   "b10": "Skyr cu mango, kiwi și fulgi de ovăz",
+   "b11": "Pâine integrală cu avocado și ou",
+   "b12": "Terci de ovăz cu mango și caju",
+   "b13": "Terci de quinoa cu băutură de ovăz, kiwi și migdale",
+   "s1": "Măr cu nuci",
+   "s2": "Pâine integrală cu unt de arahide și banană",
+   "s3": "Iaurt natural cu fructe de pădure",
+   "s4": "Bețișoare de morcov și castravete cu hummus",
+   "s5": "Pară cu semințe de dovleac",
+   "s6": "Brânză proaspătă slabă cu fructe de pădure și miere",
+   "s7": "Turte de orez cu banană",
+   "s8": "Ouă fierte tari cu roșii",
+   "s9": "Portocală cu migdale",
+   "s10": "Iaurt de soia cu banană",
+   "s11": "Măr cu semințe de dovleac",
+   "s12": "Skyr cu mango",
+   "s13": "Curmale cu migdale",
+   "s14": "Mozzarella cu roșii",
+   "s15": "Pâine integrală cu avocado",
+   "s16": "Mango cu caju",
+   "s17": "Kiwi cu iaurt natural",
+   "t1": "Turte de orez cu miere și banană",
+   "t2": "Skyr cu fulgi de ovăz și fructe de pădure",
+   "t3": "Pâine integrală cu brânză proaspătă și banană",
+   "t4": "Turte de orez cu unt de arahide și banană",
+   "t5": "Iaurt de soia cu fulgi de ovăz și banană",
+   "t6": "Terci de mei cu banană",
+   "t7": "Bol cu orez și fructe, cu fructe de pădure și banană",
+   "t8": "Iaurt natural cu fulgi de ovăz și măr",
+   "t9": "Curmale cu banană și migdale",
+   "t10": "Tortilla integrală cu unt de arahide și banană",
+   "l1": "Piept de pui cu orez și broccoli",
+   "l2": "Tocăniță de linte cu morcovi, cartofi și țelină",
+   "l3": "Somon cu cartofi cu pătrunjel și spanac",
+   "l4": "Paste integrale cu sos de roșii și fâșii de curcan",
+   "l5": "Tigaie cu năut și legume, cu mei",
+   "l6": "Tofu și legume sote cu orez",
+   "l7": "Păstrăv cu cartofi și salată de varză",
+   "l8": "Carne de vită slabă cu hrișcă și legume",
+   "l9": "Omletă cu legume, cu salată și pâine integrală",
+   "l10": "Salată de ton și fasole cu pâine integrală",
+   "l11": "Bol cu quinoa, avocado, năut și roșii",
+   "l12": "Piept de pui cu cuscus și legume cu vânătă și ardei gras",
+   "l13": "Cod cu cartof dulce și broccoli",
+   "l14": "Tortilla integrală cu piept de curcan, salată și avocado",
+   "l15": "Salată grecească cu feta, măsline și pâine integrală",
+   "l16": "Orez cu fasole neagră, ardei gras și avocado",
+   "d1": "Supă cremă de dovleac Hokkaido cu ulei de semințe de dovleac și pâine integrală",
+   "d2": "Tigaie cu legume, ou și cartofi",
+   "d3": "Piept de pui cu legume la cuptor și cartofi",
+   "d4": "Paste integrale cu spanac și brânză proaspătă",
+   "d5": "Tigaie cu somon, legume și orez",
+   "d6": "Curry cu tofu și dovleac, cu orez",
+   "d7": "Salată de cartofi cu ou, castravete și salată verde",
+   "d8": "Pâine integrală cu șuncă, brânză și salată",
+   "d9": "Tocăniță de năut și spanac cu orez",
+   "d10": "Piept de curcan cu mămăligă și legume",
+   "d11": "Curry cu cartof dulce și linte, cu spanac",
+   "d12": "Paste integrale cu vânătă, roșii și mozzarella",
+   "d13": "Somon cu quinoa și mazăre verde",
+   "d14": "Tigaie cu bulgur, legume și ou",
+   "d15": "Bol cu tofu și orez, cu avocado și morcovi"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 felie",
+   "o3": "½",
+   "o4": "50 g (greutate uscată)",
+   "o5": "1 mic",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (cereale)",
+   "crustaceans": "Crustacee",
+   "eggs": "Ouă",
+   "fish": "Pește",
+   "peanuts": "Arahide",
+   "soy": "Soia",
+   "milk": "Lapte",
+   "nuts": "Fructe cu coajă",
+   "celery": "Țelină",
+   "mustard": "Muștar",
+   "sesame": "Susan",
+   "sulphites": "Sulfiți",
+   "lupin": "Lupin",
+   "molluscs": "Moluște"
+  },
+  "slots": {
+   "breakfast": "Mic dejun",
+   "snack1": "Gustare de dimineață",
+   "lunch": "Prânz",
+   "snack2": "Gustare de după-amiază (în jurul antrenamentului)",
+   "dinner": "Cină",
+   "training": "În jurul antrenamentului (în zilele de antrenament)"
+  }
+ }
+}

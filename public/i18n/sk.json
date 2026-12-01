@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "code": "sk",
+  "name": "Slovenčina",
+  "flag": "sk",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "Ne",
+  "Po",
+  "Ut",
+  "St",
+  "Št",
+  "Pi",
+  "So"
+ ],
+ "ui": {
+  "title": "Plánovač výživy na súťaž",
+  "intro": "Zadaj svoju hmotnosť, dátum súťaže a cieľovú hmotnosť. Dostaneš všeobecnú, vyváženú šablónu výživy ako PDF – bez hladovania, bez obmedzovania tekutín a bez extrémnych diét.",
+  "privacy": "Tvoje údaje sa neukladajú.",
+  "hBasics": "Tvoje údaje",
+  "age": "Veková skupina",
+  "ageEmpty": "Vyber",
+  "teen": "Mladistvý (do 18 rokov)",
+  "adult": "Dospelý (18 rokov a viac)",
+  "sex": "Pohlavie",
+  "sexNone": "Nechcem uviesť",
+  "male": "Muž",
+  "female": "Žena",
+  "hCycle": "Cyklus (voliteľné)",
+  "hintCycle": "Voliteľné. Zadaj prvý deň poslednej menštruácie a dĺžku cyklu. Plán potom označí očakávané dni menštruácie a dni s možným zadržiavaním vody a v dňoch menštruácie použije jedlá bohaté na železo. Tvoj bezpečný úbytok hmotnosti sa tým nemení. Pri hormonálnej antikoncepcii alebo veľmi nepravidelnom cykle polia nechaj prázdne. Nič sa neukladá.",
+  "lastPeriod": "Prvý deň poslednej menštruácie",
+  "cycleLen": "Dĺžka cyklu (dni)",
+  "tagPeriod": "Menštr. oček.",
+  "tagWater": "Voda možná",
+  "ironTag": "bohaté na železo",
+  "errCycle": "Skontroluj cyklus: začiatok menštruácie dnes alebo najviac pred 120 dňami, dĺžka cyklu 21 – 40 dní.",
+  "date": "Dátum súťaže",
+  "current": "Hmotnosť dnes (kg)",
+  "target": "Cieľová hmotnosť / váhová kategória (kg)",
+  "hTraining": "Tvoj tréning",
+  "hintTraining": "Koľko hodín týždenne trénuješ a aká náročná je to v priemere? Viac tréningu spotrebuje viac energie – plán sa tomu prispôsobí.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Vytrvalosť / kardio",
+   "strength": "Silový tréning",
+   "other": "Iné (napr. bicyklovanie, strečing)"
+  },
+  "classes": {
+   "high": "Vysoká intenzita",
+   "mid": "Stredná intenzita",
+   "low": "Nízka intenzita"
+  },
+  "hours": "Hodiny / týždeň",
+  "effort": "Námaha",
+  "hUnit": " h",
+  "efforts": [
+   "–",
+   "veľmi ľahká",
+   "veľmi ľahká",
+   "ľahká",
+   "ľahká",
+   "stredná",
+   "stredná",
+   "ťažká",
+   "ťažká",
+   "veľmi ťažká",
+   "maximálna"
+  ],
+  "tiers": {
+   "none": "žiadny tréning nezadaný",
+   "light": "nízka",
+   "moderate": "stredná",
+   "high": "vysoká",
+   "veryHigh": "veľmi vysoká"
+  },
+  "tierLabel": "Tréningová záťaž",
+  "rateLabel": "Maximálny úbytok hmotnosti za týždeň",
+  "errTraining": "Skontroluj hodiny tréningu (spolu najviac 40 hodín týždenne).",
+  "weighIn": "Váženie",
+  "wiBefore": "Deň pred súťažou",
+  "wiSame": "V deň súťaže",
+  "trainingDays": "Tréningové dni / týždeň",
+  "hProgress": "Kontrola pokroku",
+  "hintProgress": "Po približne týždni: zadaj svoju štartovaciu hmotnosť a dátum začiatku a hore vyplň dnešnú hmotnosť, cieľovú hmotnosť, dátum súťaže a tréning. Nič sa neukladá.",
+  "startKg": "Štartovacia hmotnosť (kg)",
+  "startDate": "Dátum začiatku plánu",
+  "progressBtn": "Skontrolovať pokrok",
+  "progLost": "Doteraz schudnuté",
+  "progRate": "Tempo za týždeň",
+  "progMax": "Bezpečné maximum za týždeň",
+  "progPlanned": "Doteraz plánované",
+  "errProgress": "Zadaj štartovaciu hmotnosť a dátum začiatku (dnes alebo skôr).",
+  "hFood": "Výživa",
+  "diet": "Stravovanie",
+  "diets": {
+   "omnivore": "Všetko",
+   "pescatarian": "Pescovegetariánstvo (ryby, bez mäsa)",
+   "vegetarian": "Vegetariánstvo",
+   "vegan": "Vegánstvo",
+   "halal": "Bez bravčoviny (podľa halal)"
+  },
+  "allergens": "Alergie (alergény EÚ)",
+  "hintAllergens": "Arašidy a škrupinové plody sú samostatné skupiny. Ak sa musíš vyhnúť obom, zaškrtni obe.",
+  "lactose": "Neznášanlivosť laktózy",
+  "other": "Iné alergie / neznášanlivosti (oddeľ čiarkami)",
+  "dislikes": "Jedlá, ktoré nemám rád (oddeľ čiarkami)",
+  "submit": "Vytvoriť plán",
+  "working": "Chvíľku počkaj …",
+  "daysLeft": "Dní do súťaže",
+  "toGo": "Rozdiel do cieľa",
+  "kgUnit": "kg",
+  "previewTitle": "Náhľad: ukážkový deň",
+  "weekMenuTitle": "Týždenné jedálničky do súťaže",
+  "weekMenuHint": "Pre každý týždeň do súťaže je samostatný jedálniček. Vyber týždeň. Kompletný jedálniček všetkých týždňov nájdeš v PDF.",
+  "restSnack": "Deň voľna – bez extra desiaty",
+  "trainDay": "Tréning",
+  "restDay": "Deň voľna",
+  "pdf": "Stiahnuť PDF",
+  "contains": "Obsahuje:",
+  "noOption": "Pre toto jedlo nie je s tvojím výberom vhodná šablóna. Vyhľadaj individuálne poradenstvo.",
+  "errAge": "Vyber vekovú skupinu.",
+  "errNum": "Zadaj platné hmotnosti (30 – 200 kg).",
+  "errDate": "Vyber platný dátum.",
+  "errNet": "Spojenie zlyhalo. Skús to znova.",
+  "privacyApp": "Tvoje údaje sa neukladajú na našom serveri. Uložené plány zostávajú vo tvojom zariadení, nie u nás.",
+  "save": "Uložiť plán v tomto zariadení",
+  "saved": "Uložené v tomto zariadení.",
+  "hHistory": "Uložené plány",
+  "hintHistory": "Uložené vo tvojom zariadení, nie na našom serveri. Podľa nastavení zariadenia môžu zálohy zariadenia (napr. iCloud) tieto údaje obsahovať. Uložený plán obsahuje tvoje zadané údaje (napr. hmotnosť, alergie, cyklus, ak bol zadaný). Otvorením sa plán prepočíta (potrebný internet). Ak neuložíš, v zariadení nezostane nič.",
+  "noPlans": "Zatiaľ žiadne uložené plány.",
+  "open": "Otvoriť",
+  "del": "Vymazať",
+  "clearAll": "Vymazať všetky uložené plány",
+  "confirmDel": "Vymazať tento uložený plán?",
+  "confirmClear": "Vymazať všetky uložené plány v tomto zariadení?",
+  "savedOn": "Uložené",
+  "toTarget": "Cieľ",
+  "foot": "Všeobecná šablóna, nie lekárska ani individuálna výživová rada. Ak máš zdravotný problém, silné alergie alebo otázky k hmotnosti, obráť sa na lekára alebo diplomovaného nutričného terapeuta. Údaje o alergénoch sú všeobecné pre danú surovinu; pri balených výrobkoch si vždy prečítaj zoznam zložiek.",
+  "trainingTotal": "Tréning spolu: {h} hodín týždenne",
+  "rate": "do cca {max} kg",
+  "rateExtra": "do cca {max} kg (bez tvojho tréningu: {base} kg)",
+  "weekLabel": "Týždeň {k} z {n} ({from} – {to})",
+  "dUnit": {
+   "one": " deň",
+   "few": " dni",
+   "many": " dňa",
+   "other": " dní"
+  }
+ },
+ "msg": {
+  "invalid": "Skontroluj zadané údaje.",
+  "pastDate": "Dátum súťaže je v minulosti.",
+  "tooFar": "Dátum súťaže je príliš ďaleko (najviac 400 dní).",
+  "blockedTotal": "Pre túto cieľovú hmotnosť sa plán nevytvorí: potrebný úbytok hmotnosti je príliš veľký na to, aby sa dal dosiahnuť bezpečne. Porozprávaj sa so svojím trénerom, či by ti nevyhovovala iná váhová kategória.",
+  "blockedTime": "Pre túto cieľovú hmotnosť sa plán nevytvorí: potrebný úbytok hmotnosti sa v zostávajúcom čase nedá dosiahnuť bezpečne. Porozprávaj sa so svojím trénerom o inej váhovej kategórii alebo neskoršej súťaži.",
+  "maintain": "Tvoja cieľová hmotnosť je rovnaká alebo vyššia než súčasná. Nemusíš chudnúť – plán ťa podporí vyváženou športovou výživou.",
+  "ok": "Tvoj cieľ je v opatrnom rozmedzí. Plán je všeobecná šablóna bez hladovania a bez obmedzovania tekutín.",
+  "warn": {
+   "highLossHighLoad": "Pozor: veľa tréningu spolu s úbytkom hmotnosti blízko hranice zvyšuje riziko, že budeš jesť príliš málo vzhľadom na potrebu energie. Jedz dostatočne okolo tréningu a porozprávaj sa s trénerom, či je cieľ reálny.",
+   "cycleWeighIn": "Cyklus: tvoje váženie alebo súťaž pravdepodobne pripadne na fázu, keď môže byť tvoja hmotnosť kvôli zadržiavaniu vody o niečo vyššia. To je normálne a nie je to dôvod jesť alebo piť menej. Porozprávaj sa včas s trénerom (napr. o váhovej kategórii a načasovaní). Predpoveď je iba odhad.",
+   "cycleFar": "Cyklus: váženie a súťaž sú príliš ďaleko na to, aby sa dal cyklus rozumne predpovedať. Vytvor plán znova, keď bude dátum bližšie a zadáš novšiu menštruáciu.",
+   "taper": "Týždeň súťaže: predpokladáme, že tréning znižuješ, preto sa tvoje zadané hodiny tréningu počítajú iba sčasti."
+  },
+  "progress": {
+   "tooEarly": "Na kontrolu pokroku je priskoro. Odváž sa znova najskôr o niekoľko dní po dátume začiatku.",
+   "reached": "Dosiahol si svoju cieľovú hmotnosť. Udrž ju vyváženou stravou – už ďalej nechudni.",
+   "tooFast": "Chudneš rýchlejšie, než je bezpečné. Jedz viac, najmä okolo tréningu, a nechudni ďalej, kým sa neporozprávaš s trénerom.",
+   "notReachable": "Cieľová hmotnosť sa už v zostávajúcom čase nedá dosiahnuť bezpečne. Porozprávaj sa s trénerom o inej váhovej kategórii alebo neskoršej súťaži.",
+   "cycleHigh": "Cyklus: dnešná hmotnosť je pravdepodobne o niečo vyššia kvôli zadržiavaniu vody. Pred akoukoľvek zmenou ju porovnaj s hodnotou z podobnej fázy cyklu – a kvôli tomu nejedz menej.",
+   "cycleLow": "Cyklus: tvoja štartovacia hmotnosť bola pravdepodobne nameraná vo fáze s viac vodou v tele. Časť úbytku môže byť voda, takže skutočný pokrok je pravdepodobne menší.",
+   "behind": "Si trochu pozadu za plánom. To je v poriadku: neškrtaj jedlo, drž sa jedál a skontroluj sa znova budúci týždeň.",
+   "onTrack": "Ideš podľa plánu a v bezpečnom rozmedzí. Pokračuj."
+  },
+  "noOption": "Pre toto jedlo nie je s tvojím výberom vhodná šablóna. Vyhľadaj individuálne poradenstvo u odborníka na výživu."
+ },
+ "pdf": {
+  "title": "Výživový plán na súťaž",
+  "subtitle": "Všeobecná šablóna športovej výživy",
+  "summary": "Tvoje údaje",
+  "competition": "Súťaž",
+  "weightToday": "Hmotnosť dnes",
+  "targetWeight": "Cieľová hmotnosť",
+  "diet": "Stravovanie",
+  "dietNames": {
+   "omnivore": "Všetko",
+   "pescatarian": "Pescovegetariánstvo",
+   "vegetarian": "Vegetariánstvo",
+   "vegan": "Vegánstvo",
+   "halal": "Bez bravčoviny (podľa halal)"
+  },
+  "allergies": "Alergie / neznášanlivosti",
+  "lactose": "Neznášanlivosť laktózy",
+  "dislikes": "Nemám rád",
+  "none": "neuvedené",
+  "howTitle": "Ako plán funguje",
+  "how": [
+   "Metóda taniera: približne polovica zelenina alebo ovocie, štvrtina sacharidy (napr. celozrnné výrobky, zemiaky, ryža, proso), štvrtina bielkoviny.",
+   "3 hlavné jedlá a 2 desiaty. Jedlá nevynechávaj.",
+   "Počas dňa pi vodu alebo nesladený čaj. Tekutiny neobmedzuj.",
+   "Okolo tréningu: ľahká desiata bohatá na sacharidy (napr. banán, ryžové chlebíky) približne 1 – 2 hodiny pred ním, potom bielkoviny a sacharidy.",
+   "V týždni súťaže nevyskúšaj nové potraviny.",
+   "Množstvá sú domáce miery a orientačné hodnoty, nie individuálne ciele."
+  ],
+  "dayPlan": "Denný plán – ukážkový deň",
+  "contains": "Obsahuje:",
+  "weekPlan": "Týždenný plán",
+  "pageWord": "Strana",
+  "slotsShort": {
+   "breakfast": "Raňajky",
+   "snack1": "Desiata",
+   "lunch": "Obed",
+   "snack2": "Olovrant",
+   "training": "Okolo tréningu",
+   "dinner": "Večera"
+  },
+  "trainingDaysRow": "Tréningové dni za týždeň",
+  "weighInRow": "Váženie",
+  "weighIn": {
+   "dayBefore": "deň pred súťažou",
+   "sameDay": "v deň súťaže"
+  },
+  "warnTitle": "Upozornenie",
+  "trainShort": "Tréning",
+  "restShort": "Deň voľna",
+  "restCell": "Deň voľna – bez extra desiatej",
+  "checkTitle": "Týždenné kontrolné body",
+  "checkIntro": "Odvážaj sa raz týždenne v rovnakom čase (napr. ráno po vstávaní). Ak si pod hranicou „Nie pod“, chudneš príliš rýchlo: jedz viac a porozprávaj sa s trénerom. Online môžeš urobiť kontrolu pokroku so štartovacou hmotnosťou a dátumom začiatku.",
+  "checkCols": [
+   "Dátum",
+   "Plán. hmotnosť",
+   "Nie pod"
+  ],
+  "countTitle": "Posledné dni pred vážením a súťažou",
+  "countIntro": "Žiadne nové potraviny, žiadne hladovanie, žiadne obmedzovanie tekutín. Jedz a pi tak, ako to poznáš z tréningu.",
+  "countTexts": {
+   "normal": "Jedz ako zvyčajne: 3 jedlá a desiaty, voda alebo nesladený čaj podľa smädu. Iba známe potraviny, nič nové nevyskúšaj.",
+   "dayBefore": "Známe, dobre znášané jedlá bohaté na sacharidy (napr. ryža, cestoviny, zemiaky, chlieb), stredné množstvo bielkovín, nie príliš tučné. Pi normálne. Nejedz večer príliš neskoro ani príliš ťažko.",
+   "weighInDay": "Pred vážením: tvoje obvyklé raňajky, pi normálne. Po vážení hneď jedz a pi (sacharidy, trochu bielkovín, voda) a pokračuj pravidelne počas dňa.",
+   "competition": "Tvoje obvyklé raňajky približne 3 – 4 hodiny pred prvým zápasom. Medzi zápasmi malé, ľahko stráviteľné desiaty so sacharidmi (napr. banán, ryžové chlebíky) a voda. Potom bielkoviny a sacharidy.",
+   "weighInAndCompetition": "Tvoje obvyklé raňajky v dostatočnom predstihu, pi normálne – nemusíš nič vynechávať. Po vážení jedz a pi (banán, ryžové chlebíky, voda). Medzi zápasmi malé desiaty so sacharidmi a voda, potom bielkoviny a sacharidy."
+  },
+  "countNames": {
+   "normal": "Bežný deň",
+   "dayBefore": "Deň pred vážením",
+   "weighInDay": "Deň váženia",
+   "competition": "Deň súťaže",
+   "weighInAndCompetition": "Deň váženia a súťaže"
+  },
+  "fightWeekTitle": "Týždeň súťaže",
+  "trainingRow": "Tréning za týždeň",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Sila",
+   "other": "Iné"
+  },
+  "effortShort": "námaha",
+  "hoursShort": "h",
+  "loadRow": "Tréningová záťaž",
+  "tiers": {
+   "none": "žiadny tréning nezadaný",
+   "light": "nízka",
+   "moderate": "stredná",
+   "high": "vysoká",
+   "veryHigh": "veľmi vysoká"
+  },
+  "rateRow": "Max. úbytok hmotnosti za týždeň",
+  "trainingTitle": "Tréning a výživa",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tvoj tréning je pomerne ľahký. Plán zostáva pri základnej šablóne."
+   ],
+   "moderate": [
+    "Extra desiata v tréningové dni: ľahká a bohatá na sacharidy, približne 1 – 2 hodiny pred tréningom alebo po ňom. V dni voľna ju môžeš vynechať."
+   ],
+   "high": [
+    "Extra desiata v tréningové dni: bohatá na sacharidy, pred tréningom alebo po ňom. V dni voľna ju môžeš vynechať.",
+    "Tvoj tréning spotrebuje veľa energie. V tréningové dni pridaj na obed a večeru jednu porciu sacharidov navyše (napr. ryža, zemiaky, celozrnný chlieb) a nevynechávaj žiadne jedlo."
+   ],
+   "veryHigh": [
+    "Extra desiata v tréningové dni: bohatá na sacharidy, pred tréningom alebo po ňom. V dni voľna ju môžeš vynechať.",
+    "Tvoj tréning spotrebuje veľmi veľa energie. V tréningové dni pridaj na obed a večeru jednu porciu sacharidov navyše a nevynechávaj žiadne jedlo. Pri takomto objeme má chudnutie zmysel iba s podporou trénera a diplomovaného nutričného terapeuta."
+   ]
+  },
+  "trainingPace": "Časť tvojho úbytku hmotnosti pochádza z tréningu, preto je možné o niečo vyššie týždenné tempo. Neznamená to, že máš jesť menej. Nešetri na jedlách okolo tréningu.",
+  "trainingWarn": "Varovné príznaky nedostatku energie: stála únava, pokles výkonu, časté infekcie alebo zranenia, závraty, pocit chladu, problémy so sústredením, vynechané menštruácie. Ak si ich všimneš, porozprávaj sa s trénerom a lekárom a prestaň chudnúť.",
+  "limited": "S tvojím výberom je k dispozícii menej variantov, preto sa jedlá opakujú.",
+  "notRecommendedTitle": "Neodporúča sa",
+  "notRecommended": "Hladovanie, obmedzovanie tekutín, sauna alebo potiace obleky, preháňadlá alebo diuretiká, tabletky na chudnutie a extrémne diéty. Sú nebezpečné a môžu poškodiť tvoj výkon aj zdravie.",
+  "teenTitle": "Pre mladistvých",
+  "teen": "Ešte rastieš a potrebuješ dostatok energie. Výživu a váhovú kategóriu preberi so svojimi rodičmi alebo zákonnými zástupcami a s trénerom.",
+  "seasonTitle": "Sezónne tipy",
+  "season": {
+   "winter": "V zime je často k dispozícii kapusta, mrkva, cvikla, zeler, tekvica a skladované jablká.",
+   "spring": "Na jar je často k dispozícii špenát, reďkovky a prvé regionálne šaláty.",
+   "summer": "V lete je často k dispozícii paradajky, papriky, cukety, uhorky a bobuľové ovocie.",
+   "autumn": "Na jeseň je často k dispozícii tekvica, jablká, hrušky, kapusta, cvikla a huby."
+  },
+  "seasonNote": "Čo je dostupné, sa môže líšiť podľa obchodu alebo trhu.",
+  "importantTitle": "Dôležité upozornenia",
+  "important": [
+   "Tento plán je všeobecná šablóna, nie lekárska ani individuálna výživová rada.",
+   "Ak máš zdravotný problém, silné alergické reakcie, poruchu príjmu potravy, užívaš lieky alebo máš otázky k hmotnosti, obráť sa na lekára alebo diplomovaného nutričného terapeuta.",
+   "Údaje o alergénoch sú všeobecné pre danú surovinu. Balené výrobky sa môžu líšiť: vždy si prečítaj zoznam zložiek. Krížová kontaminácia sa nezohľadňuje.",
+   "Arašidy a škrupinové plody sú samostatné skupiny alergénov. Vylúčili sa iba skupiny, ktoré si zaškrtol.",
+   "Alergie a nechuti zadané ako voľný text sa porovnávali iba s názvami surovín.",
+   "Aplikácia tvoje údaje neukladá."
+  ],
+  "cycleRow": "Cyklus (odhad)",
+  "cycleTitle": "Cyklus a hmotnosť",
+  "cycleGeneral": [
+   "Tvoja hmotnosť sa môže počas cyklu meniť, hlavne kvôli zadržiavaniu vody v dňoch pred menštruáciou a na jej začiatku. To je normálne a nemá to nič spoločné s telesným tukom.",
+   "Na porovnávanie sa vážiť v podobnej fáze cyklu, ak je to možné. Ak hmotnosť nakrátko stúpne, nejedz ani nepi kvôli tomu menej.",
+   "Tvoj bezpečný úbytok hmotnosti za týždeň sa kvôli cyklu nemení."
+  ],
+  "cycleActive": [
+   "Týždenný plán označuje očakávané dni menštruácie („Menštr. oček.“) a dni s možným zadržiavaním vody („Voda možná“). Ide o odhady: stres, tréning alebo choroba môžu cyklus posunúť. Pri hormonálnej antikoncepcii alebo veľmi nepravidelnom cykle je lepšie údaj o cykle nezadávať.",
+   "V očakávané dni menštruácie obsahujú obed a večera jedlá bohaté na železo, ak to tvoj výber umožňuje (v týždennom pláne označené „(Fe)“), napr. so šošovicou, cícerom, fazuľou, tofu, špenátom alebo chudým hovädzím mäsom. Skombinuj ich so zdrojom vitamínu C, ako je paprika, paradajky alebo pomaranče: pomáha to telu vstrebávať železo z rastlinnej stravy.",
+   "Ak je menštruácia silná alebo veľmi nepravidelná, alebo si stále unavená či máš podozrenie na nedostatok železa, obráť sa na lekára. Doplnky železa neužívaj na vlastnú päsť."
+  ],
+  "cyclePeriodShort": "Menštr. oček.",
+  "cycleWaterShort": "Voda možná",
+  "missing": "Pre toto jedlo nie je s tvojím výberom vhodná šablóna. Vyhľadaj individuálne poradenstvo.",
+  "adult": "Dospelý",
+  "teenLabel": "Mladistvý",
+  "inDays0": "dnes",
+  "inDays": {
+   "one": "o {n} deň",
+   "few": "o {n} dni",
+   "many": "o {n} dňa",
+   "other": "o {n} dní"
+  },
+  "day": "Deň {n}",
+  "weekTitle": "Týždenný plán – týždeň {k} z {n} ({from} – {to})",
+  "rate": "do cca {max} kg",
+  "rateExtra": "do cca {max} kg (bez tréningu: {base} kg)",
+  "cycleRowText": {
+   "one": "Posledná menštruácia od {date}, dĺžka cyklu {len} deň",
+   "few": "Posledná menštruácia od {date}, dĺžka cyklu {len} dni",
+   "many": "Posledná menštruácia od {date}, dĺžka cyklu {len} dňa",
+   "other": "Posledná menštruácia od {date}, dĺžka cyklu {len} dní"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Ovsené vločky",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Celozrnný chlieb",
+    "amt": "2 krajce"
+   },
+   "noodles": {
+    "name": "Celozrnné cestoviny",
+    "amt": "80 g (suchá hmotnosť)"
+   },
+   "rice": {
+    "name": "Ryža",
+    "amt": "70 g (suchá hmotnosť)"
+   },
+   "millet": {
+    "name": "Proso",
+    "amt": "60 g (suchá hmotnosť)"
+   },
+   "buckwheat": {
+    "name": "Pohánka",
+    "amt": "60 g (suchá hmotnosť)"
+   },
+   "potato": {
+    "name": "Zemiaky",
+    "amt": "3 stredné"
+   },
+   "polenta": {
+    "name": "Polenta (kukuričná krupica)",
+    "amt": "60 g (suchá hmotnosť)"
+   },
+   "riceCakes": {
+    "name": "Ryžové chlebíky",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (suchá hmotnosť)"
+   },
+   "couscous": {
+    "name": "Celozrnný kuskus",
+    "amt": "70 g (suchá hmotnosť)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (suchá hmotnosť)"
+   },
+   "sweetPotato": {
+    "name": "Sladký zemiak",
+    "amt": "1 stredný"
+   },
+   "wrap": {
+    "name": "Celozrnná tortilla",
+    "amt": "1 veľká"
+   },
+   "milk": {
+    "name": "Mlieko",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Biely jogurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Nízkotučný tvaroh",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Tvrdý syr (napr. Bergkäse)",
+    "amt": "2 plátky (cca 30 g)"
+   },
+   "oatMilk": {
+    "name": "Ovsený nápoj",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sójový jogurt (nesladený)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ gule (cca 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Vajcia",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Kuracie prsia",
+    "amt": "1 porcia (veľkosť dlane, cca 120 g)"
+   },
+   "turkey": {
+    "name": "Morčacie prsia",
+    "amt": "1 porcia (veľkosť dlane, cca 120 g)"
+   },
+   "beef": {
+    "name": "Chudé hovädzie mäso",
+    "amt": "1 porcia (veľkosť dlane, cca 120 g)"
+   },
+   "ham": {
+    "name": "Šunka",
+    "amt": "3 plátky"
+   },
+   "salmon": {
+    "name": "Losos",
+    "amt": "1 filé (cca 120 g)"
+   },
+   "trout": {
+    "name": "Pstruh",
+    "amt": "1 filé (cca 120 g)"
+   },
+   "cod": {
+    "name": "Treska",
+    "amt": "1 filé (cca 120 g)"
+   },
+   "tuna": {
+    "name": "Tuniak (konzerva, vo vlastnej šťave)",
+    "amt": "1 malá konzerva (cca 80 g)"
+   },
+   "lentils": {
+    "name": "Šošovica",
+    "amt": "70 g (suchá hmotnosť)"
+   },
+   "chickpeas": {
+    "name": "Cícer",
+    "amt": "100 g (uvarený)"
+   },
+   "kidney": {
+    "name": "Červená fazuľa",
+    "amt": "80 g (uvarená)"
+   },
+   "blackBeans": {
+    "name": "Čierna fazuľa",
+    "amt": "80 g (uvarená)"
+   },
+   "peas": {
+    "name": "Zelený hrášok",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 polievkové lyžice"
+   },
+   "peanutButter": {
+    "name": "Arašidové maslo",
+    "amt": "1 polievková lyžica"
+   },
+   "walnuts": {
+    "name": "Vlašské orechy",
+    "amt": "1 malá hrsť"
+   },
+   "almonds": {
+    "name": "Mandle",
+    "amt": "1 malá hrsť"
+   },
+   "cashews": {
+    "name": "Kešu orechy",
+    "amt": "1 malá hrsť"
+   },
+   "pumpkinSeeds": {
+    "name": "Tekvicové semienka",
+    "amt": "1 polievková lyžica"
+   },
+   "apple": {
+    "name": "Jablko",
+    "amt": "1 celé"
+   },
+   "pear": {
+    "name": "Hruška",
+    "amt": "1 celá"
+   },
+   "banana": {
+    "name": "Banán",
+    "amt": "1 celý"
+   },
+   "orange": {
+    "name": "Pomaranč",
+    "amt": "1 celý"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datle",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Bobuľové ovocie (čerstvé alebo mrazené)",
+    "amt": "1 veľká hrsť"
+   },
+   "carrot": {
+    "name": "Mrkva",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Tekvica hokkaido",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kapusta",
+    "amt": "2 päste"
+   },
+   "spinach": {
+    "name": "Špenát",
+    "amt": "1 veľká hrsť"
+   },
+   "broccoli": {
+    "name": "Brokolica",
+    "amt": "2 päste"
+   },
+   "tomato": {
+    "name": "Paradajky",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokádo",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Baklažán",
+    "amt": "1 malý"
+   },
+   "olives": {
+    "name": "Olivy",
+    "amt": "1 malá hrsť"
+   },
+   "cucumber": {
+    "name": "Uhorka",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 celá"
+   },
+   "zucchini": {
+    "name": "Cuketa",
+    "amt": "1 malá"
+   },
+   "mushrooms": {
+    "name": "Huby",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Cvikla",
+    "amt": "2 malé"
+   },
+   "salad": {
+    "name": "Listový šalát",
+    "amt": "1 veľká porcia"
+   },
+   "celeriac": {
+    "name": "Zeler (buľva)",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Repkový olej",
+    "amt": "1 polievková lyžica"
+   },
+   "oliveOil": {
+    "name": "Olivový olej",
+    "amt": "1 polievková lyžica"
+   },
+   "pumpkinOil": {
+    "name": "Štajerský tekvicový olej",
+    "amt": "1 čajová lyžička"
+   },
+   "honey": {
+    "name": "Med",
+    "amt": "1 čajová lyžička"
+   }
+  },
+  "dishes": {
+   "b1": "Ovsená kaša s mliekom, jablkom a vlašskými orechmi",
+   "b2": "Ovsená kaša s ovseným nápojom, banánom a tekvicovými semienkami",
+   "b3": "Skyr s bobuľovým ovocím, tekvicovými semienkami a medom",
+   "b4": "Celozrnný chlieb s vajcom, paradajkou a uhorkou",
+   "b5": "Celozrnný chlieb s tvarohom, paprikou a uhorkou",
+   "b6": "Prosová kaša s hruškou a tekvicovými semienkami",
+   "b7": "Sójový jogurt s banánom, bobuľovým ovocím a tekvicovými semienkami",
+   "b8": "Praženica s paprikou a opekanými zemiakmi",
+   "b9": "Prosová kaša s mandľami a jablkom",
+   "b10": "Skyr s mangom, kiwi a ovsenými vločkami",
+   "b11": "Celozrnný chlieb s avokádom a vajcom",
+   "b12": "Ovsená kaša s mangom a kešu orechmi",
+   "b13": "Quinoová kaša s ovseným nápojom, kiwi a mandľami",
+   "s1": "Jablko s vlašskými orechmi",
+   "s2": "Celozrnný chlieb s arašidovým maslom a banánom",
+   "s3": "Biely jogurt s bobuľovým ovocím",
+   "s4": "Mrkvové a uhorkové tyčinky s hummusom",
+   "s5": "Hruška s tekvicovými semienkami",
+   "s6": "Nízkotučný tvaroh s bobuľovým ovocím a medom",
+   "s7": "Ryžové chlebíky s banánom",
+   "s8": "Vajcia natvrdo s paradajkami",
+   "s9": "Pomaranč s mandľami",
+   "s10": "Sójový jogurt s banánom",
+   "s11": "Jablko s tekvicovými semienkami",
+   "s12": "Skyr s mangom",
+   "s13": "Datle s mandľami",
+   "s14": "Mozzarella s paradajkami",
+   "s15": "Celozrnný chlieb s avokádom",
+   "s16": "Mango s kešu orechmi",
+   "s17": "Kiwi s bielym jogurtom",
+   "t1": "Ryžové chlebíky s medom a banánom",
+   "t2": "Skyr s ovsenými vločkami a bobuľovým ovocím",
+   "t3": "Celozrnný chlieb s tvarohom a banánom",
+   "t4": "Ryžové chlebíky s arašidovým maslom a banánom",
+   "t5": "Sójový jogurt s ovsenými vločkami a banánom",
+   "t6": "Prosová kaša s banánom",
+   "t7": "Ryžová miska s ovocím, bobuľovým ovocím a banánom",
+   "t8": "Biely jogurt s ovsenými vločkami a jablkom",
+   "t9": "Datle s banánom a mandľami",
+   "t10": "Celozrnná tortilla s arašidovým maslom a banánom",
+   "l1": "Kuracie prsia s ryžou a brokolicou",
+   "l2": "Šošovicový prívarok s mrkvou, zemiakmi a zelerom",
+   "l3": "Losos s petržlenovými zemiakmi a špenátom",
+   "l4": "Celozrnné cestoviny s paradajkovou omáčkou a morčacími prúžkami",
+   "l5": "Cícerová zelenina na panvici s prosom",
+   "l6": "Tofu so zeleninou na panvici a ryžou",
+   "l7": "Pstruh so zemiakmi a kapustovým šalátom",
+   "l8": "Chudé hovädzie mäso s pohánkou a zeleninou",
+   "l9": "Zeleninová omeleta so šalátom a celozrnným chlebom",
+   "l10": "Šalát s tuniakom a fazuľou a celozrnný chlieb",
+   "l11": "Quinoová miska s avokádom, cícerom a paradajkami",
+   "l12": "Kuracie prsia s kuskusom a baklažánovo-paprikovou zeleninou",
+   "l13": "Treska so sladkým zemiakom a brokolicou",
+   "l14": "Celozrnná tortilla s morčacími prsiami, šalátom a avokádom",
+   "l15": "Grécky šalát s fetou, olivami a celozrnným chlebom",
+   "l16": "Ryža s čiernou fazuľou, paprikou a avokádom",
+   "d1": "Tekvicová polievka hokkaido s tekvicovým olejom a celozrnným chlebom",
+   "d2": "Zelenina na panvici s vajcom a zemiakmi",
+   "d3": "Kuracie prsia s pečenou zeleninou a zemiakmi",
+   "d4": "Celozrnné cestoviny so špenátom a tvarohom",
+   "d5": "Losos, zelenina a ryža na panvici",
+   "d6": "Tofu s tekvicovým karí a ryžou",
+   "d7": "Zemiakový šalát s vajcom, uhorkou a listovým šalátom",
+   "d8": "Celozrnný chlieb so šunkou, syrom a šalátom",
+   "d9": "Cícerový a špenátový prívarok s ryžou",
+   "d10": "Morčacie prsia s polentou a zeleninou",
+   "d11": "Karí zo sladkých zemiakov a šošovice so špenátom",
+   "d12": "Celozrnné cestoviny s baklažánom, paradajkami a mozzarellou",
+   "d13": "Losos s quinoou a zeleným hráškom",
+   "d14": "Bulgur so zeleninou na panvici s vajcom",
+   "d15": "Miska s tofu a ryžou, avokádom a mrkvou"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 krajec",
+   "o3": "½",
+   "o4": "50 g (suchá hmotnosť)",
+   "o5": "1 malý",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Lepok (obilniny)",
+   "crustaceans": "Kôrovce",
+   "eggs": "Vajcia",
+   "fish": "Ryby",
+   "peanuts": "Arašidy",
+   "soy": "Sója",
+   "milk": "Mlieko",
+   "nuts": "Škrupinové plody",
+   "celery": "Zeler",
+   "mustard": "Horčica",
+   "sesame": "Sezam",
+   "sulphites": "Siričitany",
+   "lupin": "Lupina",
+   "molluscs": "Mäkkýše"
+  },
+  "slots": {
+   "breakfast": "Raňajky",
+   "snack1": "Desiata",
+   "lunch": "Obed",
+   "snack2": "Olovrant (okolo tréningu)",
+   "dinner": "Večera",
+   "training": "Okolo tréningu (v tréningové dni)"
+  }
+ }
+}

@@ -1,151 +1,49 @@
 'use strict';
 
 (function () {
-  var STR = {
-    de: {
-      title: 'Wettkampf-Ernährungsplaner',
-      intro: 'Gib dein Gewicht, das Wettkampfdatum und dein Zielgewicht ein. Du bekommst eine allgemeine, ausgewogene Ernährungsvorlage als PDF – ohne Hungern, ohne Flüssigkeitsentzug und ohne Extremdiäten.',
-      privacy: 'Deine Eingaben werden nicht gespeichert.',
-      hBasics: 'Deine Angaben',
-      age: 'Altersgruppe', ageEmpty: 'Bitte wählen', teen: 'Jugendlich (unter 18)', adult: 'Erwachsen (ab 18)',
-      sex: 'Geschlecht', sexNone: 'Keine Angabe', male: 'Männlich', female: 'Weiblich',
-      hCycle: 'Zyklus (optional)',
-      hintCycle: 'Optional. Gib den ersten Tag deiner letzten Periode und die Zykluslänge ein. Der Plan markiert dann erwartete Periodentage und Tage mit möglicher Wassereinlagerung und nimmt an Periodentagen eisenreiche Gerichte auf. Der sichere Gewichtsverlust ändert sich dadurch nicht. Bei hormoneller Verhütung oder sehr unregelmäßigem Zyklus lass die Felder leer. Es wird nichts gespeichert.',
-      lastPeriod: 'Erster Tag der letzten Periode', cycleLen: 'Zykluslänge (Tage)',
-      tagPeriod: 'Periode erw.', tagWater: 'Wasser mögl.', ironTag: 'eisenreich',
-      errCycle: 'Bitte prüfe den Zyklus: Periodenbeginn heute oder bis zu 120 Tage zurück, Zykluslänge 21–40 Tage.',
-      date: 'Wettkampfdatum', current: 'Gewicht heute (kg)', target: 'Zielgewicht / Gewichtsklasse (kg)',
-      hTraining: 'Dein Training',
-      hintTraining: 'Wie viele Stunden pro Woche trainierst du, und wie anstrengend ist es im Schnitt? Mehr Training verbraucht mehr Energie – dein Plan wird daran angepasst.',
-      cats: { taekwondo: 'Taekwondo', cardio: 'Ausdauer / Cardio', strength: 'Krafttraining', other: 'Sonstiges (z. B. Radfahren, Dehnen)' },
-      classes: { high: 'Hohe Intensität', mid: 'Mittlere Intensität', low: 'Niedrige Intensität' },
-      hours: 'Stunden / Woche', effort: 'Anstrengung', hUnit: ' h',
-      efforts: ['', 'sehr leicht', 'sehr leicht', 'leicht', 'leicht', 'mittel', 'mittel', 'hart', 'hart', 'sehr hart', 'maximal'],
-      trainingTotal: function (h) { return 'Training gesamt: ' + h + ' Stunden pro Woche'; },
-      tiers: { none: 'kein Training angegeben', light: 'leicht', moderate: 'mittel', high: 'hoch', veryHigh: 'sehr hoch' },
-      tierLabel: 'Trainingsbelastung',
-      rateLabel: 'Maximaler Gewichtsverlust pro Woche',
-      rateText: function (w, t) { var f = function (n) { return String(n).replace('.', ','); }; return t.extraWeeklyPct > 0 ? 'bis ca. ' + f(w.maxKg) + ' kg (ohne dein Training: ' + f(w.baseKg) + ' kg)' : 'bis ca. ' + f(w.maxKg) + ' kg'; },
-      errTraining: 'Bitte prüfe die Trainingsstunden (maximal 40 Stunden pro Woche gesamt).',
-      weighIn: 'Wiegen', wiBefore: 'Am Vortag des Wettkampfs', wiSame: 'Am Wettkampftag',
-      trainingDays: 'Trainingstage / Woche', dUnit: ' Tage',
-      hProgress: 'Fortschritts-Check', hintProgress: 'Nach etwa einer Woche: Gib dein Startgewicht und das Startdatum ein und trage oben dein heutiges Gewicht, Zielgewicht, Wettkampfdatum und Training ein. Es wird nichts gespeichert.',
-      startKg: 'Startgewicht (kg)', startDate: 'Startdatum des Plans', progressBtn: 'Fortschritt prüfen',
-      progLost: 'Bisher verloren', progRate: 'Tempo pro Woche', progMax: 'Sicheres Maximum pro Woche', progPlanned: 'Laut Plan bisher',
-      errProgress: 'Bitte Startgewicht und Startdatum eingeben (heute oder früher).',
-      hFood: 'Ernährung',
-      diet: 'Ernährungsform',
-      diets: { omnivore: 'Alles', pescatarian: 'Pescetarisch (Fisch, kein Fleisch)', vegetarian: 'Vegetarisch', vegan: 'Vegan', halal: 'Ohne Schweinefleisch (halal-orientiert)' },
-      allergens: 'Allergien (EU-Allergene)',
-      hintAllergens: 'Erdnüsse und Schalenfrüchte (Nüsse) sind getrennte Gruppen. Kreuze beide an, wenn du auf beide achten musst.',
-      lactose: 'Laktoseintoleranz',
-      other: 'Weitere Allergien / Unverträglichkeiten (mit Komma trennen)',
-      dislikes: 'Das mag ich nicht (mit Komma trennen)',
-      submit: 'Plan erstellen',
-      working: 'Bitte warten …',
-      daysLeft: 'Tage bis Wettkampf', toGo: 'Differenz zum Ziel', kgUnit: 'kg',
-      previewTitle: 'Vorschau: Beispieltag',
-      weekMenuTitle: 'Wochenmenüs bis zum Wettkampf',
-      weekMenuHint: 'Für jede Woche bis zum Wettkampf gibt es ein eigenes Menü. Wähle die Woche aus. Das vollständige Menü aller Wochen steht im PDF.',
-      weekLabel: function (k, n, a, b) { return 'Woche ' + k + ' von ' + n + ' (' + a + ' – ' + b + ')'; },
-      weekdays: ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'],
-      restSnack: 'Ruhetag – kein Extra-Snack',
-      trainDay: 'Training', restDay: 'Ruhetag',
-      pdf: 'PDF herunterladen',
-      contains: 'Enthält:',
-      noOption: 'Für diese Mahlzeit gibt es mit deinen Angaben keine passende Vorlage. Bitte hole dir eine individuelle Beratung.',
-      errAge: 'Bitte Altersgruppe wählen.', errNum: 'Bitte gültige Gewichte eingeben (30–200 kg).', errDate: 'Bitte ein gültiges Datum wählen.',
-      errNet: 'Verbindung fehlgeschlagen. Bitte versuche es erneut.',
-      privacyApp: 'Deine Eingaben werden nicht auf unserem Server gespeichert. Gespeicherte Pläne werden auf deinem Gerät abgelegt, nicht bei uns.',
-      save: 'Plan auf diesem Gerät speichern', saved: 'Gespeichert auf diesem Gerät.',
-      hHistory: 'Gespeicherte Pläne',
-      hintHistory: 'Auf deinem Gerät gespeichert, nicht auf unserem Server. Je nach Einstellungen deines Geräts können Gerätesicherungen (z. B. iCloud) diese Daten enthalten. Ein gespeicherter Plan enthält deine Eingaben (z. B. Gewicht, Allergien, ggf. Zyklus). Beim Öffnen wird der Plan neu berechnet (Internet nötig). Ohne Speichern bleibt nichts auf dem Gerät.',
-      noPlans: 'Noch keine gespeicherten Pläne.', open: 'Öffnen', del: 'Löschen', clearAll: 'Alle gespeicherten Pläne löschen',
-      confirmDel: 'Diesen gespeicherten Plan löschen?', confirmClear: 'Alle gespeicherten Pläne auf diesem Gerät löschen?',
-      savedOn: 'Gespeichert am', toTarget: 'Ziel',
-      foot: 'Allgemeine Vorlage, keine medizinische oder individuelle Ernährungsberatung. Bei Erkrankungen, schweren Allergien oder Fragen zu deinem Gewicht frage bitte Ärztin/Arzt oder eine Diätologin/einen Diätologen. Allergenangaben gelten allgemein für die Zutat; lies bei Fertigprodukten immer die Zutatenliste.',
-    },
-    en: {
-      title: 'Competition Nutrition Planner',
-      intro: 'Enter your weight, the competition date and your target weight. You get a general, balanced nutrition template as a PDF – no fasting, no fluid restriction and no extreme diets.',
-      privacy: 'Your input is not stored.',
-      hBasics: 'Your details',
-      age: 'Age group', ageEmpty: 'Please choose', teen: 'Teenager (under 18)', adult: 'Adult (18 and over)',
-      sex: 'Sex', sexNone: 'Prefer not to say', male: 'Male', female: 'Female',
-      hCycle: 'Cycle (optional)',
-      hintCycle: 'Optional. Enter the first day of your last period and your cycle length. The plan then marks expected period days and days with possible water retention, and uses iron-rich dishes on period days. Your safe weight loss does not change because of this. With hormonal contraception or a very irregular cycle, leave the fields empty. Nothing is stored.',
-      lastPeriod: 'First day of last period', cycleLen: 'Cycle length (days)',
-      tagPeriod: 'Period exp.', tagWater: 'Water poss.', ironTag: 'iron-rich',
-      errCycle: 'Please check the cycle: period start today or up to 120 days ago, cycle length 21–40 days.',
-      date: 'Competition date', current: 'Weight today (kg)', target: 'Target weight / weight category (kg)',
-      hTraining: 'Your training',
-      hintTraining: 'How many hours per week do you train, and how hard is it on average? More training uses more energy – your plan is adjusted to it.',
-      cats: { taekwondo: 'Taekwondo', cardio: 'Endurance / cardio', strength: 'Strength training', other: 'Other (e.g. cycling, stretching)' },
-      classes: { high: 'High intensity', mid: 'Medium intensity', low: 'Low intensity' },
-      hours: 'Hours / week', effort: 'Effort', hUnit: ' h',
-      efforts: ['', 'very easy', 'very easy', 'easy', 'easy', 'moderate', 'moderate', 'hard', 'hard', 'very hard', 'maximal'],
-      trainingTotal: function (h) { return 'Total training: ' + h + ' hours per week'; },
-      tiers: { none: 'no training entered', light: 'light', moderate: 'moderate', high: 'high', veryHigh: 'very high' },
-      tierLabel: 'Training load',
-      rateLabel: 'Maximum weight loss per week',
-      rateText: function (w, t) { return t.extraWeeklyPct > 0 ? 'up to approx. ' + w.maxKg + ' kg (without your training: ' + w.baseKg + ' kg)' : 'up to approx. ' + w.maxKg + ' kg'; },
-      errTraining: 'Please check your training hours (maximum 40 hours per week in total).',
-      weighIn: 'Weigh-in', wiBefore: 'Day before the competition', wiSame: 'On competition day',
-      trainingDays: 'Training days / week', dUnit: ' days',
-      hProgress: 'Progress check', hintProgress: 'After about a week: enter your starting weight and the start date, and fill in today\'s weight, target weight, competition date and training above. Nothing is stored.',
-      startKg: 'Starting weight (kg)', startDate: 'Start date of the plan', progressBtn: 'Check progress',
-      progLost: 'Lost so far', progRate: 'Pace per week', progMax: 'Safe maximum per week', progPlanned: 'Planned so far',
-      errProgress: 'Please enter a starting weight and a start date (today or earlier).',
-      hFood: 'Nutrition',
-      diet: 'Diet',
-      diets: { omnivore: 'Everything', pescatarian: 'Pescatarian (fish, no meat)', vegetarian: 'Vegetarian', vegan: 'Vegan', halal: 'No pork (halal-oriented)' },
-      allergens: 'Allergies (EU allergens)',
-      hintAllergens: 'Peanuts and tree nuts are separate groups. Tick both if you need to avoid both.',
-      lactose: 'Lactose intolerance',
-      other: 'Other allergies / intolerances (separate with commas)',
-      dislikes: 'Foods I dislike (separate with commas)',
-      submit: 'Create plan',
-      working: 'Please wait …',
-      daysLeft: 'Days to competition', toGo: 'Difference to target', kgUnit: 'kg',
-      previewTitle: 'Preview: example day',
-      weekMenuTitle: 'Weekly menus until the competition',
-      weekMenuHint: 'There is a separate menu for every week until the competition. Choose the week. The full menu for all weeks is in the PDF.',
-      weekLabel: function (k, n, a, b) { return 'Week ' + k + ' of ' + n + ' (' + a + ' – ' + b + ')'; },
-      weekdays: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
-      restSnack: 'Rest day – no extra snack',
-      trainDay: 'Training', restDay: 'Rest day',
-      pdf: 'Download PDF',
-      contains: 'Contains:',
-      noOption: 'There is no suitable template for this meal with your selections. Please get individual advice.',
-      errAge: 'Please choose an age group.', errNum: 'Please enter valid weights (30–200 kg).', errDate: 'Please choose a valid date.',
-      errNet: 'Connection failed. Please try again.',
-      privacyApp: 'Your input is not stored on our server. Saved plans are kept on your device, not with us.',
-      save: 'Save plan on this device', saved: 'Saved on this device.',
-      hHistory: 'Saved plans',
-      hintHistory: 'Stored on your device, not on our server. Depending on your device settings, device backups (e.g. iCloud) may include this data. A saved plan contains your input (e.g. weight, allergies, cycle if entered). Opening a plan recalculates it (internet needed). If you do not save, nothing stays on the device.',
-      noPlans: 'No saved plans yet.', open: 'Open', del: 'Delete', clearAll: 'Delete all saved plans',
-      confirmDel: 'Delete this saved plan?', confirmClear: 'Delete all saved plans on this device?',
-      savedOn: 'Saved on', toTarget: 'Target',
-      foot: 'General template, not medical or individual nutrition advice. If you have a medical condition, severe allergies or questions about your weight, please ask a doctor or a registered dietitian. Allergen information is generic for the ingredient; always read the ingredient list on packaged products.',
-    },
-  };
-
-  var ALLERGENS = [
-    ['gluten', 'Gluten (Getreide)', 'Gluten (cereals)'],
-    ['crustaceans', 'Krebstiere', 'Crustaceans'],
-    ['eggs', 'Eier', 'Eggs'],
-    ['fish', 'Fisch', 'Fish'],
-    ['peanuts', 'Erdnüsse', 'Peanuts'],
-    ['soy', 'Soja', 'Soy'],
-    ['milk', 'Milch', 'Milk'],
-    ['nuts', 'Schalenfrüchte (Nüsse)', 'Tree nuts'],
-    ['celery', 'Sellerie', 'Celery'],
-    ['mustard', 'Senf', 'Mustard'],
-    ['sesame', 'Sesam', 'Sesame'],
-    ['sulphites', 'Sulfite', 'Sulphites'],
-    ['lupin', 'Lupine', 'Lupin'],
-    ['molluscs', 'Weichtiere', 'Molluscs'],
+  // ---- Languages: the 24 official EU languages. Texts live in i18n/<code>.json (loaded on demand) ----
+  var LANGS = [
+    ['bg', 'bg', 'Български'], ['cs', 'cz', 'Čeština'], ['da', 'dk', 'Dansk'], ['de', 'de', 'Deutsch'],
+    ['el', 'gr', 'Ελληνικά'], ['en', 'gb', 'English'], ['es', 'es', 'Español'], ['et', 'ee', 'Eesti'],
+    ['fi', 'fi', 'Suomi'], ['fr', 'fr', 'Français'], ['ga', 'ie', 'Gaeilge'], ['hr', 'hr', 'Hrvatski'],
+    ['hu', 'hu', 'Magyar'], ['it', 'it', 'Italiano'], ['lt', 'lt', 'Lietuvių'], ['lv', 'lv', 'Latviešu'],
+    ['mt', 'mt', 'Malti'], ['nl', 'nl', 'Nederlands'], ['pl', 'pl', 'Polski'], ['pt', 'pt', 'Português'],
+    ['ro', 'ro', 'Română'], ['sk', 'sk', 'Slovenčina'], ['sl', 'si', 'Slovenščina'], ['sv', 'se', 'Svenska'],
   ];
+  var LANG_CODES = LANGS.map(function (l) { return l[0]; });
+  var TEXTS = {};
+  var STR = {};
+  var ALLERGEN_IDS = ['gluten', 'crustaceans', 'eggs', 'fish', 'peanuts', 'soy', 'milk', 'nuts', 'celery', 'mustard', 'sesame', 'sulphites', 'lupin', 'molluscs'];
+  var plurals = {};
+  function tpl(str, params) { return String(str).replace(/\{(\w+)\}/g, function (m, k) { return params && params[k] !== undefined ? params[k] : m; }); }
+  function plural(forms, n) {
+    if (!plurals[lang]) plurals[lang] = new Intl.PluralRules(lang);
+    var f = forms[plurals[lang].select(n)];
+    return f !== undefined ? f : forms.other;
+  }
+  function num(n) { return String(n).replace('.', (TEXTS[lang] && TEXTS[lang].meta.decimal) || '.'); }
+  // Wraps the loaded language file with the formatting helpers the rest of the code uses
+  function buildStr(t) {
+    var u = t.ui;
+    var s = Object.create(u);
+    s.weekdays = t.weekdays;
+    s.trainingTotal = function (h) { return tpl(u.trainingTotal, { h: num(h) }); };
+    s.rateText = function (w, tr) {
+      var extra = tr && tr.extraWeeklyPct > 0;
+      return extra ? tpl(u.rateExtra, { max: num(w.maxKg), base: num(w.baseKg) }) : tpl(u.rate, { max: num(w.maxKg) });
+    };
+    s.weekLabel = function (k, n, from, to) { return tpl(u.weekLabel, { k: k, n: n, from: from, to: to }); };
+    s.dUnitFor = function (n) { return plural(u.dUnit, n); };
+    s.allergenName = function (id) { return t.food.allergens[id]; };
+    return s;
+  }
+  function loadLang(code) {
+    if (TEXTS[code]) return Promise.resolve(TEXTS[code]);
+    return fetch('i18n/' + code + '.json', { cache: 'no-cache' }).then(function (r) {
+      if (!r.ok) throw new Error('lang');
+      return r.json();
+    }).then(function (t) { TEXTS[code] = t; STR[code] = buildStr(t); return t; });
+  }
 
   var CATS = [['taekwondo', 'high'], ['cardio', 'mid'], ['strength', 'mid'], ['other', 'low']];
   var trainingState = {};
@@ -181,7 +79,15 @@
   }
   function saveHistory(list) { return storeSet(HISTORY_KEY, JSON.stringify(list)); }
 
-  var lang = (navigator.language || '').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+  function detectLang() {
+    var list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+    for (var i = 0; i < list.length; i++) {
+      var c = String(list[i] || '').toLowerCase().slice(0, 2);
+      if (LANG_CODES.indexOf(c) !== -1) return c;
+    }
+    return 'en';
+  }
+  var lang = detectLang();
   var $ = function (id) { return document.getElementById(id); };
   var lastBody = null;
 
@@ -189,6 +95,7 @@
 
   function applyLang() {
     var s = STR[lang];
+    document.documentElement.dir = 'ltr';
     document.documentElement.lang = lang;
     document.title = 'Wien Taekwondo – ' + s.title;
     setText('t-title', s.title); setText('t-intro', s.intro); setText('t-privacy', NATIVE ? s.privacyApp : s.privacy);
@@ -220,15 +127,14 @@
     var checked = {};
     Array.prototype.forEach.call(box.querySelectorAll('input'), function (i) { checked[i.value] = i.checked; });
     box.textContent = '';
-    ALLERGENS.forEach(function (a) {
+    ALLERGEN_IDS.forEach(function (a) {
       var l = document.createElement('label');
-      var i = document.createElement('input'); i.type = 'checkbox'; i.value = a[0]; i.checked = !!checked[a[0]];
-      l.appendChild(i); l.appendChild(document.createTextNode(' ' + (lang === 'de' ? a[1] : a[2])));
+      var i = document.createElement('input'); i.type = 'checkbox'; i.value = a; i.checked = !!checked[a];
+      l.appendChild(i); l.appendChild(document.createTextNode(' ' + s.allergenName(a)));
       box.appendChild(l);
     });
 
-    $('lang-de').classList.toggle('active', lang === 'de');
-    $('lang-en').classList.toggle('active', lang === 'en');
+    renderLangPicker();
     $('result').textContent = '';
   }
 
@@ -251,10 +157,10 @@
         w.appendChild(l); w.appendChild(inp); w.appendChild(out);
         return { wrap: w, input: inp, out: out };
       }
-      var h = slider(s.hours, 'h-' + key, 0, 20, 0.5, st.hours, function (v) { return v + s.hUnit; });
+      var h = slider(s.hours, 'h-' + key, 0, 20, 0.5, st.hours, function (v) { return num(v) + s.hUnit; });
       var e = slider(s.effort, 'e-' + key, 1, 10, 1, st.rpe, function (v) { return v + ' – ' + s.efforts[v]; });
       function sync() { e.wrap.classList.toggle('off', Number(st.hours) === 0); updateTotal(); }
-      h.input.addEventListener('input', function () { st.hours = parseFloat(h.input.value); h.out.textContent = st.hours + s.hUnit; sync(); });
+      h.input.addEventListener('input', function () { st.hours = parseFloat(h.input.value); h.out.textContent = num(st.hours) + s.hUnit; sync(); });
       e.input.addEventListener('input', function () { st.rpe = parseInt(e.input.value, 10); e.out.textContent = st.rpe + ' – ' + s.efforts[st.rpe]; });
       row.appendChild(h.wrap); row.appendChild(e.wrap); box.appendChild(row);
       e.wrap.classList.toggle('off', Number(st.hours) === 0);
@@ -264,8 +170,8 @@
     var dl2 = document.createElement('span'); dl2.className = 'lbl'; dl2.textContent = s.trainingDays;
     var di = document.createElement('input'); di.type = 'range'; di.min = 1; di.max = 7; di.step = 1; di.value = trainingDays; di.id = 'trainingDays';
     di.setAttribute('aria-label', s.trainingDays);
-    var dout = document.createElement('output'); dout.textContent = trainingDays + s.dUnit;
-    di.addEventListener('input', function () { trainingDays = parseInt(di.value, 10); dout.textContent = trainingDays + s.dUnit; });
+    var dout = document.createElement('output'); dout.textContent = trainingDays + s.dUnitFor(trainingDays);
+    di.addEventListener('input', function () { trainingDays = parseInt(di.value, 10); dout.textContent = trainingDays + s.dUnitFor(trainingDays); });
     dw.appendChild(dl2); dw.appendChild(di); dw.appendChild(dout); dr.appendChild(dw); box.appendChild(dr);
     updateTotal();
   }
@@ -307,8 +213,9 @@
     };
   }
 
-  function fmtShort(iso) { var p = iso.split('-'); return lang === 'de' ? p[2] + '.' + p[1] + '.' : p[1] + '-' + p[2]; }
-  function fmtFull(iso) { var p = iso.split('-'); return lang === 'de' ? p[2] + '.' + p[1] + '.' + p[0] : iso; }
+  function pat(pattern, p) { return pattern.replace('YYYY', p[0]).replace('MM', p[1]).replace('DD', p[2]); }
+  function fmtShort(iso) { return pat(TEXTS[lang].meta.short, iso.split('-')); }
+  function fmtFull(iso) { return pat(TEXTS[lang].meta.date, iso.split('-')); }
   function dayOfWeek(iso) { var p = iso.split('-').map(Number); return new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay(); }
   function plusDays(iso, n) { var p = iso.split('-').map(Number); return new Date(Date.UTC(p[0], p[1] - 1, p[2] + n)).toISOString().slice(0, 10); }
 
@@ -423,8 +330,10 @@
   }
 
   // Native: write the PDF to the app's cache folder and open the system share sheet (save, send, print ...).
+  function pdfName() { return lang === 'de' ? 'Ernaehrungsplan.pdf' : 'Nutrition-Plan.pdf'; }
+
   function shareNativePdf(blob) {
-    var name = lang === 'de' ? 'Ernaehrungsplan.pdf' : 'Nutrition-Plan.pdf';
+    var name = pdfName();
     return blobToBase64(blob).then(function (b64) {
       return PLUGINS.Filesystem.writeFile({ path: name, data: b64, directory: 'CACHE' });
     }).then(function (f) {
@@ -443,7 +352,7 @@
       return res.blob().then(function (blob) {
         if (NATIVE && PLUGINS.Filesystem && PLUGINS.Share) return shareNativePdf(blob);
         var url = URL.createObjectURL(blob);
-        var a = document.createElement('a'); a.href = url; a.download = lang === 'de' ? 'Ernaehrungsplan.pdf' : 'Nutrition-Plan.pdf';
+        var a = document.createElement('a'); a.href = url; a.download = pdfName();
         document.body.appendChild(a); a.click(); a.remove();
         setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
       });
@@ -451,7 +360,7 @@
   }
 
   function planTitle(b) {
-    var f = function (n) { return String(n).replace('.', lang === 'de' ? ',' : '.'); };
+    var f = num;
     return fmtFull(b.date) + ' · ' + f(b.currentKg) + ' → ' + f(b.targetKg) + ' kg';
   }
 
@@ -466,7 +375,10 @@
 
   // Put a saved input back into the form (training state lives in closures, so it is restored first)
   function applyBody(b) {
-    lang = b.lang === 'en' ? 'en' : 'de';
+    var code = LANG_CODES.indexOf(b.lang) !== -1 ? b.lang : 'de';
+    return loadLang(code).then(function () { lang = code; applyBodyNow(b); });
+  }
+  function applyBodyNow(b) {
     CATS.forEach(function (c) {
       var t = (b.training && b.training[c[0]]) || {};
       trainingState[c[0]] = { hours: Number(t.hours) || 0, rpe: Number(t.rpe) || 5 };
@@ -503,7 +415,7 @@
         var su = document.createElement('div'); su.className = 'hs'; su.textContent = s.savedOn + ' ' + fmtFull(it.savedAt); row.appendChild(su);
         var bar = document.createElement('div'); bar.className = 'hb';
         var ob = document.createElement('button'); ob.type = 'button'; ob.className = 'primary'; ob.textContent = s.open;
-        ob.addEventListener('click', function () { applyBody(it.body); submitPlan(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        ob.addEventListener('click', function () { applyBody(it.body).then(submitPlan); window.scrollTo({ top: 0, behavior: 'smooth' }); });
         var db = document.createElement('button'); db.type = 'button'; db.className = 'secondary'; db.textContent = s.del;
         db.addEventListener('click', function () {
           if (!window.confirm(s.confirmDel)) return;
@@ -554,7 +466,7 @@
       var cls = (r.status === 'onTrack' || r.status === 'reached') ? 'ok' : (r.status === 'notReachable' || r.status === 'tooFast') ? 'bad' : 'warn';
       var n = notice(cls, r.message);
       var st = document.createElement('div'); st.className = 'stats';
-      var f = function (x) { return String(x).replace('.', lang === 'de' ? ',' : '.'); };
+      var f = num;
       st.appendChild(stat(s.progLost, f(r.lostKg) + ' ' + s.kgUnit));
       if (r.actualKgPerWeek !== undefined) st.appendChild(stat(s.progRate, f(r.actualKgPerWeek) + ' ' + s.kgUnit));
       st.appendChild(stat(s.progMax, f(r.maxKgPerWeek) + ' ' + s.kgUnit));
@@ -568,12 +480,64 @@
   $('sex').addEventListener('change', updateCycleVisibility);
   updateCycleVisibility();
 
-  $('lang-de').addEventListener('click', function () { lang = 'de'; applyLang(); });
-  $('lang-en').addEventListener('click', function () { lang = 'en'; applyLang(); });
+  // ---- Language picker: dropdown with small flags ----
+  var pickerBuilt = false;
+  function flagImg(flag) {
+    var im = document.createElement('img'); im.src = 'flags/' + flag + '.svg'; im.alt = ''; im.className = 'flag'; im.width = 20; im.height = 15;
+    im.setAttribute('aria-hidden', 'true'); return im;
+  }
+  function langInfo(code) { return LANGS.filter(function (l) { return l[0] === code; })[0]; }
+  function closeMenu(focusBtn) {
+    $('lang-menu').hidden = true; $('lang-btn').setAttribute('aria-expanded', 'false');
+    if (focusBtn) $('lang-btn').focus();
+  }
+  function openMenu() {
+    var menu = $('lang-menu'); menu.hidden = false; $('lang-btn').setAttribute('aria-expanded', 'true');
+    var cur = menu.querySelector('[aria-selected="true"]'); if (cur) { cur.focus(); cur.scrollIntoView({ block: 'nearest' }); }
+  }
+  function renderLangPicker() {
+    var info = langInfo(lang);
+    var btn = $('lang-btn'); btn.textContent = '';
+    btn.appendChild(flagImg(info[1]));
+    var code = document.createElement('span'); code.className = 'code'; code.textContent = lang.toUpperCase(); btn.appendChild(code);
+    var caret = document.createElement('span'); caret.className = 'caret'; caret.setAttribute('aria-hidden', 'true'); caret.textContent = '▾'; btn.appendChild(caret);
+    btn.setAttribute('aria-label', info[2]);
+    var menu = $('lang-menu');
+    if (!pickerBuilt) {
+      pickerBuilt = true;
+      LANGS.forEach(function (l) {
+        var li = document.createElement('li'); li.setAttribute('role', 'option'); li.tabIndex = -1; li.dataset.code = l[0]; li.lang = l[0];
+        li.appendChild(flagImg(l[1]));
+        var nm = document.createElement('span'); nm.textContent = l[2]; li.appendChild(nm);
+        li.addEventListener('click', function () { closeMenu(true); setLang(l[0]); });
+        menu.appendChild(li);
+      });
+      menu.addEventListener('keydown', function (e) {
+        var items = Array.prototype.slice.call(menu.children); var idx = items.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown') { e.preventDefault(); items[Math.min(items.length - 1, idx + 1)].focus(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); items[Math.max(0, idx - 1)].focus(); }
+        else if (e.key === 'Home') { e.preventDefault(); items[0].focus(); }
+        else if (e.key === 'End') { e.preventDefault(); items[items.length - 1].focus(); }
+        else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (idx >= 0) items[idx].click(); }
+        else if (e.key === 'Escape') { e.preventDefault(); closeMenu(true); }
+        else if (e.key === 'Tab') closeMenu(false);
+      });
+      btn.addEventListener('click', function () { if (menu.hidden) openMenu(); else closeMenu(false); });
+      btn.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown' && menu.hidden) { e.preventDefault(); openMenu(); } });
+      document.addEventListener('click', function (e) { if (!menu.hidden && !$('lang-picker').contains(e.target)) closeMenu(false); });
+    }
+    Array.prototype.forEach.call(menu.children, function (li) { li.setAttribute('aria-selected', li.dataset.code === lang ? 'true' : 'false'); });
+  }
+
+  function setLang(code) {
+    if (code === lang) return;
+    loadLang(code).then(function () { lang = code; applyLang(); }).catch(function () { /* keep the current language */ });
+  }
 
   var today = new Date().toISOString().slice(0, 10);
   $('date').min = today;
   $('startDate').max = today;
   $('lastPeriodStart').max = today;
-  applyLang();
+  // Start: German/English fall back so the page is never empty if a language file cannot be loaded
+  loadLang(lang).catch(function () { lang = 'en'; return loadLang('en'); }).then(applyLang);
 })();

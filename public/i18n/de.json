@@ -1,0 +1,739 @@
+{
+ "meta": {
+  "code": "de",
+  "name": "Deutsch",
+  "flag": "de",
+  "decimal": ",",
+  "date": "DD.MM.YYYY",
+  "short": "DD.MM."
+ },
+ "weekdays": [
+  "So",
+  "Mo",
+  "Di",
+  "Mi",
+  "Do",
+  "Fr",
+  "Sa"
+ ],
+ "ui": {
+  "title": "Wettkampf-Ernährungsplaner",
+  "intro": "Gib dein Gewicht, das Wettkampfdatum und dein Zielgewicht ein. Du bekommst eine allgemeine, ausgewogene Ernährungsvorlage als PDF – ohne Hungern, ohne Flüssigkeitsentzug und ohne Extremdiäten.",
+  "privacy": "Deine Eingaben werden nicht gespeichert.",
+  "hBasics": "Deine Angaben",
+  "age": "Altersgruppe",
+  "ageEmpty": "Bitte wählen",
+  "teen": "Jugendlich (unter 18)",
+  "adult": "Erwachsen (ab 18)",
+  "sex": "Geschlecht",
+  "sexNone": "Keine Angabe",
+  "male": "Männlich",
+  "female": "Weiblich",
+  "hCycle": "Zyklus (optional)",
+  "hintCycle": "Optional. Gib den ersten Tag deiner letzten Periode und die Zykluslänge ein. Der Plan markiert dann erwartete Periodentage und Tage mit möglicher Wassereinlagerung und nimmt an Periodentagen eisenreiche Gerichte auf. Der sichere Gewichtsverlust ändert sich dadurch nicht. Bei hormoneller Verhütung oder sehr unregelmäßigem Zyklus lass die Felder leer. Es wird nichts gespeichert.",
+  "lastPeriod": "Erster Tag der letzten Periode",
+  "cycleLen": "Zykluslänge (Tage)",
+  "tagPeriod": "Periode erw.",
+  "tagWater": "Wasser mögl.",
+  "ironTag": "eisenreich",
+  "errCycle": "Bitte prüfe den Zyklus: Periodenbeginn heute oder bis zu 120 Tage zurück, Zykluslänge 21–40 Tage.",
+  "date": "Wettkampfdatum",
+  "current": "Gewicht heute (kg)",
+  "target": "Zielgewicht / Gewichtsklasse (kg)",
+  "hTraining": "Dein Training",
+  "hintTraining": "Wie viele Stunden pro Woche trainierst du, und wie anstrengend ist es im Schnitt? Mehr Training verbraucht mehr Energie – dein Plan wird daran angepasst.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Ausdauer / Cardio",
+   "strength": "Krafttraining",
+   "other": "Sonstiges (z. B. Radfahren, Dehnen)"
+  },
+  "classes": {
+   "high": "Hohe Intensität",
+   "mid": "Mittlere Intensität",
+   "low": "Niedrige Intensität"
+  },
+  "hours": "Stunden / Woche",
+  "effort": "Anstrengung",
+  "hUnit": " h",
+  "efforts": [
+   "",
+   "sehr leicht",
+   "sehr leicht",
+   "leicht",
+   "leicht",
+   "mittel",
+   "mittel",
+   "hart",
+   "hart",
+   "sehr hart",
+   "maximal"
+  ],
+  "tiers": {
+   "none": "kein Training angegeben",
+   "light": "leicht",
+   "moderate": "mittel",
+   "high": "hoch",
+   "veryHigh": "sehr hoch"
+  },
+  "tierLabel": "Trainingsbelastung",
+  "rateLabel": "Maximaler Gewichtsverlust pro Woche",
+  "errTraining": "Bitte prüfe die Trainingsstunden (maximal 40 Stunden pro Woche gesamt).",
+  "weighIn": "Wiegen",
+  "wiBefore": "Am Vortag des Wettkampfs",
+  "wiSame": "Am Wettkampftag",
+  "trainingDays": "Trainingstage / Woche",
+  "hProgress": "Fortschritts-Check",
+  "hintProgress": "Nach etwa einer Woche: Gib dein Startgewicht und das Startdatum ein und trage oben dein heutiges Gewicht, Zielgewicht, Wettkampfdatum und Training ein. Es wird nichts gespeichert.",
+  "startKg": "Startgewicht (kg)",
+  "startDate": "Startdatum des Plans",
+  "progressBtn": "Fortschritt prüfen",
+  "progLost": "Bisher verloren",
+  "progRate": "Tempo pro Woche",
+  "progMax": "Sicheres Maximum pro Woche",
+  "progPlanned": "Laut Plan bisher",
+  "errProgress": "Bitte Startgewicht und Startdatum eingeben (heute oder früher).",
+  "hFood": "Ernährung",
+  "diet": "Ernährungsform",
+  "diets": {
+   "omnivore": "Alles",
+   "pescatarian": "Pescetarisch (Fisch, kein Fleisch)",
+   "vegetarian": "Vegetarisch",
+   "vegan": "Vegan",
+   "halal": "Ohne Schweinefleisch (halal-orientiert)"
+  },
+  "allergens": "Allergien (EU-Allergene)",
+  "hintAllergens": "Erdnüsse und Schalenfrüchte (Nüsse) sind getrennte Gruppen. Kreuze beide an, wenn du auf beide achten musst.",
+  "lactose": "Laktoseintoleranz",
+  "other": "Weitere Allergien / Unverträglichkeiten (mit Komma trennen)",
+  "dislikes": "Das mag ich nicht (mit Komma trennen)",
+  "submit": "Plan erstellen",
+  "working": "Bitte warten …",
+  "daysLeft": "Tage bis Wettkampf",
+  "toGo": "Differenz zum Ziel",
+  "kgUnit": "kg",
+  "previewTitle": "Vorschau: Beispieltag",
+  "weekMenuTitle": "Wochenmenüs bis zum Wettkampf",
+  "weekMenuHint": "Für jede Woche bis zum Wettkampf gibt es ein eigenes Menü. Wähle die Woche aus. Das vollständige Menü aller Wochen steht im PDF.",
+  "restSnack": "Ruhetag – kein Extra-Snack",
+  "trainDay": "Training",
+  "restDay": "Ruhetag",
+  "pdf": "PDF herunterladen",
+  "contains": "Enthält:",
+  "noOption": "Für diese Mahlzeit gibt es mit deinen Angaben keine passende Vorlage. Bitte hole dir eine individuelle Beratung.",
+  "errAge": "Bitte Altersgruppe wählen.",
+  "errNum": "Bitte gültige Gewichte eingeben (30–200 kg).",
+  "errDate": "Bitte ein gültiges Datum wählen.",
+  "errNet": "Verbindung fehlgeschlagen. Bitte versuche es erneut.",
+  "privacyApp": "Deine Eingaben werden nicht auf unserem Server gespeichert. Gespeicherte Pläne werden auf deinem Gerät abgelegt, nicht bei uns.",
+  "save": "Plan auf diesem Gerät speichern",
+  "saved": "Gespeichert auf diesem Gerät.",
+  "hHistory": "Gespeicherte Pläne",
+  "hintHistory": "Auf deinem Gerät gespeichert, nicht auf unserem Server. Je nach Einstellungen deines Geräts können Gerätesicherungen (z. B. iCloud) diese Daten enthalten. Ein gespeicherter Plan enthält deine Eingaben (z. B. Gewicht, Allergien, ggf. Zyklus). Beim Öffnen wird der Plan neu berechnet (Internet nötig). Ohne Speichern bleibt nichts auf dem Gerät.",
+  "noPlans": "Noch keine gespeicherten Pläne.",
+  "open": "Öffnen",
+  "del": "Löschen",
+  "clearAll": "Alle gespeicherten Pläne löschen",
+  "confirmDel": "Diesen gespeicherten Plan löschen?",
+  "confirmClear": "Alle gespeicherten Pläne auf diesem Gerät löschen?",
+  "savedOn": "Gespeichert am",
+  "toTarget": "Ziel",
+  "foot": "Allgemeine Vorlage, keine medizinische oder individuelle Ernährungsberatung. Bei Erkrankungen, schweren Allergien oder Fragen zu deinem Gewicht frage bitte Ärztin/Arzt oder eine Diätologin/einen Diätologen. Allergenangaben gelten allgemein für die Zutat; lies bei Fertigprodukten immer die Zutatenliste.",
+  "trainingTotal": "Training gesamt: {h} Stunden pro Woche",
+  "rate": "bis ca. {max} kg",
+  "rateExtra": "bis ca. {max} kg (ohne dein Training: {base} kg)",
+  "weekLabel": "Woche {k} von {n} ({from} – {to})",
+  "dUnit": {
+   "one": " Tag",
+   "other": " Tage"
+  }
+ },
+ "msg": {
+  "invalid": "Bitte überprüfe deine Eingaben.",
+  "pastDate": "Das Wettkampfdatum liegt in der Vergangenheit.",
+  "tooFar": "Das Wettkampfdatum liegt zu weit in der Zukunft (maximal 400 Tage).",
+  "blockedTotal": "Für dieses Zielgewicht wird kein Plan erstellt: Der nötige Gewichtsverlust ist zu groß, um ihn sicher zu erreichen. Sprich bitte mit deinem Trainer, ob eine andere Gewichtsklasse besser zu dir passt.",
+  "blockedTime": "Für dieses Zielgewicht wird kein Plan erstellt: In der verbleibenden Zeit ist der nötige Gewichtsverlust nicht sicher möglich. Sprich bitte mit deinem Trainer über eine andere Gewichtsklasse oder einen späteren Wettkampf.",
+  "maintain": "Dein Zielgewicht liegt auf oder über deinem aktuellen Gewicht. Du brauchst keinen Gewichtsverlust – der Plan unterstützt dich mit ausgewogener Sporternährung.",
+  "ok": "Dein Ziel liegt in einem vorsichtigen Bereich. Der Plan ist eine allgemeine Vorlage ohne Hungern oder Flüssigkeitsentzug.",
+  "warn": {
+   "highLossHighLoad": "Achtung: Viel Training und ein Gewichtsverlust nahe am Limit gleichzeitig erhöhen das Risiko, zu wenig Energie aufzunehmen. Iss rund ums Training ausreichend und sprich mit deinem Trainer, ob das Ziel realistisch ist.",
+   "cycleWeighIn": "Zyklus: Dein Wiegen oder Wettkampf fällt voraussichtlich in eine Phase, in der dein Gewicht durch Wassereinlagerung etwas höher sein kann. Das ist normal und kein Grund, weniger zu essen oder zu trinken. Besprich es früh mit deinem Trainer (z. B. Gewichtsklasse und Zeitpunkt). Die Vorhersage ist nur eine Schätzung.",
+   "cycleFar": "Zyklus: Wiegen und Wettkampf liegen zu weit entfernt, um deinen Zyklus sinnvoll vorherzusagen. Erstelle den Plan neu, wenn der Termin näher rückt und du eine neue Periode eingetragen hast.",
+   "taper": "Wettkampfwoche: Wir gehen davon aus, dass du dein Training zurückfährst. Deine Trainingsstunden zählen deshalb nur teilweise."
+  },
+  "progress": {
+   "tooEarly": "Zu früh für einen Fortschritts-Check. Wiege dich frühestens ein paar Tage nach dem Startdatum erneut.",
+   "reached": "Du hast dein Zielgewicht erreicht. Halte es jetzt mit ausgewogener Ernährung – nicht weiter abnehmen.",
+   "tooFast": "Du nimmst schneller ab, als sicher ist. Iss mehr, besonders rund ums Training, und nimm nicht weiter ab, bis du dich mit deinem Trainer besprochen hast.",
+   "notReachable": "Das Zielgewicht ist in der verbleibenden Zeit nicht mehr sicher erreichbar. Sprich bitte mit deinem Trainer über eine andere Gewichtsklasse oder einen späteren Wettkampf.",
+   "cycleHigh": "Zyklus: Dein heutiges Gewicht ist vermutlich durch Wassereinlagerung etwas höher. Vergleiche lieber mit einem Wert aus einer ähnlichen Zyklusphase, bevor du etwas änderst – und iss deshalb nicht weniger.",
+   "cycleLow": "Zyklus: Dein Startgewicht lag vermutlich in einer Phase mit mehr Wasser im Körper. Ein Teil des Verlusts kann Wasser sein, der echte Fortschritt ist wohl kleiner.",
+   "behind": "Du liegst etwas hinter dem Plan. Das ist in Ordnung: Reduziere nicht das Essen, sondern bleibe bei den Mahlzeiten und prüfe nächste Woche erneut.",
+   "onTrack": "Du liegst im Plan und im sicheren Bereich. Weiter so."
+  },
+  "noOption": "Für diese Mahlzeit gibt es mit deinen Angaben keine passende Vorlage. Bitte hole dir eine individuelle Beratung bei einer Ernährungsfachkraft."
+ },
+ "pdf": {
+  "title": "Wettkampf-Ernährungsplan",
+  "subtitle": "Allgemeine Vorlage für Sporternährung",
+  "summary": "Deine Angaben",
+  "competition": "Wettkampf",
+  "weightToday": "Gewicht heute",
+  "targetWeight": "Zielgewicht",
+  "diet": "Ernährungsform",
+  "dietNames": {
+   "omnivore": "Alles",
+   "pescatarian": "Pescetarisch",
+   "vegetarian": "Vegetarisch",
+   "vegan": "Vegan",
+   "halal": "Ohne Schweinefleisch (halal-orientiert)"
+  },
+  "allergies": "Allergien / Unverträglichkeiten",
+  "lactose": "Laktoseintoleranz",
+  "dislikes": "Mag ich nicht",
+  "none": "keine angegeben",
+  "howTitle": "So funktioniert der Plan",
+  "how": [
+   "Teller-Prinzip: etwa die Hälfte Gemüse oder Obst, ein Viertel Kohlenhydrate (z. B. Vollkorn, Erdäpfel, Reis, Hirse), ein Viertel Eiweiß.",
+   "3 Hauptmahlzeiten und 2 Zwischenmahlzeiten. Keine Mahlzeit auslassen.",
+   "Trinke über den Tag verteilt Wasser oder ungesüßten Tee. Schränke Flüssigkeit nicht ein.",
+   "Rund ums Training: eine leichte, kohlenhydratreiche Zwischenmahlzeit (z. B. Banane, Reiswaffeln) etwa 1–2 Stunden davor, danach Eiweiß und Kohlenhydrate.",
+   "Probiere in der Wettkampfwoche keine neuen Lebensmittel aus.",
+   "Mengenangaben sind Haushaltsmaße und Richtwerte, keine individuellen Vorgaben."
+  ],
+  "dayPlan": "Tagesplan – Beispieltag",
+  "contains": "Enthält:",
+  "weekPlan": "Wochenplan",
+  "pageWord": "Seite",
+  "slotsShort": {
+   "breakfast": "Frühstück",
+   "snack1": "Snack vormittags",
+   "lunch": "Mittagessen",
+   "snack2": "Snack nachmittags",
+   "training": "Rund ums Training",
+   "dinner": "Abendessen"
+  },
+  "trainingDaysRow": "Trainingstage pro Woche",
+  "weighInRow": "Wiegen",
+  "weighIn": {
+   "dayBefore": "am Vortag des Wettkampfs",
+   "sameDay": "am Wettkampftag"
+  },
+  "warnTitle": "Hinweis",
+  "trainShort": "Training",
+  "restShort": "Ruhetag",
+  "restCell": "Ruhetag – kein Extra-Snack",
+  "checkTitle": "Wochen-Checkpoints",
+  "checkIntro": "Wiege dich einmal pro Woche zur gleichen Zeit (z. B. morgens nach dem Aufstehen). Liegst du unter der Grenze „nicht unter“, nimmst du zu schnell ab: Iss mehr und sprich mit deinem Trainer. Online kannst du mit Startgewicht und Startdatum einen Fortschritts-Check machen.",
+  "checkCols": [
+   "Datum",
+   "Plan-Gewicht",
+   "Nicht unter"
+  ],
+  "countTitle": "Die letzten Tage vor Wiegen und Wettkampf",
+  "countIntro": "Keine neuen Lebensmittel, kein Fasten, keine Flüssigkeitseinschränkung. Iss und trink so, wie du es aus dem Training kennst.",
+  "countTexts": {
+   "normal": "Gewohnt essen: 3 Mahlzeiten und Zwischenmahlzeiten, Wasser oder ungesüßter Tee nach Durst. Nur Vertrautes essen, nichts Neues probieren.",
+   "dayBefore": "Vertraute, gut verträgliche Mahlzeiten mit viel Kohlenhydraten (z. B. Reis, Nudeln, Erdäpfel, Brot), mäßig Eiweiß, nicht zu fettig. Normal trinken. Abends nicht zu spät und nicht zu schwer essen.",
+   "weighInDay": "Vor dem Wiegen: gewohntes Frühstück, normal trinken. Nach dem Wiegen: sofort essen und trinken (Kohlenhydrate, etwas Eiweiß, Wasser) und über den Tag regelmäßig weiter.",
+   "competition": "Gewohntes Frühstück etwa 3–4 Stunden vor dem ersten Kampf. Zwischen den Kämpfen kleine, leicht verdauliche Kohlenhydrat-Snacks (z. B. Banane, Reiswaffeln) und Wasser. Danach Eiweiß und Kohlenhydrate.",
+   "weighInAndCompetition": "Gewohntes Frühstück rechtzeitig, normal trinken – du musst nichts weglassen. Nach dem Wiegen essen und trinken (Banane, Reiswaffeln, Wasser). Zwischen den Kämpfen kleine Kohlenhydrat-Snacks und Wasser, danach Eiweiß und Kohlenhydrate."
+  },
+  "countNames": {
+   "normal": "Normaler Tag",
+   "dayBefore": "Tag vor dem Wiegen",
+   "weighInDay": "Wiegetag",
+   "competition": "Wettkampftag",
+   "weighInAndCompetition": "Wiege- und Wettkampftag"
+  },
+  "fightWeekTitle": "Wettkampfwoche",
+  "trainingRow": "Training pro Woche",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Ausdauer",
+   "strength": "Kraft",
+   "other": "Sonstiges"
+  },
+  "effortShort": "Anstrengung",
+  "hoursShort": "h",
+  "loadRow": "Trainingsbelastung",
+  "tiers": {
+   "none": "kein Training angegeben",
+   "light": "leicht",
+   "moderate": "mittel",
+   "high": "hoch",
+   "veryHigh": "sehr hoch"
+  },
+  "rateRow": "Max. Gewichtsverlust pro Woche",
+  "trainingTitle": "Training und Ernährung",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Dein Training ist eher leicht. Der Plan bleibt bei der Grundvorlage."
+   ],
+   "moderate": [
+    "Zusätzliche Zwischenmahlzeit an Trainingstagen: leicht und kohlenhydratreich, etwa 1–2 Stunden vor dem Training oder danach. An Ruhetagen kannst du sie weglassen."
+   ],
+   "high": [
+    "Zusätzliche Zwischenmahlzeit an Trainingstagen: kohlenhydratreich, vor oder nach dem Training. An Ruhetagen kannst du sie weglassen.",
+    "Dein Training verbraucht viel Energie. Iss an Trainingstagen zu Mittag- und Abendessen eine zusätzliche Portion Kohlenhydrate (z. B. Reis, Erdäpfel, Vollkornbrot) und lass keine Mahlzeit aus."
+   ],
+   "veryHigh": [
+    "Zusätzliche Zwischenmahlzeit an Trainingstagen: kohlenhydratreich, vor oder nach dem Training. An Ruhetagen kannst du sie weglassen.",
+    "Dein Training verbraucht sehr viel Energie. Iss an Trainingstagen zu Mittag- und Abendessen eine zusätzliche Portion Kohlenhydrate und lass keine Mahlzeit aus. Bei diesem Umfang ist Gewichtsverlust nur mit Begleitung durch Trainer und Diätologin/Diätologen sinnvoll."
+   ]
+  },
+  "trainingPace": "Ein Teil deines Gewichtsverlusts kommt durch das Training. Deshalb ist eine etwas höhere Wochenrate möglich – das heißt nicht, dass du weniger essen sollst. Spare nicht an den Mahlzeiten rund ums Training.",
+  "trainingWarn": "Warnzeichen für zu wenig Energie: ständige Müdigkeit, Leistungsabfall, häufige Infekte oder Verletzungen, Schwindel, Frieren, Konzentrationsprobleme, ausbleibende Periode. Dann bitte Trainer und Ärztin/Arzt ansprechen und nicht weiter abnehmen.",
+  "limited": "Mit deinen Angaben stehen weniger Varianten zur Verfügung, daher wiederholen sich Gerichte.",
+  "notRecommendedTitle": "Nicht empfohlen",
+  "notRecommended": "Fasten, Flüssigkeitsentzug, Sauna oder Schwitzanzüge, Abführ- oder Entwässerungsmittel, Diätpillen und Extremdiäten. Sie sind gefährlich und können deine Leistung und Gesundheit schädigen.",
+  "teenTitle": "Für Jugendliche",
+  "teen": "Du bist noch im Wachstum und brauchst ausreichend Energie. Besprich Ernährung und Gewichtsklasse bitte mit deinen Eltern bzw. Erziehungsberechtigten und mit deinem Trainer.",
+  "seasonTitle": "Saisonale Tipps",
+  "season": {
+   "winter": "Im Winter gibt es häufig Kraut, Karotten, Rote Rüben, Sellerie, Kürbis und gelagerte Äpfel.",
+   "spring": "Im Frühling gibt es häufig Spinat, Radieschen und erste regionale Salate.",
+   "summer": "Im Sommer gibt es häufig Paradeiser, Paprika, Zucchini, Gurken und Beeren.",
+   "autumn": "Im Herbst gibt es häufig Kürbis, Äpfel, Birnen, Kraut, Rote Rüben und Pilze."
+  },
+  "seasonNote": "Was verfügbar ist, kann je nach Geschäft oder Markt variieren.",
+  "importantTitle": "Wichtige Hinweise",
+  "important": [
+   "Dieser Plan ist eine allgemeine Vorlage und keine medizinische oder individuelle Ernährungsberatung.",
+   "Bei Erkrankungen, schweren allergischen Reaktionen, Essstörungen, Medikamenteneinnahme oder Fragen zu deinem Gewicht frage bitte Ärztin/Arzt oder eine Diätologin/einen Diätologen.",
+   "Allergenangaben gelten allgemein für die Zutat. Fertigprodukte können abweichen: Lies immer die Zutatenliste. Kreuzkontamination wird nicht berücksichtigt.",
+   "Erdnüsse und Schalenfrüchte (Nüsse) sind getrennte Allergengruppen. Nur angekreuzte Gruppen wurden ausgeschlossen.",
+   "Frei eingegebene Allergien und Abneigungen wurden nur anhand der Zutatennamen berücksichtigt.",
+   "Die App speichert keine Eingaben."
+  ],
+  "cycleRow": "Zyklus (Schätzung)",
+  "cycleTitle": "Zyklus und Gewicht",
+  "cycleGeneral": [
+   "Dein Gewicht kann im Zyklus schwanken, vor allem durch Wassereinlagerung in den Tagen vor und zu Beginn der Periode. Das ist normal und hat nichts mit Fett zu tun.",
+   "Wiege dich für Vergleiche möglichst in einer ähnlichen Zyklusphase. Steigt dein Gewicht kurzfristig, iss und trink deshalb nicht weniger.",
+   "Der sichere Gewichtsverlust pro Woche ändert sich durch den Zyklus nicht."
+  ],
+  "cycleActive": [
+   "Im Wochenplan sind die erwarteten Periodentage („Periode erw.“) und Tage mit möglicher Wassereinlagerung („Wasser mögl.“) markiert. Das sind Schätzungen: Stress, Training oder Krankheit können den Zyklus verschieben. Bei hormoneller Verhütung oder sehr unregelmäßigem Zyklus lässt du die Zyklusangabe besser weg.",
+   "An erwarteten Periodentagen enthalten Mittag- und Abendessen, wenn mit deinen Angaben möglich, eisenreiche Gerichte (im Wochenplan mit „(Fe)“ markiert), z. B. mit Linsen, Kichererbsen, Bohnen, Tofu, Spinat oder magerem Rindfleisch. Kombiniere sie mit einer Vitamin-C-Quelle wie Paprika, Paradeisern oder Orangen: Das verbessert die Aufnahme von Eisen aus pflanzlichen Lebensmitteln.",
+   "Bei starker oder sehr unregelmäßiger Periode, ständiger Müdigkeit oder Verdacht auf Eisenmangel frage bitte Ärztin/Arzt. Nimm Eisenpräparate nicht auf eigene Faust."
+  ],
+  "cyclePeriodShort": "Periode erw.",
+  "cycleWaterShort": "Wasser mögl.",
+  "missing": "Für diese Mahlzeit gibt es mit deinen Angaben keine passende Vorlage. Bitte hole dir eine individuelle Beratung.",
+  "adult": "Erwachsen",
+  "teenLabel": "Jugendlich",
+  "inDays0": "heute",
+  "inDays": {
+   "one": "in {n} Tag",
+   "other": "in {n} Tagen"
+  },
+  "day": "Tag {n}",
+  "weekTitle": "Wochenplan – Woche {k} von {n} ({from} – {to})",
+  "rate": "bis ca. {max} kg",
+  "rateExtra": "bis ca. {max} kg (ohne Training: {base} kg)",
+  "cycleRowText": {
+   "one": "Letzte Periode ab {date}, Zykluslänge {len} Tag",
+   "other": "Letzte Periode ab {date}, Zykluslänge {len} Tage"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Haferflocken",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Vollkornbrot",
+    "amt": "2 Scheiben"
+   },
+   "noodles": {
+    "name": "Vollkornnudeln",
+    "amt": "80 g (Rohgewicht)"
+   },
+   "rice": {
+    "name": "Reis",
+    "amt": "70 g (Rohgewicht)"
+   },
+   "millet": {
+    "name": "Hirse",
+    "amt": "60 g (Rohgewicht)"
+   },
+   "buckwheat": {
+    "name": "Buchweizen",
+    "amt": "60 g (Rohgewicht)"
+   },
+   "potato": {
+    "name": "Erdäpfel",
+    "amt": "3 mittelgroße"
+   },
+   "polenta": {
+    "name": "Polenta (Maisgrieß)",
+    "amt": "60 g (Rohgewicht)"
+   },
+   "riceCakes": {
+    "name": "Reiswaffeln",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Quinoa",
+    "amt": "60 g (Rohgewicht)"
+   },
+   "couscous": {
+    "name": "Vollkorn-Couscous",
+    "amt": "70 g (Rohgewicht)"
+   },
+   "bulgur": {
+    "name": "Bulgur",
+    "amt": "70 g (Rohgewicht)"
+   },
+   "sweetPotato": {
+    "name": "Süßkartoffel",
+    "amt": "1 mittelgroße"
+   },
+   "wrap": {
+    "name": "Vollkorn-Wrap",
+    "amt": "1 großer"
+   },
+   "milk": {
+    "name": "Milch",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyr",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Naturjoghurt",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Magertopfen",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Bergkäse (Hartkäse)",
+    "amt": "2 Scheiben (ca. 30 g)"
+   },
+   "oatMilk": {
+    "name": "Haferdrink",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojajoghurt (ungesüßt)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mozzarella",
+    "amt": "½ Kugel (ca. 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Eier",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Hühnerbrust",
+    "amt": "1 Portion (handtellergroß, ca. 120 g)"
+   },
+   "turkey": {
+    "name": "Putenbrust",
+    "amt": "1 Portion (handtellergroß, ca. 120 g)"
+   },
+   "beef": {
+    "name": "Rindfleisch (mager)",
+    "amt": "1 Portion (handtellergroß, ca. 120 g)"
+   },
+   "ham": {
+    "name": "Beinschinken",
+    "amt": "3 Scheiben"
+   },
+   "salmon": {
+    "name": "Lachs",
+    "amt": "1 Filet (ca. 120 g)"
+   },
+   "trout": {
+    "name": "Forelle",
+    "amt": "1 Filet (ca. 120 g)"
+   },
+   "cod": {
+    "name": "Kabeljau",
+    "amt": "1 Filet (ca. 120 g)"
+   },
+   "tuna": {
+    "name": "Thunfisch (Dose, im eigenen Saft)",
+    "amt": "1 kleine Dose (ca. 80 g)"
+   },
+   "lentils": {
+    "name": "Linsen",
+    "amt": "70 g (Rohgewicht)"
+   },
+   "chickpeas": {
+    "name": "Kichererbsen",
+    "amt": "100 g (gekocht)"
+   },
+   "kidney": {
+    "name": "Kidneybohnen",
+    "amt": "80 g (gekocht)"
+   },
+   "blackBeans": {
+    "name": "Schwarze Bohnen",
+    "amt": "80 g (gekocht)"
+   },
+   "peas": {
+    "name": "Erbsen",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Hummus",
+    "amt": "3 EL"
+   },
+   "peanutButter": {
+    "name": "Erdnussmus",
+    "amt": "1 EL"
+   },
+   "walnuts": {
+    "name": "Walnüsse",
+    "amt": "1 kleine Handvoll"
+   },
+   "almonds": {
+    "name": "Mandeln",
+    "amt": "1 kleine Handvoll"
+   },
+   "cashews": {
+    "name": "Cashewkerne",
+    "amt": "1 kleine Handvoll"
+   },
+   "pumpkinSeeds": {
+    "name": "Kürbiskerne",
+    "amt": "1 EL"
+   },
+   "apple": {
+    "name": "Apfel",
+    "amt": "1 ganzer"
+   },
+   "pear": {
+    "name": "Birne",
+    "amt": "1 ganze"
+   },
+   "banana": {
+    "name": "Banane",
+    "amt": "1 ganze"
+   },
+   "orange": {
+    "name": "Orange",
+    "amt": "1 ganze"
+   },
+   "kiwi": {
+    "name": "Kiwi",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mango",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datteln",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Beeren (frisch oder tiefgekühlt)",
+    "amt": "1 große Handvoll"
+   },
+   "carrot": {
+    "name": "Karotten",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokkaido-Kürbis",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kraut",
+    "amt": "2 Fäuste"
+   },
+   "spinach": {
+    "name": "Spinat",
+    "amt": "1 große Handvoll"
+   },
+   "broccoli": {
+    "name": "Brokkoli",
+    "amt": "2 Fäuste"
+   },
+   "tomato": {
+    "name": "Paradeiser",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avocado",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Melanzani (Aubergine)",
+    "amt": "1 kleine"
+   },
+   "olives": {
+    "name": "Oliven",
+    "amt": "1 kleine Handvoll"
+   },
+   "cucumber": {
+    "name": "Gurke",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 ganze"
+   },
+   "zucchini": {
+    "name": "Zucchini",
+    "amt": "1 kleine"
+   },
+   "mushrooms": {
+    "name": "Champignons",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Rote Rübe",
+    "amt": "2 kleine"
+   },
+   "salad": {
+    "name": "Blattsalat",
+    "amt": "1 große Portion"
+   },
+   "celeriac": {
+    "name": "Sellerie",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapsöl",
+    "amt": "1 EL"
+   },
+   "oliveOil": {
+    "name": "Olivenöl",
+    "amt": "1 EL"
+   },
+   "pumpkinOil": {
+    "name": "Steirisches Kürbiskernöl",
+    "amt": "1 TL"
+   },
+   "honey": {
+    "name": "Honig",
+    "amt": "1 TL"
+   }
+  },
+  "dishes": {
+   "b1": "Porridge mit Milch, Apfel und Walnüssen",
+   "b2": "Hafer-Porridge mit Haferdrink, Banane und Kürbiskernen",
+   "b3": "Skyr-Bowl mit Beeren, Kürbiskernen und Honig",
+   "b4": "Vollkornbrot mit Ei, Paradeiser und Gurke",
+   "b5": "Vollkornbrot mit Topfen, Paprika und Gurke",
+   "b6": "Hirsebrei mit Birne und Kürbiskernen",
+   "b7": "Sojajoghurt mit Banane, Beeren und Kürbiskernen",
+   "b8": "Rührei mit Paprika und Röstkartoffeln",
+   "b9": "Hirsebrei mit Mandeln und Apfel",
+   "b10": "Skyr mit Mango, Kiwi und Haferflocken",
+   "b11": "Vollkornbrot mit Avocado und Ei",
+   "b12": "Hafer-Porridge mit Mango und Cashewkernen",
+   "b13": "Quinoa-Porridge mit Haferdrink, Kiwi und Mandeln",
+   "s1": "Apfel mit Walnüssen",
+   "s2": "Vollkornbrot mit Erdnussmus und Banane",
+   "s3": "Naturjoghurt mit Beeren",
+   "s4": "Karotten- und Gurkensticks mit Hummus",
+   "s5": "Birne mit Kürbiskernen",
+   "s6": "Magertopfen mit Beeren und Honig",
+   "s7": "Reiswaffeln mit Banane",
+   "s8": "Hartgekochte Eier mit Paradeisern",
+   "s9": "Orange mit Mandeln",
+   "s10": "Sojajoghurt mit Banane",
+   "s11": "Apfel mit Kürbiskernen",
+   "s12": "Skyr mit Mango",
+   "s13": "Datteln mit Mandeln",
+   "s14": "Mozzarella mit Paradeisern",
+   "s15": "Vollkornbrot mit Avocado",
+   "s16": "Mango mit Cashewkernen",
+   "s17": "Kiwi mit Naturjoghurt",
+   "t1": "Reiswaffeln mit Honig und Banane",
+   "t2": "Skyr mit Haferflocken und Beeren",
+   "t3": "Vollkornbrot mit Topfen und Banane",
+   "t4": "Reiswaffeln mit Erdnussmus und Banane",
+   "t5": "Sojajoghurt mit Haferflocken und Banane",
+   "t6": "Hirsebrei mit Banane",
+   "t7": "Reis-Obst-Schale mit Beeren und Banane",
+   "t8": "Naturjoghurt mit Haferflocken und Apfel",
+   "t9": "Datteln mit Banane und Mandeln",
+   "t10": "Vollkorn-Wrap mit Erdnussmus und Banane",
+   "l1": "Hühnerbrust mit Reis und Brokkoli",
+   "l2": "Linseneintopf mit Karotten, Erdäpfeln und Sellerie",
+   "l3": "Lachs mit Petersilienerdäpfeln und Spinat",
+   "l4": "Vollkornnudeln mit Tomatensauce und Putenstreifen",
+   "l5": "Kichererbsen-Gemüsepfanne mit Hirse",
+   "l6": "Tofu-Gemüsepfanne mit Reis",
+   "l7": "Forelle mit Erdäpfeln und Krautsalat",
+   "l8": "Mageres Rindfleisch mit Buchweizen und Gemüse",
+   "l9": "Gemüse-Omelett mit Salat und Vollkornbrot",
+   "l10": "Thunfisch-Bohnen-Salat mit Vollkornbrot",
+   "l11": "Quinoa-Bowl mit Avocado, Kichererbsen und Paradeisern",
+   "l12": "Hühnerbrust mit Couscous und Melanzani-Paprika-Gemüse",
+   "l13": "Kabeljau mit Süßkartoffel und Brokkoli",
+   "l14": "Vollkorn-Wrap mit Putenbrust, Salat und Avocado",
+   "l15": "Griechischer Salat mit Feta, Oliven und Vollkornbrot",
+   "l16": "Reis mit schwarzen Bohnen, Paprika und Avocado",
+   "d1": "Hokkaido-Kürbissuppe mit Kürbiskernöl und Vollkornbrot",
+   "d2": "Gemüsepfanne mit Ei und Erdäpfeln",
+   "d3": "Hühnerbrust mit Ofengemüse und Erdäpfeln",
+   "d4": "Vollkornnudeln mit Spinat und Topfen",
+   "d5": "Lachs-Gemüse-Reispfanne",
+   "d6": "Tofu-Kürbis-Curry mit Reis",
+   "d7": "Erdäpfelsalat mit Ei, Gurke und Blattsalat",
+   "d8": "Vollkornbrot mit Schinken, Käse und Salat",
+   "d9": "Kichererbsen-Spinat-Eintopf mit Reis",
+   "d10": "Putenbrust mit Polenta und Gemüse",
+   "d11": "Süßkartoffel-Linsen-Curry mit Spinat",
+   "d12": "Vollkornnudeln mit Melanzani, Paradeisern und Mozzarella",
+   "d13": "Lachs mit Quinoa und grünen Erbsen",
+   "d14": "Bulgur-Gemüse-Pfanne mit Ei",
+   "d15": "Tofu-Reis-Schale mit Avocado und Karotten"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 Scheibe",
+   "o3": "½",
+   "o4": "50 g (Rohgewicht)",
+   "o5": "1 kleiner",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Gluten (Getreide)",
+   "crustaceans": "Krebstiere",
+   "eggs": "Eier",
+   "fish": "Fisch",
+   "peanuts": "Erdnüsse",
+   "soy": "Soja",
+   "milk": "Milch",
+   "nuts": "Schalenfrüchte (Nüsse)",
+   "celery": "Sellerie",
+   "mustard": "Senf",
+   "sesame": "Sesam",
+   "sulphites": "Sulfite",
+   "lupin": "Lupine",
+   "molluscs": "Weichtiere"
+  },
+  "slots": {
+   "breakfast": "Frühstück",
+   "snack1": "Zwischenmahlzeit (Vormittag)",
+   "lunch": "Mittagessen",
+   "snack2": "Zwischenmahlzeit (Nachmittag / rund ums Training)",
+   "dinner": "Abendessen",
+   "training": "Rund ums Training (an Trainingstagen)"
+  }
+ }
+}

@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "code": "lt",
+  "name": "Lietuvių",
+  "flag": "lt",
+  "decimal": ",",
+  "date": "YYYY-MM-DD",
+  "short": "MM-DD"
+ },
+ "weekdays": [
+  "Sk",
+  "Pr",
+  "An",
+  "Tr",
+  "Kt",
+  "Pn",
+  "Št"
+ ],
+ "ui": {
+  "title": "Varžybų mitybos planuoklis",
+  "intro": "Įvesk savo svorį, varžybų datą ir norimą svorį. Gausi bendrą, subalansuotą mitybos šabloną PDF formatu – be badavimo, be skysčių ribojimo ir be kraštutinių dietų.",
+  "privacy": "Tavo įvesti duomenys nesaugomi.",
+  "hBasics": "Tavo duomenys",
+  "age": "Amžiaus grupė",
+  "ageEmpty": "Pasirink",
+  "teen": "Paauglys (iki 18 m.)",
+  "adult": "Suaugęs (nuo 18 m.)",
+  "sex": "Lytis",
+  "sexNone": "Nenoriu nurodyti",
+  "male": "Vyras",
+  "female": "Moteris",
+  "hCycle": "Ciklas (neprivaloma)",
+  "hintCycle": "Neprivaloma. Įvesk paskutinių mėnesinių pirmą dieną ir ciklo trukmę. Tada planas pažymi numatomas mėnesinių dienas ir dienas, kai galimas vandens kaupimasis, o mėnesinių dienomis naudoja geležies turinčius patiekalus. Dėl to tavo saugus svorio mažėjimas nesikeičia. Vartojant hormoninę kontracepciją arba esant labai nereguliariam ciklui, palik laukus tuščius. Niekas nesaugoma.",
+  "lastPeriod": "Paskutinių mėnesinių pirma diena",
+  "cycleLen": "Ciklo trukmė (dienomis)",
+  "tagPeriod": "Mėnesinės (apyt.)",
+  "tagWater": "Galimas vanduo",
+  "ironTag": "daug geležies",
+  "errCycle": "Patikrink ciklą: mėnesinės prasidėjo šiandien arba ne anksčiau kaip prieš 120 dienų, ciklo trukmė 21–40 dienų.",
+  "date": "Varžybų data",
+  "current": "Šiandienos svoris (kg)",
+  "target": "Norimas svoris / svorio kategorija (kg)",
+  "hTraining": "Tavo treniruotės",
+  "hintTraining": "Kiek valandų per savaitę treniruojiesi ir kokio vidutinio sunkumo jos? Daugiau treniruočių sunaudoja daugiau energijos – planas pritaikomas pagal tai.",
+  "cats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Ištvermė / kardio",
+   "strength": "Jėgos treniruotės",
+   "other": "Kita (pvz., dviračiai, tempimas)"
+  },
+  "classes": {
+   "high": "Didelis intensyvumas",
+   "mid": "Vidutinis intensyvumas",
+   "low": "Mažas intensyvumas"
+  },
+  "hours": "Valandos / savaitė",
+  "effort": "Krūvis",
+  "hUnit": " val.",
+  "efforts": [
+   "–",
+   "labai lengvas",
+   "labai lengvas",
+   "lengvas",
+   "lengvas",
+   "vidutinis",
+   "vidutinis",
+   "sunkus",
+   "sunkus",
+   "labai sunkus",
+   "maksimalus"
+  ],
+  "tiers": {
+   "none": "treniruotės neįvestos",
+   "light": "lengvas",
+   "moderate": "vidutinis",
+   "high": "didelis",
+   "veryHigh": "labai didelis"
+  },
+  "tierLabel": "Treniruočių krūvis",
+  "rateLabel": "Didžiausias svorio kritimas per savaitę",
+  "errTraining": "Patikrink treniruočių valandas (iš viso daugiausia 40 valandų per savaitę).",
+  "weighIn": "Svėrimasis",
+  "wiBefore": "Diena prieš varžybas",
+  "wiSame": "Varžybų dieną",
+  "trainingDays": "Treniruočių dienos / savaitė",
+  "hProgress": "Pažangos patikra",
+  "hintProgress": "Po maždaug savaitės: įvesk pradinį svorį ir pradžios datą, o aukščiau – šiandienos svorį, norimą svorį, varžybų datą ir treniruotes. Niekas nesaugoma.",
+  "startKg": "Pradinis svoris (kg)",
+  "startDate": "Plano pradžios data",
+  "progressBtn": "Patikrinti pažangą",
+  "progLost": "Numesta iki šiol",
+  "progRate": "Tempas per savaitę",
+  "progMax": "Saugus maksimumas per savaitę",
+  "progPlanned": "Iki šiol planuota",
+  "errProgress": "Įvesk pradinį svorį ir pradžios datą (šiandien arba anksčiau).",
+  "hFood": "Mityba",
+  "diet": "Dieta",
+  "diets": {
+   "omnivore": "Valgau viską",
+   "pescatarian": "Pescetarinė (žuvis, be mėsos)",
+   "vegetarian": "Vegetarinė",
+   "vegan": "Veganiška",
+   "halal": "Be kiaulienos (pagal halal)"
+  },
+  "allergens": "Alergijos (ES alergenai)",
+  "hintAllergens": "Žemės riešutai ir riešutai yra atskiros grupės. Pažymėk abu, jei turi vengti abiejų.",
+  "lactose": "Laktozės netoleravimas",
+  "other": "Kitos alergijos / netoleravimai (atskirk kableliais)",
+  "dislikes": "Maisto produktai, kurių nemėgstu (atskirk kableliais)",
+  "submit": "Sudaryti planą",
+  "working": "Palauk …",
+  "daysLeft": "Dienų iki varžybų",
+  "toGo": "Skirtumas iki norimo svorio",
+  "kgUnit": "kg",
+  "previewTitle": "Peržiūra: pavyzdinė diena",
+  "weekMenuTitle": "Savaitės meniu iki varžybų",
+  "weekMenuHint": "Kiekvienai savaitei iki varžybų yra atskiras meniu. Pasirink savaitę. Visas visų savaičių meniu pateiktas PDF faile.",
+  "restSnack": "Poilsio diena – be papildomo užkandžio",
+  "trainDay": "Treniruotė",
+  "restDay": "Poilsio diena",
+  "pdf": "Atsisiųsti PDF",
+  "contains": "Sudėtyje:",
+  "noOption": "Su tavo pasirinkimais šiam valgiui tinkamo šablono nėra. Kreipkis individualios konsultacijos.",
+  "errAge": "Pasirink amžiaus grupę.",
+  "errNum": "Įvesk tinkamą svorį (30–200 kg).",
+  "errDate": "Pasirink tinkamą datą.",
+  "errNet": "Nepavyko prisijungti. Bandyk dar kartą.",
+  "privacyApp": "Tavo įvesti duomenys nesaugomi mūsų serveryje. Išsaugoti planai laikomi tavo įrenginyje, o ne pas mus.",
+  "save": "Išsaugoti planą šiame įrenginyje",
+  "saved": "Išsaugota šiame įrenginyje.",
+  "hHistory": "Išsaugoti planai",
+  "hintHistory": "Saugoma tavo įrenginyje, o ne mūsų serveryje. Atsižvelgiant į įrenginio nustatymus, įrenginio atsarginėse kopijose (pvz., iCloud) gali būti šių duomenų. Išsaugotame plane yra tavo įvesti duomenys (pvz., svoris, alergijos, ciklas, jei įvestas). Atidarant planas perskaičiuojamas (reikia interneto). Jei neišsaugosi, įrenginyje nieko neliks.",
+  "noPlans": "Išsaugotų planų dar nėra.",
+  "open": "Atidaryti",
+  "del": "Ištrinti",
+  "clearAll": "Ištrinti visus išsaugotus planus",
+  "confirmDel": "Ištrinti šį išsaugotą planą?",
+  "confirmClear": "Ištrinti visus šiame įrenginyje išsaugotus planus?",
+  "savedOn": "Išsaugota",
+  "toTarget": "Tikslas",
+  "foot": "Bendras šablonas, o ne medicininė ar individuali mitybos konsultacija. Jei turi sveikatos sutrikimų, sunkių alergijų ar klausimų dėl svorio, kreipkis į gydytoją arba dietologą. Informacija apie alergenus yra bendra apie ingredientą; pakuotų produktų sudedamųjų dalių sąrašą visada perskaityk.",
+  "trainingTotal": "Iš viso treniruočių: {h} val. per savaitę",
+  "rate": "iki apie {max} kg",
+  "rateExtra": "iki apie {max} kg (be tavo treniruočių: {base} kg)",
+  "weekLabel": "{k}-a savaitė iš {n} ({from} – {to})",
+  "dUnit": {
+   "one": " diena",
+   "few": " dienos",
+   "many": " dienos",
+   "other": " dienų"
+  }
+ },
+ "msg": {
+  "invalid": "Patikrink savo įvestus duomenis.",
+  "pastDate": "Varžybų data jau praėjo.",
+  "tooFar": "Varžybų data per toli (daugiausia 400 dienų).",
+  "blockedTotal": "Šiam norimam svoriui planas nesudaromas: reikalingas svorio kritimas per didelis, kad jį būtų galima pasiekti saugiai. Pasikalbėk su treneriu, ar tau netiktų kita svorio kategorija.",
+  "blockedTime": "Šiam norimam svoriui planas nesudaromas: reikalingo svorio kritimo per likusį laiką saugiai pasiekti neįmanoma. Pasikalbėk su treneriu apie kitą svorio kategoriją arba vėlesnes varžybas.",
+  "maintain": "Tavo norimas svoris yra lygus dabartiniam arba didesnis už jį. Tau nereikia mesti svorio – planas palaiko tave subalansuota sportininko mityba.",
+  "ok": "Tavo tikslas yra atsargiose ribose. Planas yra bendras šablonas be badavimo ir be skysčių ribojimo.",
+  "warn": {
+   "highLossHighLoad": "Dėmesio: daug treniruočių kartu su svorio kritimu, artimu ribai, didina riziką valgyti per mažai savo energijos poreikiams. Valgyk pakankamai aplink treniruotes ir pasikalbėk su treneriu, ar tikslas realus.",
+   "cycleWeighIn": "Ciklas: tavo svėrimasis arba varžybos greičiausiai patenka į fazę, kai svoris dėl vandens kaupimosi gali būti kiek didesnis. Tai normalu ir nėra priežastis valgyti ar gerti mažiau. Pasikalbėk su treneriu iš anksto (pvz., dėl svorio kategorijos ir laiko). Prognozė yra tik įvertis.",
+   "cycleFar": "Ciklas: svėrimasis ir varžybos per toli, kad būtų galima prasmingai prognozuoti ciklą. Sudaryk planą iš naujo, kai data bus arčiau ir įvesi naujesnes mėnesines.",
+   "taper": "Varžybų savaitė: darome prielaidą, kad mažini treniruotes, todėl nurodytos treniruočių valandos įskaičiuojamos tik iš dalies."
+  },
+  "progress": {
+   "tooEarly": "Per anksti pažangos patikrai. Pasisverk dar kartą bent po kelių dienų nuo pradžios datos.",
+   "reached": "Pasiekei norimą svorį. Išlaikyk jį subalansuota mityba – daugiau nebemesk.",
+   "tooFast": "Svorį numeti greičiau, nei saugu. Valgyk daugiau, ypač aplink treniruotes, ir daugiau nebemesk, kol nepasikalbėsi su treneriu.",
+   "notReachable": "Norimo svorio per likusį laiką saugiai pasiekti nebegalima. Pasikalbėk su treneriu apie kitą svorio kategoriją arba vėlesnes varžybas.",
+   "cycleHigh": "Ciklas: šiandienos svoris greičiausiai kiek didesnis dėl vandens kaupimosi. Prieš ką nors keisdamas palygink su verte iš panašios ciklo fazės – ir dėl to nevalgyk mažiau.",
+   "cycleLow": "Ciklas: pradinis svoris greičiausiai buvo pasvertas fazėje, kai organizme daugiau vandens. Dalis netekto svorio gali būti vanduo, todėl tikroji pažanga greičiausiai mažesnė.",
+   "behind": "Šiek tiek atsiliekai nuo plano. Nieko tokio: nemažink maisto, laikykis valgių ir patikrink dar kartą kitą savaitę.",
+   "onTrack": "Eini pagal planą ir esi saugiose ribose. Taip ir tęsk."
+  },
+  "noOption": "Su tavo pasirinkimais šiam valgiui tinkamo šablono nėra. Kreipkis individualios konsultacijos į mitybos specialistą."
+ },
+ "pdf": {
+  "title": "Varžybų mitybos planas",
+  "subtitle": "Bendras sportininko mitybos šablonas",
+  "summary": "Tavo duomenys",
+  "competition": "Varžybos",
+  "weightToday": "Šiandienos svoris",
+  "targetWeight": "Norimas svoris",
+  "diet": "Dieta",
+  "dietNames": {
+   "omnivore": "Valgau viską",
+   "pescatarian": "Pescetarinė",
+   "vegetarian": "Vegetarinė",
+   "vegan": "Veganiška",
+   "halal": "Be kiaulienos (pagal halal)"
+  },
+  "allergies": "Alergijos / netoleravimai",
+  "lactose": "Laktozės netoleravimas",
+  "dislikes": "Nemėgstama",
+  "none": "nenurodyta",
+  "howTitle": "Kaip veikia planas",
+  "how": [
+   "Lėkštės metodas: maždaug pusė daržovių arba vaisių, ketvirtadalis angliavandenių (pvz., pilno grūdo produktai, bulvės, ryžiai, soros), ketvirtadalis baltymų.",
+   "3 pagrindiniai valgiai ir 2 užkandžiai. Nepraleisk valgių.",
+   "Visą dieną gerk vandenį arba nesaldintą arbatą. Neribok skysčių.",
+   "Aplink treniruotę: lengvas, angliavandenių turtingas užkandis (pvz., bananas, ryžių paplotėliai) maždaug likus 1–2 val., po treniruotės – baltymai ir angliavandeniai.",
+   "Varžybų savaitę neišbandyk naujų maisto produktų.",
+   "Kiekiai nurodyti buitiniais matais ir yra apytiksliai, o ne individualūs tikslai."
+  ],
+  "dayPlan": "Dienos planas – pavyzdinė diena",
+  "contains": "Sudėtyje:",
+  "weekPlan": "Savaitės planas",
+  "pageWord": "Puslapis",
+  "slotsShort": {
+   "breakfast": "Pusryčiai",
+   "snack1": "Priešpiečių užkandis",
+   "lunch": "Pietūs",
+   "snack2": "Pavakarių užkandis",
+   "training": "Aplink treniruotę",
+   "dinner": "Vakarienė"
+  },
+  "trainingDaysRow": "Treniruočių dienos per savaitę",
+  "weighInRow": "Svėrimasis",
+  "weighIn": {
+   "dayBefore": "diena prieš varžybas",
+   "sameDay": "varžybų dieną"
+  },
+  "warnTitle": "Pastaba",
+  "trainShort": "Treniruotė",
+  "restShort": "Poilsio diena",
+  "restCell": "Poilsio diena – be papildomo užkandžio",
+  "checkTitle": "Savaitiniai kontrolės taškai",
+  "checkIntro": "Sverkis kartą per savaitę tuo pačiu metu (pvz., ryte atsikėlus). Jei svoris mažesnis už ribą „ne mažiau“, numeti svorį per greitai: valgyk daugiau ir pasikalbėk su treneriu. Internete gali atlikti pažangos patikrą su pradiniu svoriu ir pradžios data.",
+  "checkCols": [
+   "Data",
+   "Plano svoris",
+   "Ne mažiau"
+  ],
+  "countTitle": "Paskutinės dienos prieš svėrimąsi ir varžybas",
+  "countIntro": "Jokių naujų maisto produktų, jokio badavimo, jokio skysčių ribojimo. Valgyk ir gerk taip, kaip esi pratęs per treniruotes.",
+  "countTexts": {
+   "normal": "Valgyk kaip įprasta: 3 valgiai ir užkandžiai, vanduo arba nesaldinta arbata pagal troškulį. Tik pažįstami produktai, nieko naujo neišbandyk.",
+   "dayBefore": "Pažįstami, gerai toleruojami valgiai su daug angliavandenių (pvz., ryžiai, makaronai, bulvės, duona), vidutiniškai baltymų, ne per riebūs. Gerk kaip įprasta. Vakare nevalgyk per vėlai ir per sunkiai.",
+   "weighInDay": "Prieš svėrimąsi: tavo įprasti pusryčiai, gerk kaip įprasta. Po svėrimosi: iš karto valgyk ir gerk (angliavandeniai, šiek tiek baltymų, vanduo) ir toliau reguliariai valgyk visą dieną.",
+   "competition": "Tavo įprasti pusryčiai maždaug likus 3–4 val. iki pirmos kovos. Tarp kovų – maži, lengvai virškinami angliavandenių užkandžiai (pvz., bananas, ryžių paplotėliai) ir vanduo. Po to – baltymai ir angliavandeniai.",
+   "weighInAndCompetition": "Tavo įprasti pusryčiai pakankamai anksti, gerk kaip įprasta – nieko nereikia atsisakyti. Po svėrimosi valgyk ir gerk (bananas, ryžių paplotėliai, vanduo). Tarp kovų – maži angliavandenių užkandžiai ir vanduo, po to – baltymai ir angliavandeniai."
+  },
+  "countNames": {
+   "normal": "Įprasta diena",
+   "dayBefore": "Diena prieš svėrimąsi",
+   "weighInDay": "Svėrimosi diena",
+   "competition": "Varžybų diena",
+   "weighInAndCompetition": "Svėrimosi ir varžybų diena"
+  },
+  "fightWeekTitle": "Varžybų savaitė",
+  "trainingRow": "Treniruotės per savaitę",
+  "trainingCats": {
+   "taekwondo": "Taekwondo",
+   "cardio": "Kardio",
+   "strength": "Jėga",
+   "other": "Kita"
+  },
+  "effortShort": "krūvis",
+  "hoursShort": "val.",
+  "loadRow": "Treniruočių krūvis",
+  "tiers": {
+   "none": "treniruotės neįvestos",
+   "light": "lengvas",
+   "moderate": "vidutinis",
+   "high": "didelis",
+   "veryHigh": "labai didelis"
+  },
+  "rateRow": "Maks. svorio kritimas per savaitę",
+  "trainingTitle": "Treniruotės ir mityba",
+  "trainingTexts": {
+   "none": [],
+   "light": [
+    "Tavo treniruotės gana lengvos. Planas lieka prie pagrindinio šablono."
+   ],
+   "moderate": [
+    "Papildomas užkandis treniruočių dienomis: lengvas ir angliavandenių turtingas, maždaug likus 1–2 val. iki treniruotės arba po jos. Poilsio dienomis gali jo nevalgyti."
+   ],
+   "high": [
+    "Papildomas užkandis treniruočių dienomis: angliavandenių turtingas, prieš treniruotę arba po jos. Poilsio dienomis gali jo nevalgyti.",
+    "Tavo treniruotės sunaudoja daug energijos. Treniruočių dienomis pietums ir vakarienei pridėk po vieną papildomą angliavandenių porciją (pvz., ryžių, bulvių, pilno grūdo duonos) ir nepraleisk jokio valgio."
+   ],
+   "veryHigh": [
+    "Papildomas užkandis treniruočių dienomis: angliavandenių turtingas, prieš treniruotę arba po jos. Poilsio dienomis gali jo nevalgyti.",
+    "Tavo treniruotės sunaudoja labai daug energijos. Treniruočių dienomis pietums ir vakarienei pridėk po vieną papildomą angliavandenių porciją ir nepraleisk jokio valgio. Esant tokiam krūviui svorį mesti prasminga tik padedant treneriui ir dietologui."
+   ]
+  },
+  "trainingPace": "Dalis tavo svorio kritimo atsiranda dėl treniruočių, todėl galimas kiek greitesnis savaitinis tempas. Tai nereiškia, kad turėtum valgyti mažiau. Netaupyk valgių aplink treniruotes.",
+  "trainingWarn": "Per mažo energijos kiekio požymiai: nuolatinis nuovargis, sumažėję rezultatai, dažnos infekcijos ar traumos, svaigulys, šaltkrėtis, sunku susikaupti, dingusios mėnesinės. Jei tai pastebi, pasikalbėk su treneriu ir gydytoju ir nustok mesti svorį.",
+  "limited": "Su tavo pasirinkimais yra mažiau variantų, todėl patiekalai kartojasi.",
+  "notRecommendedTitle": "Nerekomenduojama",
+  "notRecommended": "Badavimas, skysčių ribojimas, saunos ar prakaitavimo kostiumai, vidurius laisvinantys ar šlapimą varantys vaistai, svorio mažinimo tabletės ir kraštutinės dietos. Jie pavojingi ir gali pakenkti tavo rezultatams bei sveikatai.",
+  "teenTitle": "Paaugliams",
+  "teen": "Tu dar augi ir tau reikia pakankamai energijos. Aptark mitybą ir svorio kategoriją su tėvais ar globėjais ir su treneriu.",
+  "seasonTitle": "Sezoniniai patarimai",
+  "season": {
+   "winter": "Žiemą dažnai yra kopūstų, morkų, burokėlių, salierų šaknų, moliūgų ir sandėliuojamų obuolių.",
+   "spring": "Pavasarį dažnai yra špinatų, ridikėlių ir pirmųjų vietinių salotų.",
+   "summer": "Vasarą dažnai yra pomidorų, paprikų, cukinijų, agurkų ir uogų.",
+   "autumn": "Rudenį dažnai yra moliūgų, obuolių, kriaušių, kopūstų, burokėlių ir grybų."
+  },
+  "seasonNote": "Kas parduodama, gali skirtis priklausomai nuo parduotuvės ar turgaus.",
+  "importantTitle": "Svarbios pastabos",
+  "important": [
+   "Šis planas yra bendras šablonas, o ne medicininė ar individuali mitybos konsultacija.",
+   "Jei turi sveikatos sutrikimų, sunkių alerginių reakcijų, valgymo sutrikimą, vartoji vaistus arba turi klausimų dėl svorio, kreipkis į gydytoją arba dietologą.",
+   "Informacija apie alergenus yra bendra apie ingredientą. Pakuoti produktai gali skirtis: visada perskaityk sudedamųjų dalių sąrašą. Kryžminė tarša neįvertinta.",
+   "Žemės riešutai ir riešutai yra atskiros alergenų grupės. Neįtraukti tik tavo pažymėtų grupių produktai.",
+   "Laisvu tekstu įvestos alergijos ir nemėgstami produktai buvo lyginami tik su ingredientų pavadinimais.",
+   "Programėlė nesaugo tavo įvestų duomenų."
+  ],
+  "cycleRow": "Ciklas (įvertis)",
+  "cycleTitle": "Ciklas ir svoris",
+  "cycleGeneral": [
+   "Tavo svoris ciklo metu gali svyruoti, daugiausia dėl vandens kaupimosi likus kelioms dienoms iki mėnesinių ir jų pradžioje. Tai normalu ir nesusiję su kūno riebalais.",
+   "Palyginimams, jei įmanoma, sverkis panašioje ciklo fazėje. Jei svoris trumpam padidėja, dėl to nevalgyk ir negerk mažiau.",
+   "Tavo saugus svorio kritimas per savaitę dėl ciklo nesikeičia."
+  ],
+  "cycleActive": [
+   "Savaitės plane pažymėtos numatomos mėnesinių dienos („Mėnesinės (apyt.)“) ir dienos, kai galimas vandens kaupimasis („Galimas vanduo“). Tai įverčiai: stresas, treniruotės ar liga gali pakeisti ciklą. Vartojant hormoninę kontracepciją arba esant labai nereguliariam ciklui, geriau ciklo duomenų neįvesti.",
+   "Numatomomis mėnesinių dienomis pietų ir vakarienės patiekaluose, kiek leidžia tavo pasirinkimai, yra geležies (savaitės plane pažymėta „(Fe)“), pvz., su lęšiais, avinžirniais, pupelėmis, tofu, špinatais ar liesa jautiena. Derink juos su vitamino C šaltiniu, pvz., paprika, pomidorais ar apelsinais: tai padeda organizmui įsisavinti geležį iš augalinio maisto.",
+   "Jei mėnesinės gausios ar labai nereguliarios, nuolat jauti nuovargį arba įtari geležies trūkumą, kreipkis į gydytoją. Geležies papildų nepradėk vartoti savarankiškai."
+  ],
+  "cyclePeriodShort": "Mėnesinės (apyt.)",
+  "cycleWaterShort": "Galimas vanduo",
+  "missing": "Su tavo pasirinkimais šiam valgiui tinkamo šablono nėra. Kreipkis individualios konsultacijos.",
+  "adult": "Suaugęs",
+  "teenLabel": "Paauglys",
+  "inDays0": "šiandien",
+  "inDays": {
+   "one": "po {n} dienos",
+   "few": "po {n} dienų",
+   "many": "po {n} dienos",
+   "other": "po {n} dienų"
+  },
+  "day": "{n} diena",
+  "weekTitle": "Savaitės planas – {k}-a savaitė iš {n} ({from} – {to})",
+  "rate": "iki apie {max} kg",
+  "rateExtra": "iki apie {max} kg (be treniruočių: {base} kg)",
+  "cycleRowText": {
+   "one": "Paskutinės mėnesinės nuo {date}, ciklo trukmė {len} diena",
+   "few": "Paskutinės mėnesinės nuo {date}, ciklo trukmė {len} dienos",
+   "many": "Paskutinės mėnesinės nuo {date}, ciklo trukmė {len} dienos",
+   "other": "Paskutinės mėnesinės nuo {date}, ciklo trukmė {len} dienų"
+  }
+ },
+ "food": {
+  "ingredients": {
+   "oats": {
+    "name": "Avižiniai dribsniai",
+    "amt": "50 g"
+   },
+   "bread": {
+    "name": "Pilno grūdo duona",
+    "amt": "2 riekelės"
+   },
+   "noodles": {
+    "name": "Pilno grūdo makaronai",
+    "amt": "80 g (sausas svoris)"
+   },
+   "rice": {
+    "name": "Ryžiai",
+    "amt": "70 g (sausas svoris)"
+   },
+   "millet": {
+    "name": "Soros",
+    "amt": "60 g (sausas svoris)"
+   },
+   "buckwheat": {
+    "name": "Grikiai",
+    "amt": "60 g (sausas svoris)"
+   },
+   "potato": {
+    "name": "Bulvės",
+    "amt": "3 vidutinės"
+   },
+   "polenta": {
+    "name": "Polenta (kukurūzų kruopos)",
+    "amt": "60 g (sausas svoris)"
+   },
+   "riceCakes": {
+    "name": "Ryžių paplotėliai",
+    "amt": "3"
+   },
+   "quinoa": {
+    "name": "Kinoja",
+    "amt": "60 g (sausas svoris)"
+   },
+   "couscous": {
+    "name": "Pilno grūdo kuskusas",
+    "amt": "70 g (sausas svoris)"
+   },
+   "bulgur": {
+    "name": "Bulgūras",
+    "amt": "70 g (sausas svoris)"
+   },
+   "sweetPotato": {
+    "name": "Batatas",
+    "amt": "1 vidutinis"
+   },
+   "wrap": {
+    "name": "Pilno grūdo vyniotinis (tortilija)",
+    "amt": "1 didelė"
+   },
+   "milk": {
+    "name": "Pienas",
+    "amt": "200 ml"
+   },
+   "skyr": {
+    "name": "Skyras",
+    "amt": "150 g"
+   },
+   "yoghurt": {
+    "name": "Natūralus jogurtas",
+    "amt": "150 g"
+   },
+   "topfen": {
+    "name": "Liesas varškės sūris (Topfen)",
+    "amt": "100 g"
+   },
+   "hardCheese": {
+    "name": "Kietasis sūris (pvz., Bergkäse)",
+    "amt": "2 riekelės (apie 30 g)"
+   },
+   "oatMilk": {
+    "name": "Avižų gėrimas",
+    "amt": "200 ml"
+   },
+   "soyYoghurt": {
+    "name": "Sojų jogurtas (nesaldintas)",
+    "amt": "150 g"
+   },
+   "tofu": {
+    "name": "Tofu",
+    "amt": "120 g"
+   },
+   "mozzarella": {
+    "name": "Mocarela",
+    "amt": "½ rutulio (apie 60 g)"
+   },
+   "feta": {
+    "name": "Feta",
+    "amt": "50 g"
+   },
+   "egg": {
+    "name": "Kiaušiniai",
+    "amt": "2"
+   },
+   "chicken": {
+    "name": "Vištienos krūtinėlė",
+    "amt": "1 porcija (delno dydžio, apie 120 g)"
+   },
+   "turkey": {
+    "name": "Kalakutienos krūtinėlė",
+    "amt": "1 porcija (delno dydžio, apie 120 g)"
+   },
+   "beef": {
+    "name": "Liesa jautiena",
+    "amt": "1 porcija (delno dydžio, apie 120 g)"
+   },
+   "ham": {
+    "name": "Kumpis",
+    "amt": "3 riekelės"
+   },
+   "salmon": {
+    "name": "Lašiša",
+    "amt": "1 filė (apie 120 g)"
+   },
+   "trout": {
+    "name": "Upėtakis",
+    "amt": "1 filė (apie 120 g)"
+   },
+   "cod": {
+    "name": "Menkė",
+    "amt": "1 filė (apie 120 g)"
+   },
+   "tuna": {
+    "name": "Tunas (konservuotas, vandenyje)",
+    "amt": "1 maža skardinė (apie 80 g)"
+   },
+   "lentils": {
+    "name": "Lęšiai",
+    "amt": "70 g (sausas svoris)"
+   },
+   "chickpeas": {
+    "name": "Avinžirniai",
+    "amt": "100 g (virti)"
+   },
+   "kidney": {
+    "name": "Raudonosios pupelės",
+    "amt": "80 g (virtos)"
+   },
+   "blackBeans": {
+    "name": "Juodosios pupelės",
+    "amt": "80 g (virtos)"
+   },
+   "peas": {
+    "name": "Žirneliai",
+    "amt": "100 g"
+   },
+   "hummus": {
+    "name": "Humusas",
+    "amt": "3 šaukštai"
+   },
+   "peanutButter": {
+    "name": "Žemės riešutų sviestas",
+    "amt": "1 šaukštas"
+   },
+   "walnuts": {
+    "name": "Graikiniai riešutai",
+    "amt": "1 maža sauja"
+   },
+   "almonds": {
+    "name": "Migdolai",
+    "amt": "1 maža sauja"
+   },
+   "cashews": {
+    "name": "Anakardžiai",
+    "amt": "1 maža sauja"
+   },
+   "pumpkinSeeds": {
+    "name": "Moliūgų sėklos",
+    "amt": "1 šaukštas"
+   },
+   "apple": {
+    "name": "Obuolys",
+    "amt": "1 vnt."
+   },
+   "pear": {
+    "name": "Kriaušė",
+    "amt": "1 vnt."
+   },
+   "banana": {
+    "name": "Bananas",
+    "amt": "1 vnt."
+   },
+   "orange": {
+    "name": "Apelsinas",
+    "amt": "1 vnt."
+   },
+   "kiwi": {
+    "name": "Kivis",
+    "amt": "2"
+   },
+   "mango": {
+    "name": "Mangas",
+    "amt": "150 g"
+   },
+   "dates": {
+    "name": "Datulės",
+    "amt": "4"
+   },
+   "berries": {
+    "name": "Uogos (šviežios arba šaldytos)",
+    "amt": "1 didelė sauja"
+   },
+   "carrot": {
+    "name": "Morkos",
+    "amt": "2"
+   },
+   "pumpkin": {
+    "name": "Hokaido moliūgas",
+    "amt": "200 g"
+   },
+   "cabbage": {
+    "name": "Kopūstai",
+    "amt": "2 kumščiai"
+   },
+   "spinach": {
+    "name": "Špinatai",
+    "amt": "1 didelė sauja"
+   },
+   "broccoli": {
+    "name": "Brokoliai",
+    "amt": "2 kumščiai"
+   },
+   "tomato": {
+    "name": "Pomidorai",
+    "amt": "2"
+   },
+   "avocado": {
+    "name": "Avokadas",
+    "amt": "½"
+   },
+   "eggplant": {
+    "name": "Baklažanas",
+    "amt": "1 mažas"
+   },
+   "olives": {
+    "name": "Alyvuogės",
+    "amt": "1 maža sauja"
+   },
+   "cucumber": {
+    "name": "Agurkas",
+    "amt": "½"
+   },
+   "pepper": {
+    "name": "Paprika",
+    "amt": "1 vnt."
+   },
+   "zucchini": {
+    "name": "Cukinija",
+    "amt": "1 maža"
+   },
+   "mushrooms": {
+    "name": "Pievagrybiai",
+    "amt": "150 g"
+   },
+   "beetroot": {
+    "name": "Burokėliai",
+    "amt": "2 maži"
+   },
+   "salad": {
+    "name": "Lapinės salotos",
+    "amt": "1 didelė porcija"
+   },
+   "celeriac": {
+    "name": "Salierų šaknys",
+    "amt": "100 g"
+   },
+   "rapeseedOil": {
+    "name": "Rapsų aliejus",
+    "amt": "1 šaukštas"
+   },
+   "oliveOil": {
+    "name": "Alyvuogių aliejus",
+    "amt": "1 šaukštas"
+   },
+   "pumpkinOil": {
+    "name": "Štirijos moliūgų sėklų aliejus",
+    "amt": "1 arbatinis šaukštelis"
+   },
+   "honey": {
+    "name": "Medus",
+    "amt": "1 arbatinis šaukštelis"
+   }
+  },
+  "dishes": {
+   "b1": "Avižinė košė su pienu, obuoliu ir graikiniais riešutais",
+   "b2": "Avižinė košė su avižų gėrimu, bananu ir moliūgų sėklomis",
+   "b3": "Skyro dubenėlis su uogomis, moliūgų sėklomis ir medumi",
+   "b4": "Pilno grūdo duona su kiaušiniu, pomidoru ir agurku",
+   "b5": "Pilno grūdo duona su varškės sūriu, paprika ir agurku",
+   "b6": "Sorų košė su kriauše ir moliūgų sėklomis",
+   "b7": "Sojų jogurtas su bananu, uogomis ir moliūgų sėklomis",
+   "b8": "Kiaušinienė su paprika ir keptomis bulvėmis",
+   "b9": "Sorų košė su migdolais ir obuoliu",
+   "b10": "Skyras su mangu, kiviu ir avižiniais dribsniais",
+   "b11": "Pilno grūdo duona su avokadu ir kiaušiniu",
+   "b12": "Avižinė košė su mangu ir anakardžiais",
+   "b13": "Kinojos košė su avižų gėrimu, kiviu ir migdolais",
+   "s1": "Obuolys su graikiniais riešutais",
+   "s2": "Pilno grūdo duona su žemės riešutų sviestu ir bananu",
+   "s3": "Natūralus jogurtas su uogomis",
+   "s4": "Morkų ir agurkų lazdelės su humusu",
+   "s5": "Kriaušė su moliūgų sėklomis",
+   "s6": "Liesas varškės sūris su uogomis ir medumi",
+   "s7": "Ryžių paplotėliai su bananu",
+   "s8": "Kietai virti kiaušiniai su pomidorais",
+   "s9": "Apelsinas su migdolais",
+   "s10": "Sojų jogurtas su bananu",
+   "s11": "Obuolys su moliūgų sėklomis",
+   "s12": "Skyras su mangu",
+   "s13": "Datulės su migdolais",
+   "s14": "Mocarela su pomidorais",
+   "s15": "Pilno grūdo duona su avokadu",
+   "s16": "Mangas su anakardžiais",
+   "s17": "Kivis su natūraliu jogurtu",
+   "t1": "Ryžių paplotėliai su medumi ir bananu",
+   "t2": "Skyras su avižiniais dribsniais ir uogomis",
+   "t3": "Pilno grūdo duona su varškės sūriu ir bananu",
+   "t4": "Ryžių paplotėliai su žemės riešutų sviestu ir bananu",
+   "t5": "Sojų jogurtas su avižiniais dribsniais ir bananu",
+   "t6": "Sorų košė su bananu",
+   "t7": "Ryžių ir vaisių dubenėlis su uogomis ir bananu",
+   "t8": "Natūralus jogurtas su avižiniais dribsniais ir obuoliu",
+   "t9": "Datulės su bananu ir migdolais",
+   "t10": "Pilno grūdo vyniotinis su žemės riešutų sviestu ir bananu",
+   "l1": "Vištienos krūtinėlė su ryžiais ir brokoliais",
+   "l2": "Lęšių troškinys su morkomis, bulvėmis ir salierų šaknimis",
+   "l3": "Lašiša su petražolėmis pagardintomis bulvėmis ir špinatais",
+   "l4": "Pilno grūdo makaronai su pomidorų padažu ir kalakutienos juostelėmis",
+   "l5": "Avinžirnių ir daržovių troškinys su sorų kruopomis",
+   "l6": "Tofu ir daržovių vokas su ryžiais",
+   "l7": "Upėtakis su bulvėmis ir kopūstų salotomis",
+   "l8": "Liesa jautiena su grikiais ir daržovėmis",
+   "l9": "Daržovių omletas su salotomis ir pilno grūdo duona",
+   "l10": "Tuno ir pupelių salotos su pilno grūdo duona",
+   "l11": "Kinojos dubenėlis su avokadu, avinžirniais ir pomidorais",
+   "l12": "Vištienos krūtinėlė su kuskusu ir baklažanų bei paprikų daržovėmis",
+   "l13": "Menkė su batatu ir brokoliais",
+   "l14": "Pilno grūdo vyniotinis su kalakutienos krūtinėle, salotomis ir avokadu",
+   "l15": "Graikiškos salotos su feta, alyvuogėmis ir pilno grūdo duona",
+   "l16": "Ryžiai su juodosiomis pupelėmis, paprika ir avokadu",
+   "d1": "Hokaido moliūgų sriuba su moliūgų sėklų aliejumi ir pilno grūdo duona",
+   "d2": "Daržovių keptuvė su kiaušiniu ir bulvėmis",
+   "d3": "Vištienos krūtinėlė su orkaitėje keptomis daržovėmis ir bulvėmis",
+   "d4": "Pilno grūdo makaronai su špinatais ir varškės sūriu",
+   "d5": "Lašišos, daržovių ir ryžių keptuvė",
+   "d6": "Tofu ir moliūgų karis su ryžiais",
+   "d7": "Bulvių salotos su kiaušiniu, agurku ir lapinėmis salotomis",
+   "d8": "Pilno grūdo duona su kumpiu, sūriu ir salotomis",
+   "d9": "Avinžirnių ir špinatų troškinys su ryžiais",
+   "d10": "Kalakutienos krūtinėlė su polenta ir daržovėmis",
+   "d11": "Batatų ir lęšių karis su špinatais",
+   "d12": "Pilno grūdo makaronai su baklažanu, pomidorais ir mocarela",
+   "d13": "Lašiša su kinoja ir žirneliais",
+   "d14": "Bulgūro ir daržovių keptuvė su kiaušiniu",
+   "d15": "Tofu ir ryžių dubenėlis su avokadu ir morkomis"
+  },
+  "amounts": {
+   "o1": "30 g",
+   "o2": "1 riekelė",
+   "o3": "½",
+   "o4": "50 g (sausas svoris)",
+   "o5": "1 mažas",
+   "o6": "3"
+  },
+  "allergens": {
+   "gluten": "Glitimo turintys grūdai",
+   "crustaceans": "Vėžiagyviai",
+   "eggs": "Kiaušiniai",
+   "fish": "Žuvys",
+   "peanuts": "Žemės riešutai",
+   "soy": "Sojos",
+   "milk": "Pienas",
+   "nuts": "Riešutai",
+   "celery": "Salierai",
+   "mustard": "Garstyčios",
+   "sesame": "Sezamo sėklos",
+   "sulphites": "Sulfitai",
+   "lupin": "Lubinai",
+   "molluscs": "Moliuskai"
+  },
+  "slots": {
+   "breakfast": "Pusryčiai",
+   "snack1": "Priešpiečių užkandis",
+   "lunch": "Pietūs",
+   "snack2": "Pavakarių užkandis (aplink treniruotę)",
+   "dinner": "Vakarienė",
+   "training": "Aplink treniruotę (treniruočių dienomis)"
+  }
+ }
+}
